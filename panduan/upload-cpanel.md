@@ -73,3 +73,8 @@ Syarat: SSL domain utama sudah aktif, dan `siapkan-upload.ps1 -Mode produksi` be
 - Lanjut bagian E di `CHECKLIST-go-live.md` (Search Console, kirim sitemap, GA4, UTM).
 - Subdomain `baru` boleh dihapus, atau tetap dikunci password untuk uji coba berikutnya.
 - Folder `situs-lama-TANGGAL` dan database lama simpan dulu minimal 1–3 bulan, baru dihapus kalau situs baru sudah stabil.
+
+---
+
+## Catatan penting: cache CSS/JS
+Server DomaiNesia menyimpan CSS/JS di cache browser selama **30 hari**. Karena itu, setiap kali `style.css` atau `main.js` diubah, **naikkan versinya** di semua halaman HTML, misalnya `style.css?v=20261206` jadi `style.css?v=20270110`. Kalau tidak, pengunjung lama tetap melihat versi lama.

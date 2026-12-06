@@ -33,3 +33,9 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 
 ## Tools
 - Claude in Chrome sudah terhubung (jalankan `claude --chrome`). Login cPanel dilakukan Deru sendiri; jangan ubah/hapus file di cPanel tanpa konfirmasi.
+
+## Status tayang (6 Des 2026)
+- Situs baru SUDAH LIVE di https://ceritarihlah.com dengan header `X-Robots-Tag: noindex` sementara (masih ada GANTI). Setelah GANTI terisi: `siapkan-upload.ps1 -Mode produksi` (tanpa -Noindex) lalu upload ulang.
+- Hosting DomaiNesia (akun hosting nuunna.com, banyak addon domain lain: JANGAN sentuh folder lain). Docroot: `/home/nuunnaco/ceritarihlah.com`.
+- Backup situs lama di server: `/home/nuunnaco/backup-ceritarihlah-lama-20261206.zip`, DB `nuunnaco_cerita` → `/home/nuunnaco/backup-ceritarihlah-db-20261206.sql`. File lama dipindah (bukan dihapus) ke `/home/nuunnaco/situs-lama-ceritarihlah-20261206/`.
+- Server cache CSS/JS 30 hari: naikkan `?v=` di link CSS/JS tiap kali style.css/main.js berubah.

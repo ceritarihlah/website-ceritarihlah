@@ -12,8 +12,11 @@
 # =====================================================
 param(
   [Parameter(Mandatory = $true)][ValidateSet("staging", "produksi")][string]$Mode,
-  [switch]$Paksa   # produksi tetap dibuat walau masih ada GANTI (tidak disarankan)
+  [switch]$Paksa,   # produksi tetap dibuat walau masih ada GANTI (tidak disarankan)
+  [switch]$Noindex  # produksi + header noindex: tayang di domain utama tapi belum diindeks Google
 )
+# Tayang + noindex boleh walau masih ada GANTI (Google tidak mengindeks placeholder)
+if ($Mode -eq "produksi" -and $Noindex) { $Paksa = $true }
 
 $ErrorActionPreference = "Stop"
 $akar   = $PSScriptRoot
@@ -69,6 +72,15 @@ if ($Mode -eq "staging") {
   [IO.File]::WriteAllText($ht, $isi, $utf8)
   if ($isi -match '(?m)^\s*RewriteRule \^ https://ceritarihlah') { throw "Redirect domain utama belum termatikan di .htaccess staging." }
   Write-Host "`n.htaccess staging: noindex aktif, redirect ke domain utama dimatikan." -ForegroundColor Green
+}
+
+# ---------- 3b. Produksi + noindex: redirect HTTPS tetap aktif, tambah header noindex ----------
+if ($Mode -eq "produksi" -and $Noindex) {
+  $ht = Join-Path $tmp ".htaccess"
+  $isi = "# ===== SEMENTARA: noindex sampai semua GANTI terisi. Hapus blok ini (atau upload ulang tanpa -Noindex) =====`n" +
+         "<IfModule mod_headers.c>`n  Header always set X-Robots-Tag `"noindex`"`n</IfModule>`n`n" + [IO.File]::ReadAllText($ht, $utf8)
+  [IO.File]::WriteAllText($ht, $isi, $utf8)
+  Write-Host "`n.htaccess produksi: header noindex SEMENTARA aktif." -ForegroundColor Yellow
 }
 
 # ---------- 4. Bikin ZIP (pakai garis miring '/', supaya rapi saat di-Extract di cPanel) ----------

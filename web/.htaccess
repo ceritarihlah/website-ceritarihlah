@@ -22,10 +22,11 @@ ErrorDocument 404 /404.html
   RewriteRule ^paket/?$            /umroh/  [L,R=301,NC]
   RewriteRule ^pd/.*$              /umroh/  [L,R=301,NC]
   # Blog lama
-  RewriteRule ^blog/?$             /cerita/ [L,R=301,NC]
+  RewriteRule ^blogs?/?$           /cerita/ [L,R=301,NC]
   RewriteRule ^blog-detail/.*$     /cerita/ [L,R=301,NC]
-  # Halaman umum template GoWilds (GANTI/cek: hapus kalau URL ini nggak ada di situs lama)
+  # Halaman umum situs lama (dicek dari situs lama 6 Des 2026: /tentang-kami, /contact, /blogs)
   RewriteRule ^about(-us)?/?$      /tentang/ [L,R=301,NC]
+  RewriteRule ^tentang-kami/?$     /tentang/ [L,R=301,NC]
   RewriteRule ^contact(-us)?/?$    /tentang/ [L,R=301,NC]
   RewriteRule ^index\.php$         /        [L,R=301,NC]
 
