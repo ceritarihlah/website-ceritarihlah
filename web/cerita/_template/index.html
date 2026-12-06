@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!--
+    TEMPLATE ARTIKEL CERITA
+    Cara pakai:
+    1. Copy folder ini (cerita/_template) → ganti nama jadi slug cerita,
+       mis. cerita/subuh-pertama-di-nabawi  (huruf kecil, pakai tanda -)
+    2. Ganti semua tulisan GANTI di file ini
+    3. HAPUS baris <meta name="robots" content="noindex"> di bawah
+    4. Sambungkan kartunya di cerita/index.html (dan di Beranda kalau perlu)
+    Foto cerita taruh di assets/img/cerita/ → dari sini path-nya ../../assets/img/cerita/nama.jpg
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>GANTI Judul Cerita | Cerita Rihlah</title>
+  <meta name="description" content="GANTI: ringkasan 1–2 kalimat (maks ~155 karakter), muncul di Google & saat link dibagikan.">
+  <meta property="og:title" content="GANTI Judul Cerita">
+  <meta property="og:description" content="GANTI: ringkasan yang sama dengan description.">
+  <meta property="og:type" content="article">
+  <!-- <meta property="og:image" content="https://ceritarihlah.com/assets/img/cerita/GANTI.jpg"> -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="wadah header__isi">
+      <a href="../../" class="logo" aria-label="Cerita Rihlah, ke beranda">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M7 37V18a13 13 0 0 1 26 0v19" fill="none" stroke="#1F4D3A" stroke-width="3"/>
+          <path d="M17.5 37 19 22h2l1.5 15z" fill="#C9A35B"/>
+        </svg>
+        <span>Cerita Rihlah</span>
+      </a>
+      <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="nav">
+        <a href="../" aria-current="page">Cerita</a>
+        <a href="../../#tentang">Tentang</a>
+        <a href="../../umroh/">Umroh</a>
+        <a href="../../celengan-rindu/" class="tombol tombol--hijau">Celengan Rindu</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <!-- ===== JUDUL CERITA ===== -->
+      <header class="seksi artikel-kepala">
+        <div class="wadah artikel">
+          <a href="../" class="kembali">← Semua cerita</a>
+          <p class="kartu__meta">Bagian GANTI · GANTI tema</p>
+          <h1>GANTI Judul Cerita</h1>
+          <p class="artikel-info">Deru · <time datetime="2026-12-GANTI">GANTI tanggal terbit</time> · GANTI menit baca</p>
+        </div>
+      </header>
+
+      <!-- Foto utama cerita -->
+      <div class="wadah artikel-lebar">
+        <figure class="artikel-foto">
+          <div class="foto foto--lebar">
+            <!-- <img src="../../assets/img/cerita/GANTI.jpg" alt="GANTI: deskripsi foto"> -->
+            <span class="foto__label">GANTI: foto utama cerita</span>
+          </div>
+          <figcaption>GANTI: keterangan foto, mis. "Subuh di pelataran Masjid Nabawi, November 2026."</figcaption>
+        </figure>
+      </div>
+
+      <!-- ===== ISI CERITA ===== -->
+      <div class="seksi artikel-badan">
+        <div class="wadah artikel">
+          <p class="artikel-pembuka">GANTI: paragraf pembuka. Langsung masuk ke momen, mis. "Jam 3 pagi, alarm bunyi, dan gw masih nggak percaya udah di Madinah."</p>
+          <p>GANTI: paragraf cerita.</p>
+          <p>GANTI: paragraf cerita.</p>
+
+          <h2>GANTI: subjudul (opsional)</h2>
+          <p>GANTI: paragraf cerita.</p>
+
+          <blockquote class="kutipan">"GANTI: satu kalimat yang paling ngena dari cerita ini."</blockquote>
+
+          <p>GANTI: paragraf cerita.</p>
+
+          <!-- Foto di tengah cerita (opsional, hapus kalau tidak dipakai) -->
+          <figure class="artikel-foto">
+            <div class="foto foto--lebar">
+              <span class="foto__label">GANTI: foto pendukung</span>
+            </div>
+            <figcaption>GANTI: keterangan foto.</figcaption>
+          </figure>
+
+          <p>GANTI: paragraf penutup. Boleh ditutup dengan refleksi atau pertanyaan ke pembaca.</p>
+
+          <!-- Catatan praktis (opsional): tips nyata dari pengalaman -->
+          <div class="disclosure" style="margin:2em 0">
+            <strong>Catatan buat kamu yang mau berangkat:</strong> GANTI: 1–3 tips praktis dari cerita ini (atau hapus kotak ini).
+          </div>
+
+          <!-- Navigasi antar bagian. Ganti href ke slug folder cerita sebelum/sesudah. -->
+          <nav class="navigasi-cerita" aria-label="Cerita lainnya">
+            <a href="../GANTI-slug-sebelumnya/"><small>← Sebelumnya</small>GANTI: judul bagian sebelumnya</a>
+            <a href="../GANTI-slug-berikutnya/" class="berikutnya"><small>Berikutnya →</small>GANTI: judul bagian berikutnya</a>
+          </nav>
+        </div>
+      </div>
+    </article>
+
+    <!-- ===== CTA HALUS ===== -->
+    <section class="seksi seksi--hijau">
+      <div class="wadah dua-kolom">
+        <div>
+          <span class="label">Celengan Rindu</span>
+          <h2>Rindu boleh besar. Mulainya boleh kecil.</h2>
+          <p class="lead">Template rencana umroh gratis + pengingat bulanan biar nabungnya konsisten. Duitnya tetap di rekening kamu sendiri.</p>
+          <div class="grup-tombol">
+            <a href="../../celengan-rindu/" class="tombol tombol--emas">Ambil template gratis</a>
+          </div>
+        </div>
+        <div class="disclosure">
+          Kemarin gw berangkat bareng <a href="../../umroh/" style="color:inherit">Khazzanah Group</a>. Gw mitra referral mereka dan dapat komisi kalau kamu daftar lewat gw. Cerita ini tetap pengalaman pribadi, bukan iklan berbayar.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="wadah">
+      <div class="footer__grid">
+        <div>
+          <a href="../../" class="logo">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 37V18a13 13 0 0 1 26 0v19" fill="none" stroke="#F6EFE2" stroke-width="3"/><path d="M17.5 37 19 22h2l1.5 15z" fill="#C9A35B"/></svg>
+            <span>Cerita Rihlah</span>
+          </a>
+          <p style="margin-top:14px">Setiap Rindu Punya Jalan Pulang. Cerita umroh pribadi Deru.</p>
+        </div>
+        <div>
+          <h4>Jelajahi</h4>
+          <ul>
+            <li><a href="../">Cerita</a></li>
+            <li><a href="../../#tentang">Tentang</a></li>
+            <li><a href="../../umroh/">Umroh</a></li>
+            <li><a href="../../celengan-rindu/">Celengan Rindu</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Terhubung</h4>
+          <ul>
+            <li><a href="https://instagram.com/ceritarihlah" target="_blank" rel="noopener">Instagram @ceritarihlah</a></li>
+            <li><a href="https://www.threads.net/@ceritarihlah" target="_blank" rel="noopener">Threads @ceritarihlah</a></li>
+            <li><a href="#" data-wa>WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bawah">
+        © <span data-tahun>2026</span> Cerita Rihlah. Mitra referral Khazzanah Group (PPIU No. GANTI). · <a href="../../privasi/">Kebijakan Privasi</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="wa-float" data-wa aria-label="Chat WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>
+  </a>
+
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>
