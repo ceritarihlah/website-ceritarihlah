@@ -283,7 +283,7 @@ p { margin: 0 0 1em; }
 .artikel h2 { font-size: 1.45rem; margin-top: 1.8em; }
 .artikel h2:first-child { margin-top: 0; }
 .artikel .label + h2 { margin-top: .3em; } /* label kecil nempel ke judulnya */
-.artikel ul { padding-left: 1.3em; margin: 0 0 1em; }
+.artikel ul, .artikel ol { padding-left: 1.3em; margin: 0 0 1em; }
 .artikel li { margin-bottom: .4em; }
 
 /* Link kartu cerita yang belum tayang */
