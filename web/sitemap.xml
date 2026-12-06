@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Tambah <url> baru setiap ada artikel cerita baru, lalu update <lastmod>. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ceritarihlah.com/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://ceritarihlah.com/celengan-rindu/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://ceritarihlah.com/cerita/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://ceritarihlah.com/tentang/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://ceritarihlah.com/umroh/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://ceritarihlah.com/privasi/</loc><lastmod>2026-12-06</lastmod></url>
+</urlset>

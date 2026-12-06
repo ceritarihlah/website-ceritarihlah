@@ -7,7 +7,7 @@ $root = Join-Path $PSScriptRoot "web"
 $mime = @{
   ".html" = "text/html; charset=utf-8"; ".css" = "text/css"; ".js" = "application/javascript"
   ".png" = "image/png"; ".jpg" = "image/jpeg"; ".jpeg" = "image/jpeg"; ".svg" = "image/svg+xml"
-  ".webp" = "image/webp"; ".ico" = "image/x-icon"; ".xlsx" = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+  ".webp" = "image/webp"; ".ico" = "image/x-icon"; ".xml" = "application/xml"; ".txt" = "text/plain; charset=utf-8"; ".xlsx" = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
 }
 
 $listener = New-Object System.Net.HttpListener
@@ -29,7 +29,14 @@ try {
       $ctx.Response.ContentType = if ($mime[$ext]) { $mime[$ext] } else { "application/octet-stream" }
       $ctx.Response.OutputStream.Write($bytes, 0, $bytes.Length)
     } else {
+      # Nggak ketemu → tampilkan 404.html (meniru ErrorDocument di .htaccess)
       $ctx.Response.StatusCode = 404
+      $page = Join-Path $root "404.html"
+      if (Test-Path $page) {
+        $bytes = [IO.File]::ReadAllBytes($page)
+        $ctx.Response.ContentType = $mime[".html"]
+        $ctx.Response.OutputStream.Write($bytes, 0, $bytes.Length)
+      }
     }
     $ctx.Response.Close()
   }
