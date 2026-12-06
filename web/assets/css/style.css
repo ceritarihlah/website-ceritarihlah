@@ -260,6 +260,15 @@ p { margin: 0 0 1em; }
 .faq details[open] summary::after { content: "–"; }
 .faq details p { margin: 12px 0 0; color: var(--teks-pudar); }
 
+/* ---------- Halaman teks panjang (Privasi, dll.) ---------- */
+.judul-halaman { padding: clamp(56px, 9vw, 96px) 0 clamp(40px, 6vw, 64px); }
+.judul-halaman h1 { color: var(--krem); }
+.artikel { max-width: 760px; }
+.artikel h2 { font-size: 1.45rem; margin-top: 1.8em; }
+.artikel h2:first-child { margin-top: 0; }
+.artikel ul { padding-left: 1.3em; margin: 0 0 1em; }
+.artikel li { margin-bottom: .4em; }
+
 /* ---------- Footer ---------- */
 .footer { background: var(--hijau-tua); color: var(--emas-muda); padding: 56px 0 28px; font-size: .95rem; }
 .footer a { color: var(--krem); text-decoration: none; }
