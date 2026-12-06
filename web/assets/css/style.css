@@ -306,6 +306,13 @@ p { margin: 0 0 1em; }
 .navigasi-cerita small { display: block; font-family: var(--badan); font-weight: 500; font-size: .8rem; color: var(--teks-pudar); margin-bottom: 4px; }
 .navigasi-cerita .berikutnya { text-align: right; }
 
+/* Daftar kontak (halaman Tentang) */
+.kontak { list-style: none; padding: 0; margin: 0; }
+.kontak li { display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--krem-tua); }
+.kontak span { color: var(--teks-pudar); }
+.kontak a { font-weight: 600; text-decoration: none; }
+.kontak a:hover { text-decoration: underline; }
+
 /* ---------- Footer ---------- */
 .footer { background: var(--hijau-tua); color: var(--emas-muda); padding: 56px 0 28px; font-size: .95rem; }
 .footer a { color: var(--krem); text-decoration: none; }

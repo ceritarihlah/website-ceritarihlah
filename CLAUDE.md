@@ -23,8 +23,9 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - Prototype jadi: `web/index.html` (Beranda), `web/celengan-rindu/index.html` (form + cara kerja + prinsip + FAQ), `web/assets/css/style.css`, `web/assets/js/main.js`.
 - Preview lokal: `powershell -ExecutionPolicy Bypass -File .\preview.ps1` → http://localhost:8080 (Python tidak terpasang).
 - Placeholder ditandai `GANTI` (logo, foto, cerita, `NOMOR_WA` di main.js, PPIU, paket, action form MailerLite). Form jalan "mode demo" selama action masih `GANTI`.
-- Link Cerita/Tentang/Umroh sementara ke anchor di beranda.
-- Berikutnya: halaman `/privasi/` (wajib karena form), `/umroh/`, `/cerita/`, `/tentang/`; pasang aset Deru; sambung MailerLite.
+- Semua halaman sitemap sudah ada: `/privasi/`, `/umroh/`, `/cerita/` (+ template artikel `cerita/_template/`, noindex), `/tentang/`. Menu di semua halaman sudah ke halaman masing-masing.
+- Repo GitHub (private): github.com/ceritarihlah/website-ceritarihlah, branch `main`. Commit via file pesan (`git commit -F`) karena PowerShell 5.1 merusak tanda kutip di `-m`.
+- Berikutnya: pasang aset & konten Deru (cari `GANTI`); sambung MailerLite; isi email kontak publik; favicon + logo final; siapkan upload cPanel + redirect URL lama.
 
 ## Yang masih ditunggu dari Deru
 - File logo final (logo/final-gerbang-pulang/), foto Madinah/Mekah + foto diri, cerita umroh 2-3 paragraf, nomor WA bisnis, detail paket Khazzanah aktif + nomor PPIU.
