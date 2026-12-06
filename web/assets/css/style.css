@@ -161,8 +161,15 @@ p { margin: 0 0 1em; }
 /* ---------- Grid & kartu ---------- */
 .dua-kolom { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 72px); align-items: center; }
 .tiga-kolom { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.empat-kolom { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+@media (max-width: 1000px) {
+  .empat-kolom { grid-template-columns: repeat(2, 1fr); }
+}
 @media (max-width: 860px) {
   .dua-kolom, .tiga-kolom { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .empat-kolom { grid-template-columns: 1fr; }
 }
 .kartu {
   background: var(--putih);
@@ -177,6 +184,15 @@ p { margin: 0 0 1em; }
 .kartu__meta { font-size: .8rem; color: var(--emas); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
 .kartu a.lanjut { font-weight: 600; text-decoration: none; }
 .kartu a.lanjut:hover { text-decoration: underline; }
+
+/* Kartu paket umroh */
+.paket { display: flex; flex-direction: column; }
+.paket__harga { font-family: var(--judul); font-weight: 600; font-size: 1.5rem; color: var(--hijau); margin-bottom: .6em; }
+.paket__harga small { font-family: var(--badan); font-size: .85rem; font-weight: 400; color: var(--teks-pudar); }
+.paket__detail { list-style: none; padding: 0; margin: 0 0 1.4em; font-size: .92rem; }
+.paket__detail li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--krem-tua); }
+.paket__detail span { color: var(--teks-pudar); }
+.paket .tombol { margin-top: auto; justify-content: center; }
 
 .angka {
   width: 44px; height: 44px; border-radius: 50%;
