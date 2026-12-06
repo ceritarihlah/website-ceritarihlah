@@ -14,3 +14,6 @@ backup/
 *.sql
 *.sql.gz
 *.zip
+
+# Hasil siapkan-upload.ps1
+dist/

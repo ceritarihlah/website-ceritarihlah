@@ -22,12 +22,12 @@ Target: `/celengan-rindu/` + form live **paling lambat 28 Des 2026** (launch 4 J
 - [ ] `llms.txt`: isi nomor PPIU.
 
 ## C. Uji coba (alamat percobaan)
-- [ ] Upload ke subfolder/subdomain percobaan dengan `<meta name="robots" content="noindex">`.
+- [ ] `siapkan-upload.ps1 -Mode staging` → upload ke subdomain `baru.ceritarihlah.com` (noindex otomatis). Detail: `panduan/upload-cpanel.md`.
 - [ ] Tes di HP: menu, tombol WA, form Celengan Rindu (cek email masuk), halaman 404.
 - [ ] Lighthouse mobile ≥ 90 (Chrome DevTools → Lighthouse → Mobile).
 
 ## D. Tayang
-- [ ] Kosongkan `public_html` (sesudah backup A!) → upload isi folder `web/` (termasuk `.htaccess`).
+- [ ] `siapkan-upload.ps1 -Mode produksi` (harus lolos tanpa GANTI) → pindahkan isi lama ke `situs-lama-TANGGAL` → upload & extract ke `public_html`.
 - [ ] Hapus noindex dari halaman yang harus tampil.
 - [ ] Tes: `http://` dan `www.` → pindah ke `https://ceritarihlah.com/`.
 - [ ] Tes redirect lama: `/paket`, `/pd/...`, `/blog-detail/...`.
