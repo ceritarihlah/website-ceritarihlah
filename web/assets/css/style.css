@@ -282,6 +282,7 @@ p { margin: 0 0 1em; }
 .artikel { max-width: 760px; }
 .artikel h2 { font-size: 1.45rem; margin-top: 1.8em; }
 .artikel h2:first-child { margin-top: 0; }
+.artikel .label + h2 { margin-top: .3em; } /* label kecil nempel ke judulnya */
 .artikel ul { padding-left: 1.3em; margin: 0 0 1em; }
 .artikel li { margin-bottom: .4em; }
 
@@ -336,3 +337,11 @@ p { margin: 0 0 1em; }
 }
 .wa-float:hover { transform: scale(1.06); }
 .wa-float svg { width: 30px; height: 30px; }
+
+/* ---------- Tabel ringkas (format jawaban-dulu) ---------- */
+.tabel { width: 100%; max-width: 480px; border-collapse: collapse; margin: 1.5em 0; font-size: .98rem; }
+.tabel caption { text-align: left; font-size: .85rem; color: var(--teks-pudar); margin-bottom: .6em; }
+.tabel th, .tabel td { padding: .7em 1em; text-align: left; border-bottom: 1px solid rgba(31, 77, 58, .15); }
+.tabel thead th { background: var(--hijau); color: var(--krem); font-weight: 600; }
+.tabel td:last-child { font-weight: 600; color: var(--hijau); font-variant-numeric: tabular-nums; }
+.catatan-kecil { font-size: .85rem; color: var(--teks-pudar); margin-top: 2em; }
