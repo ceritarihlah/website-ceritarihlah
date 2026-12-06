@@ -345,3 +345,5 @@ p { margin: 0 0 1em; }
 .tabel thead th { background: var(--hijau); color: var(--krem); font-weight: 600; }
 .tabel td:last-child { font-weight: 600; color: var(--hijau); font-variant-numeric: tabular-nums; }
 .catatan-kecil { font-size: .85rem; color: var(--teks-pudar); margin-top: 2em; }
+.tabel--teks td:last-child { font-weight: 400; color: inherit; } /* tabel isi teks, bukan angka */
+.artikel-badan .catatan-kecil { font-size: .85rem; }
