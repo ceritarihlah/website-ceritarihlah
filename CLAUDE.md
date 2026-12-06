@@ -39,3 +39,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - Hosting DomaiNesia (akun hosting nuunna.com, banyak addon domain lain: JANGAN sentuh folder lain). Docroot: `/home/nuunnaco/ceritarihlah.com`.
 - Backup situs lama di server: `/home/nuunnaco/backup-ceritarihlah-lama-20261206.zip`, DB `nuunnaco_cerita` → `/home/nuunnaco/backup-ceritarihlah-db-20261206.sql`. File lama dipindah (bukan dihapus) ke `/home/nuunnaco/situs-lama-ceritarihlah-20261206/`.
 - Server cache CSS/JS 30 hari: naikkan `?v=` di link CSS/JS tiap kali style.css/main.js berubah.
+- Google Search Console: properti URL-prefix https://ceritarihlah.com/ sudah terverifikasi (6 Des 2026) via file `web/google601355fd825c13a7.html`. JANGAN hapus file itu. Kirim sitemap + request indexing baru setelah noindex dicabut.
