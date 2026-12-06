@@ -40,7 +40,7 @@ Satu halaman = satu niat. Prioritas mengikuti jadwal: launch Celengan Rindu 4 Ja
 **4. `/biaya-umroh/`**
 - Utama: *berapa biaya umroh 2027*, *biaya umroh sekarang*, *biaya umroh untuk 1 orang / 2 orang*
 - Pendukung: *umroh 30 juta*, *paket umroh dibawah 30 juta*, *harga minimal umroh*, *dp umroh minimal berapa*, *umroh 9 hari berapa juta*
-- Catatan: angka paket **hanya dari Khazzanah + tanggal cek**. Batas Rp27 juta ditulis sebagai **rencana** Kemenhaj. Persaingan berat (travel besar), jadi andalannya tabel jujur + cerita "budget gw waktu itu".
+- Catatan: angka paket **hanya dari Khazzanah + tanggal cek**. Patokan resmi: pagu referensi Rp29,6 juta (1 Des 2026). Persaingan berat (travel besar), jadi andalannya tabel jujur + cerita "budget gw waktu itu".
 
 **5. `/umroh-ramadhan/`**
 - Utama: *umroh ramadhan 2027*, *biaya umroh ramadhan 2027*

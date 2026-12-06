@@ -39,7 +39,15 @@ Jangan tayangkan halaman /umroh/ dan disclosure sebelum ini jelas.
 ## 4. Harga
 | Klaim | Status | Yang boleh ditulis |
 |---|---|---|
-| Batas bawah harga umroh sekitar Rp27 juta | 🟡 rencana | Disampaikan Direktur Bina Umrah dan Haji Khusus, 29 Sep 2026. **Tulis sebagai rencana**, bukan aturan, sampai ada keputusan resmi. |
+| ~~Batas bawah Rp27 juta~~ (rencana 29 Sep 2026) | ❌ usang | Digantikan angka di bawah. Jangan dipakai lagi. |
+| **Pagu referensi biaya umrah termurah Rp29,6 juta** | 🟡 | Diumumkan Wamenhaj Dahnil, Selasa 1 Des 2026 (Asrama Haji Pondok Gede). Disebut "paling murah dan paling rasional". Nomor keputusan resminya belum ditemukan, jadi tulis "Kemenhaj menetapkan pagu referensi ... (diumumkan 1 Des 2026)". |
+
+## 4b. Saran Wamenhaj 1 Des 2026 (PENTING untuk model referral)
+- "Ketika memilih travel umroh itu dipastikan jangan menggunakan agent. Kalau bisa langsung ke travel umrohnya. Karena banyak kasus itu justru tertipu di agent." (Investor Daily, Times Indonesia)
+- Kemenhaj akan memublikasikan daftar ±58% PPIU sehat + hotline konsultasi.
+- Kemenhaj menyusun Keputusan Menteri: wajib escrow account + bank garansi min. Rp1 miliar (masih disusun).
+- Satgas Haji dan Umrah Ilegal mulai penindakan hukum 2 Des 2026.
+- **Dampak:** jangan sebut Deru "agen". Tegaskan: jemaah daftar & bayar langsung ke Khazzanah (rekening PT), Deru tidak pegang uang.
 
 ## 5. Cara cek travel resmi
 | Klaim | Status | Catatan |
@@ -53,7 +61,8 @@ Jangan tayangkan halaman /umroh/ dan disclosure sebelum ini jelas.
 - Halaman regulasi Kemenhaj: https://haji.go.id/regulasi
 - 1.499 PPIU bermasalah: https://mediaindonesia.com/humaniora/962912/kemenhaj-temukan-1499-travel-umrah-tidak-aktif-dan-bermasalah · https://tirto.id/marak-jemaah-telantar-kemenhaj-catat-1499-ppiu-bermasalah-iejZ
 - Blokir 3 PPIU: https://www.rctiplus.com/news/detail/terkini/5463636/kemenhaj-blokir-akses-siskopatuh-tiga-travel-umrah--salah-satunya-hanania-group
-- Batas bawah Rp27 juta: https://nu.or.id/nasional/kemenhaj-siapkan-batas-bawah-biaya-umrah-rp27-juta-TrLmv · https://www.jawapos.com/haji/2609300002/kemenhaj-rumuskan-standar-tarif-umrah-paling-murah-rp-27-juta
+- Pagu Rp29,6 juta & saran soal agen: https://investor.id/national/464177/wamenhaj-ungkap-4-cara-hindari-penipuan-travel-umrah · https://timesindonesia.co.id/ekonomi/620398/41-persen-travel-umrah-bermasalah-wamenhaj-ancam-bekukan-izin-hingga-tindak-pidana · https://himpuh.or.id/blog/detail/5440/breaking-news-kemenhaj-ri-tetapkan-referensi-biaya-umrah-termurah-rp29-6-juta
+- Kompas TV (langkah Satu Haji): https://www.kompas.tv/info-publik/678359/cara-cek-travel-umrah-resmi-di-aplikasi-satuhaji-kemenhaj?page=all · Periskop (pinjam izin): https://periskop.id/haji/20261111/kemenhaj-3600-travel-umrah-50-persen-tidak-aktif-izin-ppiu
 - Umroh mandiri & PPIU: https://cahaya.kompas.com/aktual/26I01220330390/ahli-pemerintah-aturan-ppiu-tak-batasi-masyarakat-lakukan-ibadah-umrah-mandiri · https://periskop.id/haji/20260812/umrah-mandiri-legal-menhaj-minta-ppiu-tak-jadikan-ancaman-bisnis
 - Moratorium & rombak perizinan: https://mediaindonesia.com/humaniora/954925/kemenhaj-perketat-pengawasan-travel-haji-dan-umrah · https://www.antaranews.com/berita/5889735/cegah-penipuan-kemenhaj-wajibkan-ppiu-miliki-rekening-penampungan
 - Aplikasi Satu Haji: https://narasi.tv/read/narasi-daily/marak-penipuan-travel-ilegal-ini-cara-cek-travel-umroh-resmi-melalui-aplikasi-satu-haji
