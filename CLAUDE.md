@@ -1,0 +1,33 @@
+# Project: Cerita Rihlah (ceritarihlah.com)
+
+Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.md` di folder ini.
+
+## Ringkas
+- Brand personal Deru. Tagline: "Setiap Rindu Punya Jalan Pulang". Storytelling umroh pribadi + soft selling.
+- Khazzanah Group = "travel yang gw pake" (mitra/referral, wajib disclosure komisi). Uang jamaah masuk rekening Khazzanah.
+- Brand: Hijau Rihlah #1F4D3A, Emas Fajar #C9A35B, Krem Pasir #F6EFE2. Font: Fraunces SemiBold (judul), DM Sans (teks).
+- Deadline penting: Celengan Rindu launch 4 Jan 2027 → halaman `/celengan-rindu` + form harus live akhir Des 2026.
+
+## Situs lama (dicek 6 Des 2026)
+- Template "GoWilds" (Bootstrap 4 + jQuery), backend kemungkinan PHP + database. Dibuat temen Deru. Deru punya akses cPanel.
+- Widget WhatsApp WATI "Hubungi Kami" (nomor belum dikonfirmasi milik siapa).
+- Masalah: paket kadaluarsa, banyak CTA `#`, teks placeholder di footer, hero kepotong kiri, jQuery/Bootstrap dobel, copyright 2023, `/celengan-rindu` belum ada isinya.
+
+## Keputusan: develop ulang dari nol
+- Stack: HTML + CSS + sedikit JS, tanpa database, upload ke `public_html` via cPanel. (Node.js belum terpasang di laptop.)
+- Form Celengan Rindu → MailerLite (5 email nurture). CTA WhatsApp via `wa.me`.
+- Sitemap: `/` Beranda, `/cerita/`, `/tentang/`, `/umroh/` (Khazzanah + PPIU + disclosure), `/celengan-rindu/`, `/privasi/`.
+- Kode situs di folder `web/`. Wajib backup situs lama (file + database) sebelum go-live; redirect URL lama (`/paket`, `/pd/...`, `/blog-detail/...`) ke halaman baru.
+
+## Progress web (6 Des 2026)
+- Prototype jadi: `web/index.html` (Beranda), `web/celengan-rindu/index.html` (form + cara kerja + prinsip + FAQ), `web/assets/css/style.css`, `web/assets/js/main.js`.
+- Preview lokal: `powershell -ExecutionPolicy Bypass -File .\preview.ps1` → http://localhost:8080 (Python tidak terpasang).
+- Placeholder ditandai `GANTI` (logo, foto, cerita, `NOMOR_WA` di main.js, PPIU, paket, action form MailerLite). Form jalan "mode demo" selama action masih `GANTI`.
+- Link Cerita/Tentang/Umroh sementara ke anchor di beranda.
+- Berikutnya: halaman `/privasi/` (wajib karena form), `/umroh/`, `/cerita/`, `/tentang/`; pasang aset Deru; sambung MailerLite.
+
+## Yang masih ditunggu dari Deru
+- File logo final (logo/final-gerbang-pulang/), foto Madinah/Mekah + foto diri, cerita umroh 2-3 paragraf, nomor WA bisnis, detail paket Khazzanah aktif + nomor PPIU.
+
+## Tools
+- Claude in Chrome sudah terhubung (jalankan `claude --chrome`). Login cPanel dilakukan Deru sendiri; jangan ubah/hapus file di cPanel tanpa konfirmasi.

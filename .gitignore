@@ -1,0 +1,16 @@
+# File sistem Windows
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+
+# Pengaturan lokal Claude Code (bisa berisi data pribadi)
+.claude/settings.local.json
+
+# Backup situs lama dari cPanel (besar & bisa berisi data database) — simpan di luar repo
+backup/
+*.sql
+*.sql.gz
+*.zip
