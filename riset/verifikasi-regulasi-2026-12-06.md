@@ -24,7 +24,9 @@ Jangan tayangkan halaman /umroh/ dan disclosure sebelum ini jelas.
 |---|---|---|
 | Umroh bisa lewat PPIU, mandiri, atau melalui Menteri | ✅ | Pasal 86 ayat (1) UU 14/2025. |
 | Hanya PPIU berizin yang boleh mengumpulkan/memberangkatkan jemaah | ✅ | Pasal 115 (larangan bertindak sebagai PPIU tanpa hak), sanksi pidana di Pasal 122 (dilaporkan: penjara maks. 6 tahun dan/atau denda; cek teks UU sebelum kutip angkanya). |
-| Batas umroh mandiri (perorangan / keluarga inti) | ⚠️ | Sumber berbeda-beda, dan aturan ini sedang diuji materi di MK (sidang 5 Agu 2026). Jangan tulis batas angka. |
+| Syarat umrah mandiri (Pasal 87A): Islam, paspor ≥6 bln, tiket PP jelas, surat sehat dokter, visa + bukti paket layanan lewat Sistem Informasi Kementerian | ✅ | Hukumonline. Pasal 88A: hak layanan sesuai perjanjian tertulis + lapor kekurangan ke Menteri. |
+| Uji materi Pasal 87A/88A (Perkara 47/PUU-XXIV/2026) | ✅ | **Tidak dapat diterima**, 16 Mar 2026 (permohonan kabur). Aturan umrah mandiri tetap berlaku. (Kompas) |
+| Uji materi pasal pidana 115 & 122 (Perkara 239/PUU-XXIV/2026) | ⚠️ | Masih berjalan per Agu 2026. DPR (28 Jul 2026): Pasal 115 hanya untuk yang bertindak sebagai PPIU tanpa izin, tidak memidanakan jemaah mandiri. Jangan tulis batas jumlah keluarga. |
 
 **Dampak ke Cerita Rihlah:** model sekarang aman selama Deru **tidak** mengumpulkan uang dan **tidak** memberangkatkan jemaah: uang langsung ke rekening Khazzanah, pendaftaran lewat Khazzanah. Pakai istilah "mitra referral" atau "agen resmi" **sesuai perjanjian tertulis dengan Khazzanah**. Celengan Rindu wajib tetap "alat pencatatan, uang di rekening sendiri".
 
