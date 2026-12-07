@@ -2,7 +2,7 @@
 
 // ====== PENGATURAN (ganti sebelum go-live) ======
 // Nomor WA bisnis format internasional tanpa "+" / "0" depan, contoh: 6281234567890
-const NOMOR_WA = "GANTI-NOMOR-WA";
+const NOMOR_WA = "6285721040605"; // 0857-2104-0605
 
 document.addEventListener("DOMContentLoaded", () => {
   // 1. Menu mobile buka/tutup

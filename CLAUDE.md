@@ -23,7 +23,7 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 ## Progress web (6 Des 2026)
 - Prototype jadi: `web/index.html` (Beranda), `web/celengan-rindu/index.html` (form + cara kerja + prinsip + FAQ), `web/assets/css/style.css`, `web/assets/js/main.js`.
 - Preview lokal: `powershell -ExecutionPolicy Bypass -File .\preview.ps1` → http://localhost:8080 (Python tidak terpasang).
-- Placeholder ditandai `GANTI` (logo, foto, cerita, `NOMOR_WA` di main.js, PPIU, paket, action form MailerLite). Form jalan "mode demo" selama action masih `GANTI`.
+- Placeholder ditandai `GANTI` (logo, foto, cerita, PPIU, paket, action form MailerLite). Form jalan "mode demo" selama action masih `GANTI`.
 - Semua halaman sitemap sudah ada: `/privasi/`, `/umroh/`, `/cerita/` (+ template artikel `cerita/_template/`, noindex), `/tentang/`. Menu di semua halaman sudah ke halaman masing-masing.
 - Repo GitHub (private): github.com/ceritarihlah/website-ceritarihlah, branch `main`. Commit via file pesan (`git commit -F`) karena PowerShell 5.1 merusak tanda kutip di `-m`.
 - Halaman SEO (tayang, noindex): /celengan-rindu/ (dioptimasi), /cara-menabung-untuk-umroh/, /cek-travel-umroh-resmi/, /biaya-umroh/, /umroh-ramadhan/, /umroh-pertama-kali/, /perlengkapan-umroh/, /umroh-mandiri-vs-travel/, /syarat-umroh/, /manasik-umroh/, /doa-umroh/, /umroh-lansia/, /ziarah-madinah-mekah/, /disclosure/, /haji/ (informatif), /nabung-atau-cicilan-umroh/. Kerangka /cerita/umrohkan-orang-tua/ (noindex sampai cerita diisi). Total sitemap 22 URL. Favicon sementara (web/favicon.svg + apple-touch-icon.png) dari ikon gerbang header.
