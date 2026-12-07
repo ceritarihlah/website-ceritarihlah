@@ -137,7 +137,7 @@ Paket wisata halal (Malaysia–Singapura–Thailand, Tiongkok), badal haji & bad
 - Harga: selalu dengan tanggal cek, dan arahkan "tanya via WA" untuk harga terbaru.
 
 ## 10. Daftar pertanyaan ke Khazzanah / tim mitra
-1. Desi terdaftar sebagai mitra di **PT Khazzanah Al-Anshary** atau **PT Medina Global Anshary**?
+1. ✅ Sudah jelas: mitra di kedua PT. Tanyakan: paket mana diselenggarakan PT mana, dan apakah komisi/kontrak mitra terpisah per PT?
 2. Nomor SK PPIU, PIHK, dan sertifikat akreditasi (minta salinan).
 3. Paket **Ramadhan 2027**: ada? jadwal, harga, sisa seat, batas daftar.
 4. Keberangkatan dari luar Jakarta (Palembang, Surabaya, Pontianak) untuk 2027.
