@@ -357,3 +357,18 @@ p { margin: 0 0 1em; }
 .seksi--hijau .kartu__meta, .hero .kartu__meta { color: var(--emas-muda); }
 /* Judul kolom footer: h2 (bukan h4) supaya urutan heading tidak loncat */
 .footer h2 { font-family: var(--badan); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--emas-muda); margin: 0 0 12px; font-weight: 600; }
+
+/* ---------- Teaser kalkulator tabungan (beranda & /celengan-rindu/) ---------- */
+.kalk-teaser { background: var(--hijau); color: var(--krem); border-radius: var(--radius); padding: 28px; box-shadow: 0 18px 40px rgba(31, 77, 58, .18); }
+.kalk-teaser .label { color: var(--emas-muda); }
+.kalk-teaser__angka { font-family: var(--judul); font-weight: 600; font-size: clamp(2rem, 4.5vw, 2.6rem); color: #fff; line-height: 1.1; margin: .2em 0 .25em; font-variant-numeric: tabular-nums; }
+.kalk-teaser__sub { color: var(--emas-muda); font-size: .92rem; margin: 0 0 16px; }
+.kalk-teaser ul { list-style: none; padding: 0; margin: 0 0 18px; font-size: .92rem; }
+.kalk-teaser li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid rgba(246, 239, 226, .14); }
+.kalk-teaser li span:last-child { font-weight: 600; font-variant-numeric: tabular-nums; }
+.kalk-teaser .tombol { width: 100%; justify-content: center; }
+.kalk-ajak { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; background: var(--krem); border: 1px solid var(--emas); border-radius: var(--radius); padding: 20px 24px; margin: 1.5em 0; }
+.kalk-ajak p { margin: 0; max-width: 46ch; }
+.kalk-ajak strong { color: var(--hijau); }
+.hero__ajak { margin-top: 1.2em; font-size: .95rem; color: var(--emas-muda); }
+.hero__ajak a { color: var(--krem); font-weight: 600; }

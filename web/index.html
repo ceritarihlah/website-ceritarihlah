@@ -22,7 +22,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261207">
+  <link rel="stylesheet" href="assets/css/style.css?v=2026120702">
   <!-- Data terstruktur situs. Cerita Rihlah BUKAN travel: jangan pakai tipe TravelAgency untuk kami. -->
   <script type="application/ld+json">
   {
@@ -71,6 +71,7 @@
         <a href="cerita/">Cerita</a>
         <a href="tentang/">Tentang</a>
         <a href="umroh/">Umroh</a>
+        <a href="kalkulator-tabungan-umroh/">Kalkulator</a>
         <a href="celengan-rindu/" class="tombol tombol--hijau">Celengan Rindu</a>
       </nav>
     </div>
@@ -83,12 +84,13 @@
       <div class="wadah">
         <span class="label">Cerita Rihlah</span>
         <h1>Setiap Rindu Punya Jalan Pulang</h1>
-        <p class="lead">Ini catatan perjalanan umroh kami: dari cuma rindu, pelan-pelan nabung, sampai akhirnya berdiri di depan Masjid Nabawi. Kalau kamu lagi di fase "pengen tapi belum tahu mulai dari mana", mampir dulu.</p>
+        <p class="lead">Ini catatan perjalanan umroh kami: dari rindu, memutuskan berangkat, sampai berdiri di depan Masjid Nabawi. Kalau kamu lagi di fase "pengen tapi belum tahu mulai dari mana", mampir dulu.</p>
         <div class="grup-tombol">
           <a href="https://lynk.id/ceritarihlah/wz2d8g0gxer2" data-template target="_blank" rel="noopener" class="tombol tombol--emas">Mulai Celengan Rindu</a>
           <a href="#cerita" class="tombol tombol--garis">Baca ceritanya</a>
         </div>
-        <p class="hero__catatan">[Prototype] Foto hero Madinah/Mekah menyusul.</p>
+        <p class="hero__ajak">Belum tahu harus nabung berapa? <a href="kalkulator-tabungan-umroh/">Hitung di kalkulator tabungan umroh &rarr;</a></p>
+        <!-- GANTI: foto hero Madinah/Mekah (slot --hero-foto) -->
       </div>
     </section>
 
@@ -151,6 +153,36 @@
       </div>
     </section>
 
+    <!-- ===== KALKULATOR TABUNGAN (pintu masuk sebelum template) ===== -->
+    <section class="seksi seksi--putih" id="kalkulator">
+      <div class="wadah dua-kolom">
+        <div>
+          <span class="label">Kalkulator tabungan umroh</span>
+          <h2>Berapa yang perlu ditabung tiap bulan?</h2>
+          <p class="lead">Isi perkiraan biaya, jumlah jemaah, dan kapan mau berangkat. Kalkulator langsung kasih setoran per bulan, rincian tiap bulan, dan perbandingan kalau berangkatnya dimajukan atau dimundurkan.</p>
+          <ul class="centang">
+            <li>Gratis, langsung jalan di browser, tanpa daftar</li>
+            <li>Bisa dibalik: dari kemampuan nabung, kapan dana lengkap</li>
+            <li>Tanpa bunga, tanpa cicilan. Angka yang kamu isi tidak dikirim ke mana pun</li>
+          </ul>
+          <div class="grup-tombol">
+            <a href="kalkulator-tabungan-umroh/" class="tombol tombol--hijau">Buka kalkulator</a>
+          </div>
+        </div>
+        <div class="kalk-teaser">
+          <span class="label">Contoh hasil kalkulator</span>
+          <p class="kalk-teaser__angka">Rp1.444.000<small style="font-size:.45em;font-family:var(--badan);font-weight:500"> /bulan</small></p>
+          <p class="kalk-teaser__sub">1 orang, paket Rp30 juta + tambahan Rp3 juta, cadangan 5%, dana lengkap dalam 24 bulan</p>
+          <ul>
+            <li><span>Target tabungan</span><span>Rp34.650.000</span></li>
+            <li><span>Setara per minggu</span><span>Rp333.231</span></li>
+            <li><span>Setara per hari</span><span>Rp47.474</span></li>
+          </ul>
+          <a href="kalkulator-tabungan-umroh/" class="tombol tombol--emas">Hitung punyamu sekarang</a>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== TEASER CELENGAN RINDU ===== -->
     <section class="seksi seksi--hijau">
       <div class="wadah dua-kolom">
@@ -161,10 +193,11 @@
           <ul class="centang">
             <li>Hitung target &amp; setoran bulanan sesuai tanggal berangkat impian</li>
             <li>Pantau progres &amp; sisa kekurangan tiap bulan</li>
-            <li>Gratis, tanpa cicilan, tanpa dana talangan</li>
+            <li>Tanpa cicilan, tanpa dana talangan</li>
           </ul>
           <div class="grup-tombol">
             <a href="https://lynk.id/ceritarihlah/wz2d8g0gxer2" data-template target="_blank" rel="noopener" class="tombol tombol--emas">Ambil template-nya</a>
+            <a href="kalkulator-tabungan-umroh/" class="tombol tombol--garis">Hitung dulu di kalkulator</a>
           </div>
         </div>
         <div class="foto foto--lebar"><img src="assets/img/mockup-celengan-rindu.jpg" alt="Mockup template Excel Celengan Rindu: dashboard target tabungan, progres, hitung mundur, dan catatan setoran. Gratis untuk 100 pengunduh pertama, setelahnya Rp25.000" width="1600" height="1000" loading="lazy" decoding="async"></div>
@@ -212,6 +245,7 @@
             <li><a href="tentang/">Tentang</a></li>
             <li><a href="umroh/">Umroh</a></li>
             <li><a href="celengan-rindu/">Celengan Rindu</a></li>
+            <li><a href="kalkulator-tabungan-umroh/">Kalkulator Tabungan</a></li>
           </ul>
         </div>
         <div>
