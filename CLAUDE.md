@@ -26,13 +26,14 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - Placeholder ditandai `GANTI` (logo, foto, cerita, PPIU, paket, action form MailerLite). Form jalan "mode demo" selama action masih `GANTI`.
 - Semua halaman sitemap sudah ada: `/privasi/`, `/umroh/`, `/cerita/` (+ template artikel `cerita/_template/`, noindex), `/tentang/`. Menu di semua halaman sudah ke halaman masing-masing.
 - Repo GitHub (private): github.com/ceritarihlah/website-ceritarihlah, branch `main`. Commit via file pesan (`git commit -F`) karena PowerShell 5.1 merusak tanda kutip di `-m`.
-- Halaman SEO (tayang, noindex): /celengan-rindu/ (dioptimasi), /cara-menabung-untuk-umroh/, /cek-travel-umroh-resmi/, /biaya-umroh/, /umroh-ramadhan/, /umroh-pertama-kali/, /perlengkapan-umroh/, /umroh-mandiri-vs-travel/, /syarat-umroh/, /manasik-umroh/, /doa-umroh/, /umroh-lansia/, /ziarah-madinah-mekah/, /disclosure/, /haji/ (informatif), /nabung-atau-cicilan-umroh/. Kerangka /cerita/umrohkan-orang-tua/ (noindex sampai cerita diisi). Total sitemap 22 URL. Favicon sementara (web/favicon.svg + apple-touch-icon.png) dari ikon gerbang header.
+- Halaman SEO (tayang, noindex): /celengan-rindu/ (dioptimasi), /cara-menabung-untuk-umroh/, /cek-travel-umroh-resmi/, /biaya-umroh/, /umroh-ramadhan/, /umroh-pertama-kali/, /perlengkapan-umroh/, /umroh-mandiri-vs-travel/, /syarat-umroh/, /manasik-umroh/, /doa-umroh/, /umroh-lansia/, /ziarah-madinah-mekah/, /disclosure/, /haji/ (informatif), /nabung-atau-cicilan-umroh/, /perjalanan-umroh-dari-indonesia/. Kerangka /cerita/umrohkan-orang-tua/ (noindex sampai cerita diisi). Total sitemap 23 URL. Favicon sementara (web/favicon.svg + apple-touch-icon.png) dari ikon gerbang header.
 - Pola tiap halaman: jawaban-dulu, tabel, GANTI cerita Deru, FAQ + JSON-LD (harus sama persis dengan teks), sumber, CTA ganda; sambungkan ke /umroh/, sitemap.xml, llms.txt.
+- Nomor WA bisnis sudah terpasang (NOMOR_WA di main.js, ?v=20261207). Riset keyword kota & brand: `riset/keyword-kota-dan-brand-2026-12-07.md` (jangan bikin halaman "agen Khazzanah [kota]"; P1 berikutnya = review jujur pengalaman umroh dengan Khazzanah, butuh cerita + PT/PPIU terverifikasi).
 - Berikutnya juga: isi GANTI, sambung MailerLite, email kontak publik, favicon + logo final, review fikih manasik/doa/ziarah oleh ustaz; lalu cabut noindex, kirim sitemap + request indexing di Search Console.
 
 ## Yang masih ditunggu dari Deru
 - **PENTING:** nama PT + izin PPIU Khazzanah Group. Pastikan bukan PT Khazanah Tamma Internasional (Hanania), yang akses Siskopatuh-nya diblokir Kemenhaj 1 Sep 2026. Detail: `riset/verifikasi-regulasi-2026-12-06.md`. Nama mirip lain yang muncul: PT Khazzanah Al Anshary (autocomplete) dan PT Khazzanah Umroh (Kontan 2024); autocomplete juga memuat "khazzanah tour bermasalah". Lihat `riset/keyword-kota-dan-brand-2026-12-07.md`.
-- File logo final (logo/final-gerbang-pulang/), foto Madinah/Mekah + foto diri, cerita umroh 2-3 paragraf, nomor WA bisnis, detail paket Khazzanah aktif + nomor PPIU.
+- File logo final (logo/final-gerbang-pulang/), foto Madinah/Mekah + foto diri, cerita umroh 2-3 paragraf, detail paket Khazzanah aktif + nomor PPIU.
 
 ## Tools
 - Claude in Chrome sudah terhubung (jalankan `claude --chrome`). Login cPanel dilakukan Deru sendiri; jangan ubah/hapus file di cPanel tanpa konfirmasi.
