@@ -31,6 +31,26 @@ Dokumen pegangan Desi & Deru saat menjawab calon jemaah. **Internal, bukan untuk
 
 ## 2. Legalitas (PENTING)
 
+### Hasil cek izin (7 Des 2026)
+
+Sumber: database PPIU/PIHK resmi Kemenag (**SIMPU**, simpu.kemenag.go.id), dibaca dari indeks mesin pencari karena situs SIMPU, Umrah Cerdas, dan Siskopatuh publik sedang tidak bisa diakses langsung (SIMPU tidak merespons; Umrah Cerdas "Server Unavailable"; Siskopatuh hanya login travel). Aplikasi Satu Haji hanya ada di HP.
+
+| | PT Khazzanah Al-Anshary | PT Medina Global Anshary |
+|---|---|---|
+| Izin PPIU (umrah) | **SK No. U.115 Tahun 2021**, tgl 9 Feb 2021 | **SK No. 12780005602540002**, tgl 9 Jan 2024 |
+| Izin PIHK (haji khusus) | **SK No. HK-290620210001**, tgl 29 Jul 2021, status **AKTIF** | Tidak ditemukan (Medina tidak tercatat sebagai PIHK) |
+| Akreditasi PPIU | **A**, terbit 30 Des 2020, oleh Sucofindo | Tidak tercantum di hasil pencarian ⚠️ |
+| Daftar hitam | **TIDAK** | **TIDAK** |
+| Direktur (SIMPU) | A. Zaky Zakaria Anshary | Suandi Suryadani |
+| Kantor di SIMPU | Cipanas, Cianjur, Jawa Barat ⚠️ (situs resmi: Jl. Otista Raya 46B Cawang) | Cawang, Jakarta Timur |
+| Halaman SIMPU | simpu.kemenag.go.id/home/detail/1039 (PPIU), /home/pihkdetail/3515 (PIHK) | simpu.kemenag.go.id/home/detail/2571 |
+
+Catatan:
+- Kedua PT **tidak termasuk** 3 PPIU yang diblokir Kemenhaj (PT Khazanah Tamma Internasional/Hanania, PT Tekat Arung Samudra, PT Yastha Mandiri).
+- Akreditasi A Khazzanah terbit Des 2020; akreditasi PPIU berlaku 3 tahun ⚠️ → tanyakan sertifikat akreditasi terbaru.
+- Medina di Lynk.id menulis "SK1278000560254002" (kurang satu digit): pakai versi SIMPU.
+- Data SIMPU = data era Kemenag. Sejak pengelolaan pindah ke Kemenhaj, sumber resmi terkini = aplikasi **Satu Haji**. **Status live belum terkonfirmasi**: Desi cukup buka Satu Haji → Layanan → Umrah & Haji Khusus → Penyelenggara Umrah (PPIU), cari kedua nama PT, lalu screenshot (simpan sebagai bukti + bahan cerita di /cek-travel-umroh-resmi/).
+
 - Khazzanah **mengklaim** berizin resmi **PPIU & PIHK, akreditasi A**, plus layanan Provider Visa.
 - ⚠️ **Nomor SK izin PPIU/PIHK tidak tercantum** di situs Khazzanah. Link "Izin PPIU" di situs Medina mengarah ke pencarian Kemenag lama (haji.kemenag.go.id) yang **tidak bisa diakses** saat dicek.
 - ⚠️ Pencarian web belum menemukan nomor izin untuk kedua PT.
