@@ -3,7 +3,7 @@
 Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.md` di folder ini.
 
 ## Ringkas
-- **Suara situs = "kami"** (pasangan suami-istri: Deru + istri). Istri (Desi) = suara utama konten/monolog dan yang terdaftar sebagai mitra referral Khazzanah; status di perjanjian = "mitra" (dikonfirmasi Deru 7 Des 2026), jadi pakai "mitra"/"mitra referral", jangan "agen". Deru backup. Jangan tulis "gw"/"Deru" sebagai narator. Nama istri: **Desi**. Byline artikel "Oleh Desi & Deru"; JSON-LD author = 2 Person (Desi, Deru).
+- **Suara situs = "kami" sebagai institusi Cerita Rihlah** (keputusan Deru 7 Des 2026). Jangan sebut nama Deru/Desi di halaman informasi, tentang, privasi, disclosure, llms.txt. Byline halaman informasi "Oleh Cerita Rihlah"; JSON-LD author = Organization Cerita Rihlah. Nama hanya boleh di halaman cerita (POV "Cerita Desi" / "Cerita Deru" / "Cerita kami berdua"). Di balik layar: pengelola pasangan suami-istri Deru + Desi (istri, suara utama konten & yang terdaftar sebagai mitra Khazzanah). Status di perjanjian = "mitra": pakai "mitra"/"mitra referral", jangan "agen". Jangan pakai "gw".
 - Brand personal Deru. Tagline: "Setiap Rindu Punya Jalan Pulang". Storytelling umroh pribadi + soft selling.
 - Khazzanah Group = "travel yang gw pake" (mitra/referral, wajib disclosure komisi). Uang jamaah masuk rekening Khazzanah.
 - Brand: Hijau Rihlah #1F4D3A, Emas Fajar #C9A35B, Krem Pasir #F6EFE2. Font: Fraunces SemiBold (judul), DM Sans (teks).
