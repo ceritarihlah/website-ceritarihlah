@@ -1,6 +1,6 @@
 # Checklist Go-Live ceritarihlah.com
 
-Target: `/celengan-rindu/` + form live **paling lambat 28 Des 2026** (launch 4 Jan 2027).
+Target: `/celengan-rindu/` + link unduh template live **paling lambat 28 Des 2026** (launch 4 Jan 2027).
 "Selesai" = alamat publik sudah menampilkan isi baru, bukan sekadar sudah commit.
 
 ## A. Sebelum upload (sekali saja)
@@ -17,13 +17,13 @@ Target: `/celengan-rindu/` + form live **paling lambat 28 Des 2026** (launch 4 J
 ## B. Isi wajib sebelum tayang (cari kata `GANTI`)
 - [ ] Nama PT, nomor izin PPIU, alamat kantor Khazzanah Group (cek status izinnya di kanal resmi Kemenhaj).
 - [ ] Nomor WA bisnis (`NOMOR_WA` di `assets/js/main.js`).
-- [ ] Action form MailerLite di `/celengan-rindu/`.
+- [ ] Link lynk.id template di `LINK_TEMPLATE` (web/assets/js/main.js).
 - [ ] Logo, favicon, foto, cerita umroh.
 - [ ] `llms.txt`: isi nomor PPIU.
 
 ## C. Uji coba (alamat percobaan)
 - [ ] `siapkan-upload.ps1 -Mode staging` → upload ke subdomain `baru.ceritarihlah.com` (noindex otomatis). Detail: `panduan/upload-cpanel.md`.
-- [ ] Tes di HP: menu, tombol WA, form Celengan Rindu (cek email masuk), halaman 404.
+- [ ] Tes di HP: menu, tombol WA, tombol unduh template, halaman 404.
 - [ ] Lighthouse mobile ≥ 90 (Chrome DevTools → Lighthouse → Mobile).
 
 ## D. Tayang
@@ -35,7 +35,7 @@ Target: `/celengan-rindu/` + form live **paling lambat 28 Des 2026** (launch 4 J
 
 ## E. Setelah tayang
 - [ ] Search Console: verifikasi domain → kirim `sitemap.xml`.
-- [ ] GA4 + event: klik WA, kirim form, unduh template. (Update `/privasi/` dulu sebelum dipasang!)
+- [ ] GA4 + event: klik WA, unduh template. (Update `/privasi/` dulu sebelum dipasang!)
 - [ ] UTM di semua tautan sosmed.
 - [ ] Tiap 2 minggu: cek Performance (impresi tinggi, posisi 2–15, CTR rendah → tulis ulang title/description).
 - [ ] Tiap 3 bulan: cek ulang artikel aturan & biaya umroh.

@@ -21,9 +21,9 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - Kode situs di folder `web/`. Wajib backup situs lama (file + database) sebelum go-live; redirect URL lama (`/paket`, `/pd/...`, `/blog-detail/...`) ke halaman baru.
 
 ## Progress web (6 Des 2026)
-- Prototype jadi: `web/index.html` (Beranda), `web/celengan-rindu/index.html` (form + cara kerja + prinsip + FAQ), `web/assets/css/style.css`, `web/assets/js/main.js`.
+- Prototype jadi: `web/index.html` (Beranda), `web/celengan-rindu/index.html` (kartu unduh + cara kerja + prinsip + FAQ), `web/assets/css/style.css`, `web/assets/js/main.js`.
 - Preview lokal: `powershell -ExecutionPolicy Bypass -File .\preview.ps1` → http://localhost:8080 (Python tidak terpasang).
-- Placeholder ditandai `GANTI` (logo, foto, cerita, PPIU, paket, action form MailerLite). Form jalan "mode demo" selama action masih `GANTI`.
+- Placeholder ditandai `GANTI` (logo, foto, cerita, PPIU, paket).
 - Semua halaman sitemap sudah ada: `/privasi/`, `/umroh/`, `/cerita/` (+ template artikel `cerita/_template/`, noindex), `/tentang/`. Menu di semua halaman sudah ke halaman masing-masing.
 - Repo GitHub (private): github.com/ceritarihlah/website-ceritarihlah, branch `main`. Commit via file pesan (`git commit -F`) karena PowerShell 5.1 merusak tanda kutip di `-m`.
 - Halaman SEO (tayang, noindex): /celengan-rindu/ (dioptimasi), /cara-menabung-untuk-umroh/, /cek-travel-umroh-resmi/, /biaya-umroh/, /umroh-ramadhan/, /umroh-pertama-kali/, /perlengkapan-umroh/, /umroh-mandiri-vs-travel/, /syarat-umroh/, /manasik-umroh/, /doa-umroh/, /umroh-lansia/, /ziarah-madinah-mekah/, /disclosure/, /haji/ (informatif), /nabung-atau-cicilan-umroh/, /perjalanan-umroh-dari-indonesia/. Kerangka /cerita/umrohkan-orang-tua/ (noindex sampai cerita diisi). Total sitemap 23 URL. Favicon sementara (web/favicon.svg + apple-touch-icon.png) dari ikon gerbang header.
@@ -33,12 +33,12 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - Baseline SEO/AEO + PageSpeed: `riset/aeo-baseline-2026-12-07.md` (0/10 pertanyaan target, brand #1, PageSpeed mobile 98-99). Cek ulang tiap bulan, berikutnya 7 Jan 2027.
 - Template Excel Celengan Rindu (lead magnet): `template/Template-Celengan-Rindu-Cerita-Rihlah.xlsx` (dari sample Deru, di-branding 7 Des 2026: logo, warna brand, kontak, catatan "alat bantu pencatatan, bukan produk tabungan", bug #VALUE! di Proyeksi kolom D diperbaiki). Dikirim di email 1 MailerLite. Link unduh: https://ceritarihlah.com/unduh/Template-Celengan-Rindu-Cerita-Rihlah.xlsx (salinan di web/unduh/, di-Disallow di robots.txt; kalau template diubah, salin ulang ke web/unduh/).
 - Nomor WA bisnis sudah terpasang (NOMOR_WA di main.js, ?v=20261207). Riset keyword kota & brand: `riset/keyword-kota-dan-brand-2026-12-07.md` (jangan bikin halaman "agen Khazzanah [kota]"; P1 berikutnya = review jujur pengalaman umroh dengan Khazzanah, butuh cerita + PT/PPIU terverifikasi).
-- Berikutnya juga: isi GANTI, sambung MailerLite, favicon + logo final, review fikih manasik/doa/ziarah oleh ustaz; lalu cabut noindex, kirim sitemap + request indexing di Search Console.
+- Berikutnya juga: isi GANTI, link lynk.id template, favicon + logo final, review fikih manasik/doa/ziarah oleh ustaz; lalu cabut noindex, kirim sitemap + request indexing di Search Console.
 
 ## Yang masih ditunggu dari Deru
 - Product knowledge Khazzanah (paket, harga, pembayaran, pembatalan, legalitas, jawaban cepat): `riset/product-knowledge-khazzanah-2026-12-07.md`. Nama PT dari situs resmi: **PT Khazzanah Al-Anshary** (Jl. Otista Raya 46B Cawang); sister company **PT Medina Global Anshary** (Medina Global Tour). Kami mitra di **kedua PT** (dikonfirmasi 7 Des 2026): di situs tulis keduanya + nomor izin masing-masing, dan tiap paket harus jelas PT penyelenggaranya. Izin (SIMPU Kemenag, via indeks pencarian 7 Des 2026): Khazzanah Al-Anshary PPIU U.115/2021 + PIHK HK-290620210001 (aktif), akreditasi A (2020); Medina Global Anshary PPIU 12780005602540002 (9 Jan 2024). Keduanya tidak di daftar hitam. Sudah DITAYANGKAN (keputusan Deru 7 Des 2026, pakai data SIMPU dulu) di footer semua halaman, /umroh/, beranda, /disclosure/, llms.txt; tetap konfirmasi dengan screenshot Satu Haji. Paket di /umroh/ & /biaya-umroh/ = data khazzanahtours.com 7 Des 2026 (berangkat 9 Jan 2027): turunkan setelah lewat.
 - Screenshot aplikasi Satu Haji untuk PT Khazzanah Al-Anshary & PT Medina Global Anshary (konfirmasi status live; nomor SK sudah tayang dari data SIMPU). Cocokkan nomor PPIU Medina (SIMPU 17 digit vs lynk.id 16 digit). Tanyakan sertifikat akreditasi terbaru + paket Ramadhan 2027 + jadwal setelah 9 Jan 2027 (kartu paket di /umroh/ harus diganti setelah tanggal itu).
-- File logo final (logo/final-gerbang-pulang/), foto Madinah/Mekah + foto diri, cerita umroh untuk semua bagian GANTI (POV Desi/Deru/berdua), kode form MailerLite (batas 20 Des 2026).
+- File logo final (logo/final-gerbang-pulang/), foto Madinah/Mekah + foto diri, cerita umroh untuk semua bagian GANTI (POV Desi/Deru/berdua), link lynk.id template (lalu hapus web/unduh/ + Disallow /unduh/ di robots.txt, atas konfirmasi Deru).
 
 ## Tools
 - Claude in Chrome sudah terhubung (jalankan `claude --chrome`). Login cPanel dilakukan Deru sendiri; jangan ubah/hapus file di cPanel tanpa konfirmasi.
