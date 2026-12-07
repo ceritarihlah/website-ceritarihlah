@@ -41,8 +41,8 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - Claude in Chrome sudah terhubung (jalankan `claude --chrome`). Login cPanel dilakukan Deru sendiri; jangan ubah/hapus file di cPanel tanpa konfirmasi.
 
 ## Status tayang (6 Des 2026)
-- Situs baru SUDAH LIVE di https://ceritarihlah.com dengan header `X-Robots-Tag: noindex` sementara (masih ada GANTI). Setelah GANTI terisi: `siapkan-upload.ps1 -Mode produksi` (tanpa -Noindex) lalu upload ulang.
+- Situs SUDAH LIVE & TERINDEKS (noindex dicabut 7 Des 2026 atas keputusan Deru, walau masih ada GANTI tampil). Upload berikutnya: `siapkan-upload.ps1 -Mode produksi -Paksa` (JANGAN pakai -Noindex lagi). /cerita/umrohkan-orang-tua/ tetap noindex via meta sampai cerita diisi.
 - Hosting DomaiNesia (akun hosting nuunna.com, banyak addon domain lain: JANGAN sentuh folder lain). Docroot: `/home/nuunnaco/ceritarihlah.com`.
 - Backup situs lama di server: `/home/nuunnaco/backup-ceritarihlah-lama-20261206.zip`, DB `nuunnaco_cerita` → `/home/nuunnaco/backup-ceritarihlah-db-20261206.sql`. File lama dipindah (bukan dihapus) ke `/home/nuunnaco/situs-lama-ceritarihlah-20261206/`.
 - Server cache CSS/JS 30 hari: naikkan `?v=` di link CSS/JS tiap kali style.css/main.js berubah.
-- Google Search Console: properti URL-prefix https://ceritarihlah.com/ sudah terverifikasi (6 Des 2026) via file `web/google601355fd825c13a7.html`. JANGAN hapus file itu. Kirim sitemap + request indexing baru setelah noindex dicabut.
+- Google Search Console: properti URL-prefix https://ceritarihlah.com/ sudah terverifikasi (6 Des 2026) via file `web/google601355fd825c13a7.html`. JANGAN hapus file itu. Sitemap dikirim 7 Des 2026; request indexing sudah: /, /umroh/, /celengan-rindu/, /cek-travel-umroh-resmi/, /biaya-umroh/. Halaman lain menyusul (kuota harian Google terbatas).
