@@ -347,3 +347,13 @@ p { margin: 0 0 1em; }
 .catatan-kecil { font-size: .85rem; color: var(--teks-pudar); margin-top: 2em; }
 .tabel--teks td:last-child { font-weight: 400; color: inherit; } /* tabel isi teks, bukan angka */
 .artikel-badan .catatan-kecil { font-size: .85rem; }
+
+/* ---------- Aksesibilitas: kontras teks emas (PageSpeed 7 Des 2026) ----------
+   Emas #C9A35B terlalu pucat untuk teks kecil. Di latar terang pakai emas tua,
+   di latar hijau pakai emas muda. Warna emas untuk tombol/hiasan tetap. */
+:root { --emas-teks: #7D5F22; }
+.label, .kartu__meta { color: var(--emas-teks); }
+.seksi--hijau .label, .hero .label, .footer .label,
+.seksi--hijau .kartu__meta, .hero .kartu__meta { color: var(--emas-muda); }
+/* Judul kolom footer: h2 (bukan h4) supaya urutan heading tidak loncat */
+.footer h2 { font-family: var(--badan); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--emas-muda); margin: 0 0 12px; font-weight: 600; }
