@@ -44,4 +44,17 @@ document.addEventListener("DOMContentLoaded", () => {
       a.rel = "noopener";
     });
   }
+
+  // 5. Catat klik penting ke Google Analytics 4 (event: klik_whatsapp, unduh_template)
+  const catat = (namaEvent) => {
+    if (typeof gtag === "function") {
+      gtag("event", namaEvent, { halaman: location.pathname });
+    }
+  };
+  document.querySelectorAll("[data-wa]").forEach((a) =>
+    a.addEventListener("click", () => catat("klik_whatsapp"))
+  );
+  document.querySelectorAll("[data-template]").forEach((a) =>
+    a.addEventListener("click", () => catat("unduh_template"))
+  );
 });

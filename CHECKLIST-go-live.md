@@ -35,7 +35,7 @@ Target: `/celengan-rindu/` + link unduh template live **paling lambat 28 Des 202
 
 ## E. Setelah tayang
 - [ ] Search Console: verifikasi domain → kirim `sitemap.xml`.
-- [ ] GA4 + event: klik WA, unduh template. (Update `/privasi/` dulu sebelum dipasang!)
+- [x] GA4 (G-V214B8WJC1) + event klik_whatsapp & unduh_template, /privasi/ diperbarui (7 Des 2026). Tandai keduanya sebagai Key event di GA4 setelah event pertama masuk.
 - [ ] UTM di semua tautan sosmed.
 - [ ] Tiap 2 minggu: cek Performance (impresi tinggi, posisi 2–15, CTR rendah → tulis ulang title/description).
 - [ ] Tiap 3 bulan: cek ulang artikel aturan & biaya umroh.
