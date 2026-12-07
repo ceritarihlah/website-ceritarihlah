@@ -1,4 +1,4 @@
-# Tutorial Setup MailerLite untuk Celengan Rindu
+﻿# Tutorial Setup MailerLite untuk Celengan Rindu
 
 Ditulis 6 Des 2026. Tampilan MailerLite bisa sedikit beda, cari menu dengan nama yang mirip.
 Target: form di ceritarihlah.com/celengan-rindu/ tersambung **paling lambat 20 Des 2026**
@@ -77,4 +77,5 @@ Kalau mendekati 250 subscriber, siap-siap upgrade ke paket berbayar atau rapikan
 ## Yang dikirim ke Rupajaya
 - [ ] Kode HTML embedded form (Langkah 5).
 - [ ] Alamat email pengirim yang dipakai (mis. `halo@ceritarihlah.com`): ini juga jadi email kontak publik di situs.
-- [ ] File `Template-Rencana-Umroh-Cerita-Rihlah.xlsx` (tidak ketemu di laptop, harusnya di folder `tabungan-umroh/`).
+- [x] File template: `template/Template-Celengan-Rindu-Cerita-Rihlah.xlsx` (siap, 7 Des 2026).
+
