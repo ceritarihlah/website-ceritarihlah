@@ -15,6 +15,36 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/css/style.css?v=20261206">
+  <!-- Data terstruktur: isinya HARUS sama dengan teks FAQ yang tampil. Ubah FAQ = ubah juga di sini. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://ceritarihlah.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Umroh bareng Khazzanah", "item": "https://ceritarihlah.com/umroh/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Bayarnya ke siapa?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Langsung ke rekening resmi atas nama perusahaan Khazzanah Group. Kami nggak pernah nerima uang pembayaran umroh ke rekening pribadi. Kalau ada yang minta transfer ke rekening pribadi atas nama Cerita Rihlah, itu bukan kami." } },
+          { "@type": "Question", "name": "Kalau daftar lewat kami, harganya lebih mahal?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Nggak. Harganya sama dengan daftar langsung. Komisi kami dibayar oleh Khazzanah, bukan ditambahkan ke harga kamu." } },
+          { "@type": "Question", "name": "Bisa daftar langsung ke Khazzanah tanpa lewat kami?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Bisa banget. Lewat kami cuma pilihan, buat yang pengen ditemani ngobrol sama orang yang udah pernah berangkat bareng mereka." } },
+          { "@type": "Question", "name": "Ada paket Ramadan 2027?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Per 7 Desember 2026, jadwal paket Ramadan 2027 belum tampil di situs Khazzanah. Biar nggak ketinggalan, tanya aja via WhatsApp." } },
+          { "@type": "Question", "name": "Bisa dicicil?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Kami sengaja nggak promosiin cicilan atau dana talangan. Kalau mau nyiapin dana pelan-pelan, pakai Celengan Rindu. Skema pembayaran resmi Khazzanah: booking seat minimal Rp3 juta, DP Rp7 juta, 70% di H-60, dan lunas H-45 sebelum berangkat." } }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
@@ -175,6 +205,7 @@
             <p>Ikut manasik, cek perlengkapan. Kami tetap bisa ditanya-tanya sampai kamu pulang.</p>
           </div>
         </div>
+        <p class="tengah" style="margin-top:24px;color:var(--teks-pudar);font-size:.9rem;max-width:720px;margin-left:auto;margin-right:auto">Jadwal pembayaran di Khazzanah (dari syarat &amp; ketentuan resminya): <strong>booking seat minimal Rp3 juta</strong> → DP Rp7 juta paling lambat 5 hari setelah booking → 70% di H-60 → <strong>lunas H-45</strong>. Bisa lewat Virtual Account (BCA, Mandiri, BSI, BNI, Muamalat, dll.). Khazzanah sendiri melarang cabang dan agen menampung dana jemaah, termasuk kami.</p>
       </div>
     </section>
 
@@ -282,7 +313,7 @@
           </details>
           <details>
             <summary>Bisa dicicil?</summary>
-            <p>Kami sengaja nggak promosiin cicilan atau dana talangan. Kalau mau nyiapin dana pelan-pelan, pakai <a href="../celengan-rindu/">Celengan Rindu</a>. Soal skema pembayaran (DP, pelunasan), detail resminya dari Khazzanah.</p>
+            <p>Kami sengaja nggak promosiin cicilan atau dana talangan. Kalau mau nyiapin dana pelan-pelan, pakai <a href="../celengan-rindu/">Celengan Rindu</a>. Skema pembayaran resmi Khazzanah: booking seat minimal Rp3 juta, DP Rp7 juta, 70% di H-60, dan lunas H-45 sebelum berangkat.</p>
           </details>
         </div>
         <div class="tengah" style="margin-top:40px">
