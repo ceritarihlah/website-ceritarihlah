@@ -30,7 +30,7 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - Berikutnya juga: isi GANTI, sambung MailerLite, email kontak publik, favicon + logo final, review fikih manasik/doa/ziarah oleh ustaz; lalu cabut noindex, kirim sitemap + request indexing di Search Console.
 
 ## Yang masih ditunggu dari Deru
-- **PENTING:** nama PT + izin PPIU Khazzanah Group. Pastikan bukan PT Khazanah Tamma Internasional (Hanania), yang akses Siskopatuh-nya diblokir Kemenhaj 1 Sep 2026. Detail: `riset/verifikasi-regulasi-2026-12-06.md`.
+- **PENTING:** nama PT + izin PPIU Khazzanah Group. Pastikan bukan PT Khazanah Tamma Internasional (Hanania), yang akses Siskopatuh-nya diblokir Kemenhaj 1 Sep 2026. Detail: `riset/verifikasi-regulasi-2026-12-06.md`. Nama mirip lain yang muncul: PT Khazzanah Al Anshary (autocomplete) dan PT Khazzanah Umroh (Kontan 2024); autocomplete juga memuat "khazzanah tour bermasalah". Lihat `riset/keyword-kota-dan-brand-2026-12-07.md`.
 - File logo final (logo/final-gerbang-pulang/), foto Madinah/Mekah + foto diri, cerita umroh 2-3 paragraf, nomor WA bisnis, detail paket Khazzanah aktif + nomor PPIU.
 
 ## Tools
