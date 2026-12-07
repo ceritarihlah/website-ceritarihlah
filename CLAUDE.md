@@ -25,9 +25,8 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - Placeholder ditandai `GANTI` (logo, foto, cerita, `NOMOR_WA` di main.js, PPIU, paket, action form MailerLite). Form jalan "mode demo" selama action masih `GANTI`.
 - Semua halaman sitemap sudah ada: `/privasi/`, `/umroh/`, `/cerita/` (+ template artikel `cerita/_template/`, noindex), `/tentang/`. Menu di semua halaman sudah ke halaman masing-masing.
 - Repo GitHub (private): github.com/ceritarihlah/website-ceritarihlah, branch `main`. Commit via file pesan (`git commit -F`) karena PowerShell 5.1 merusak tanda kutip di `-m`.
-- Halaman SEO (tayang, noindex): /celengan-rindu/ (dioptimasi), /cara-menabung-untuk-umroh/, /cek-travel-umroh-resmi/, /biaya-umroh/, /umroh-ramadhan/, /umroh-pertama-kali/, /perlengkapan-umroh/, /umroh-mandiri-vs-travel/, /syarat-umroh/, /manasik-umroh/, /doa-umroh/, /umroh-lansia/, /ziarah-madinah-mekah/, /disclosure/. Kerangka /cerita/umrohkan-orang-tua/ (noindex sampai cerita diisi). Total sitemap 20 URL.
+- Halaman SEO (tayang, noindex): /celengan-rindu/ (dioptimasi), /cara-menabung-untuk-umroh/, /cek-travel-umroh-resmi/, /biaya-umroh/, /umroh-ramadhan/, /umroh-pertama-kali/, /perlengkapan-umroh/, /umroh-mandiri-vs-travel/, /syarat-umroh/, /manasik-umroh/, /doa-umroh/, /umroh-lansia/, /ziarah-madinah-mekah/, /disclosure/, /haji/ (informatif), /nabung-atau-cicilan-umroh/. Kerangka /cerita/umrohkan-orang-tua/ (noindex sampai cerita diisi). Total sitemap 22 URL. Favicon sementara (web/favicon.svg + apple-touch-icon.png) dari ikon gerbang header.
 - Pola tiap halaman: jawaban-dulu, tabel, GANTI cerita Deru, FAQ + JSON-LD (harus sama persis dengan teks), sumber, CTA ganda; sambungkan ke /umroh/, sitemap.xml, llms.txt.
-- Ide halaman berikutnya: /haji/ (informatif), nabung vs cicilan umroh.
 - Berikutnya juga: isi GANTI, sambung MailerLite, email kontak publik, favicon + logo final, review fikih manasik/doa/ziarah oleh ustaz; lalu cabut noindex, kirim sitemap + request indexing di Search Console.
 
 ## Yang masih ditunggu dari Deru
