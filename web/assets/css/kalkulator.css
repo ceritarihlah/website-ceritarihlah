@@ -1,0 +1,42 @@
+/* Kalkulator Tabungan Umroh — hanya dipakai di /kalkulator-tabungan-umroh/ */
+.kalk { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+.kalk .form-kartu { box-shadow: none; border: 1px solid rgba(31, 77, 58, .12); }
+.kalk-mode { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: var(--krem); padding: 5px; border-radius: 999px; margin-bottom: 20px; }
+.kalk-mode button { border: 0; border-radius: 999px; padding: .65em 1em; font: inherit; font-weight: 600; font-size: .92rem; background: transparent; color: var(--hijau); cursor: pointer; }
+.kalk-mode button[aria-pressed="true"] { background: var(--hijau); color: var(--krem); }
+.kalk .dua { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.field .rp { position: relative; }
+.field .rp span { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--teks-pudar); font-size: .95rem; }
+.field .rp input { padding-left: 42px; }
+.field input[type="range"] { padding: 0; border: 0; box-shadow: none; accent-color: var(--hijau); height: 28px; }
+.kalk-durasi { display: flex; justify-content: space-between; align-items: baseline; }
+.kalk-durasi strong { font-family: var(--judul); color: var(--hijau); font-size: 1.1rem; }
+.kalk details { margin-top: 6px; }
+.kalk details summary { cursor: pointer; font-weight: 600; font-size: .9rem; color: var(--hijau); margin-bottom: 12px; }
+
+.kalk-hasil { position: sticky; top: 92px; background: var(--hijau); color: var(--krem); border-radius: var(--radius); padding: 28px; }
+.kalk-hasil .label { color: var(--emas-muda); }
+.kalk-hasil__angka { font-family: var(--judul); font-weight: 600; font-size: clamp(2.1rem, 4.5vw, 2.9rem); color: #fff; line-height: 1.1; margin: .15em 0 .2em; font-variant-numeric: tabular-nums; }
+.kalk-hasil__sub { color: var(--emas-muda); font-size: .95rem; margin: 0 0 18px; }
+.kalk-rinci { list-style: none; padding: 0; margin: 0; font-size: .93rem; }
+.kalk-rinci li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid rgba(246, 239, 226, .14); }
+.kalk-rinci li span:last-child { font-weight: 600; font-variant-numeric: tabular-nums; }
+.kalk-rinci li.total { border-bottom: 0; padding-top: 12px; font-size: 1rem; color: #fff; }
+.kalk-rinci li[hidden] { display: none; }
+.kalk-hasil .catatan { font-size: .8rem; color: var(--emas-muda); opacity: .85; margin: 16px 0 0; }
+.kalk-hasil .tombol { width: 100%; justify-content: center; margin-top: 18px; }
+
+.tabel-gulir { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.tabel--lebar { max-width: none; min-width: 560px; }
+.tabel--lebar td, .tabel--lebar th { white-space: nowrap; }
+.tabel--lebar td:last-child { font-weight: 600; }
+.tabel--lebar td:nth-child(3) { font-weight: 600; color: var(--hijau); }
+.ringkas .baris-lanjut { display: none; }
+
+@media (max-width: 860px) {
+  .kalk { grid-template-columns: minmax(0, 1fr); }
+  .kalk-hasil { position: static; }
+}
+@media (max-width: 480px) {
+  .kalk-mode button { font-size: .8rem; padding: .6em .5em; line-height: 1.25; }
+}

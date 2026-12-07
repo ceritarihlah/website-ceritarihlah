@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!--
+    ALAT (kalkulator) + artikel pendek, format jawaban-dulu.
+    Keyword utama: "kalkulator tabungan umroh" / "simulasi tabungan umroh".
+    JANGAN menarget "nabung umroh per bulan" (milik /celengan-rindu/) atau "cara menabung untuk umroh" (milik /cara-menabung-untuk-umroh/).
+    Hitungan di assets/js/kalkulator.js. Contoh angka di HTML (jawaban singkat, tabel contoh, FAQ) HARUS sama dengan hasil kalkulator untuk nilai bawaan.
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google Analytics 4 (G-V214B8WJC1). Disebut di /privasi/. -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V214B8WJC1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-V214B8WJC1");
+  </script>
+  <title>Kalkulator Tabungan Umroh: Simulasi Nabung per Bulan</title>
+  <meta name="description" content="Kalkulator tabungan umroh: hitung target biaya, setoran per bulan, dan kapan dana lengkap. Simulasi nabung tanpa bunga atau cicilan, plus rincian tiap bulan.">
+  <link rel="canonical" href="https://ceritarihlah.com/kalkulator-tabungan-umroh/">
+  <meta property="og:title" content="Kalkulator Tabungan Umroh: Simulasi Nabung per Bulan">
+  <meta property="og:description" content="Isi biaya, jumlah jemaah, dan kapan mau berangkat. Kalkulator langsung hitung setoran per bulan dan rinciannya, tanpa bunga atau cicilan.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ceritarihlah.com/kalkulator-tabungan-umroh/">
+  <meta property="og:image" content="https://ceritarihlah.com/assets/img/mockup-celengan-rindu.jpg">
+
+  <!-- Data terstruktur: isinya HARUS sama dengan teks yang tampil. Ubah FAQ = ubah juga di sini. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Kalkulator Tabungan Umroh",
+        "url": "https://ceritarihlah.com/kalkulator-tabungan-umroh/",
+        "description": "Kalkulator tabungan umroh: hitung target biaya, setoran per bulan, dan kapan dana lengkap. Simulasi nabung tanpa bunga atau cicilan, plus rincian tiap bulan.",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Semua (berjalan di browser)",
+        "inLanguage": "id",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "IDR" },
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-07",
+        "author": { "@type": "Organization", "name": "Cerita Rihlah", "url": "https://ceritarihlah.com/tentang/" },
+        "publisher": { "@type": "Organization", "name": "Cerita Rihlah", "url": "https://ceritarihlah.com/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://ceritarihlah.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Kalkulator Tabungan Umroh", "item": "https://ceritarihlah.com/kalkulator-tabungan-umroh/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Bagaimana cara menghitung tabungan umroh per bulan?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Jumlahkan biaya paket, biaya tambahan, dan dana cadangan untuk semua jemaah, kurangi dengan tabungan yang sudah ada, lalu bagi dengan jumlah bulan sampai dana harus lengkap. Contoh: target Rp34.650.000 dalam 24 bulan berarti sekitar Rp1.444.000 per bulan." } },
+          { "@type": "Question", "name": "Kenapa perlu dana cadangan?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Untuk jaga-jaga kalau harga paket, kurs, atau biaya dokumen naik, dan untuk keperluan yang tidak terduga. Kalkulator ini memakai 5% sebagai angka awal, dan bisa kamu ubah." } },
+          { "@type": "Question", "name": "Apakah kalkulator ini menghitung bunga atau bagi hasil?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Tidak. Kalkulator ini menghitung setoran tanpa bunga atau bagi hasil, supaya hasilnya tidak terlalu optimis. Kalau tabunganmu mendapat bagi hasil, anggap itu bonus." } },
+          { "@type": "Question", "name": "Apakah ini sama dengan simulasi cicilan umroh?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Bukan. Ini simulasi menabung dulu, bukan berutang. Tidak ada bunga, margin, atau cicilan yang masih jalan setelah pulang." } },
+          { "@type": "Question", "name": "Kenapa dana sebaiknya lengkap sebelum tanggal berangkat?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Karena travel biasanya meminta pelunasan sekitar 1 sampai 2 bulan sebelum berangkat. Jadi hitung jumlah bulan sampai batas pelunasan, bukan sampai tanggal berangkat. Cek batas pelunasan di syarat dan ketentuan travelmu." } },
+          { "@type": "Question", "name": "Apakah angka yang saya isi disimpan?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Tidak. Semua hitungan berjalan di browser kamu, dan angka yang kamu isi tidak dikirim ke server kami." } }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261207">
+  <link rel="stylesheet" href="../assets/css/kalkulator.css?v=20261207">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="wadah header__isi">
+      <a href="../" class="logo" aria-label="Cerita Rihlah, ke beranda">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M7 37V18a13 13 0 0 1 26 0v19" fill="none" stroke="#1F4D3A" stroke-width="3"/>
+          <path d="M17.5 37 19 22h2l1.5 15z" fill="#C9A35B"/>
+        </svg>
+        <span>Cerita Rihlah</span>
+      </a>
+      <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="nav">
+        <a href="../cerita/">Cerita</a>
+        <a href="../tentang/">Tentang</a>
+        <a href="../umroh/">Umroh</a>
+        <a href="../celengan-rindu/" class="tombol tombol--hijau">Celengan Rindu</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <!-- ===== JUDUL ===== -->
+      <header class="seksi artikel-kepala">
+        <div class="wadah artikel">
+          <span class="label">Alat hitung</span>
+          <h1>Kalkulator Tabungan Umroh: Simulasi Nabung per Bulan</h1>
+          <p class="artikel-info">Oleh Cerita Rihlah · Terbit <time datetime="2026-12-07">7 Desember 2026</time> · Diperbarui <time datetime="2026-12-07">7 Desember 2026</time></p>
+          <!-- ===== JAWABAN SINGKAT ===== -->
+          <p class="artikel-pembuka"><strong>Jawaban singkat:</strong> setoran per bulan = (biaya paket + biaya tambahan + dana cadangan − tabungan yang sudah ada) ÷ jumlah bulan sampai dana harus lengkap. Contoh: 1 orang, paket Rp30 juta, tambahan Rp3 juta, cadangan 5%, belum punya tabungan, dan dana lengkap dalam 24 bulan berarti nabung sekitar <strong>Rp1.444.000 per bulan</strong>. Ubah angkanya di kalkulator di bawah.</p>
+        </div>
+      </header>
+
+      <!-- ===== KALKULATOR ===== -->
+      <section class="seksi seksi--putih" aria-labelledby="judul-kalk">
+        <div class="wadah">
+          <h2 id="judul-kalk" class="label" style="font-family:var(--badan)">Hitung tabunganmu</h2>
+          <div class="kalk">
+            <form class="form-kartu" id="kalk" novalidate>
+              <div class="kalk-mode" role="group" aria-label="Cara menghitung">
+                <button type="button" data-mode="waktu" aria-pressed="true">Mau berangkat kapan?</button>
+                <button type="button" data-mode="mampu" aria-pressed="false">Sanggup nabung berapa?</button>
+              </div>
+
+              <div class="dua">
+                <div class="field">
+                  <label for="jamaah">Jumlah jemaah</label>
+                  <input id="jamaah" type="number" min="1" max="20" value="1" inputmode="numeric">
+                </div>
+                <div class="field">
+                  <label for="cadangan">Dana cadangan</label>
+                  <select id="cadangan">
+                    <option value="0">0%</option>
+                    <option value="5" selected>5%</option>
+                    <option value="10">10%</option>
+                    <option value="15">15%</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="paket">Biaya paket per orang</label>
+                <div class="rp"><span>Rp</span><input id="paket" type="text" inputmode="numeric" data-rupiah value="30.000.000"></div>
+                <small>Angka contoh. Lihat <a href="../biaya-umroh/">biaya umroh dan harga paket terbaru</a>.</small>
+              </div>
+              <div class="field">
+                <label for="tambahan">Biaya tambahan per orang</label>
+                <div class="rp"><span>Rp</span><input id="tambahan" type="text" inputmode="numeric" data-rupiah value="3.000.000"></div>
+                <small>Paspor, vaksin, perlengkapan, uang saku, biaya wajib dari travel.</small>
+              </div>
+              <div class="field">
+                <label for="ada">Tabungan yang sudah ada</label>
+                <div class="rp"><span>Rp</span><input id="ada" type="text" inputmode="numeric" data-rupiah value="0"></div>
+              </div>
+
+              <div class="field" id="grup-waktu">
+                <div class="kalk-durasi"><label for="durasi">Dana lengkap dalam</label><strong id="durasi-teks">24 bulan</strong></div>
+                <input id="durasi" type="range" min="3" max="60" step="1" value="24">
+                <small>Hitung sampai batas pelunasan travel (biasanya 1–2 bulan sebelum berangkat), bukan sampai tanggal berangkat.</small>
+              </div>
+              <div class="field" id="grup-mampu" hidden>
+                <label for="mampu">Sanggup nabung per bulan</label>
+                <div class="rp"><span>Rp</span><input id="mampu" type="text" inputmode="numeric" data-rupiah value="1.000.000"></div>
+              </div>
+
+              <details>
+                <summary>Pengaturan lanjutan</summary>
+                <div class="field">
+                  <label for="naik">Perkiraan kenaikan harga per tahun</label>
+                  <select id="naik">
+                    <option value="0" selected>0% (tidak dihitung)</option>
+                    <option value="3">3%</option>
+                    <option value="5">5%</option>
+                    <option value="10">10%</option>
+                  </select>
+                  <small>Kalau diisi, target ikut naik sesuai lamanya menabung. Ini perkiraan, bukan data resmi.</small>
+                </div>
+              </details>
+            </form>
+
+            <!-- Hasil: diisi oleh kalkulator.js -->
+            <div class="kalk-hasil" aria-live="polite">
+              <span class="label" id="hasil-label">Setoran per bulan</span>
+              <p class="kalk-hasil__angka" id="hasil-utama">Rp1.444.000</p>
+              <p class="kalk-hasil__sub" id="hasil-sub">selama 24 bulan</p>
+              <ul class="kalk-rinci">
+                <li><span>Biaya paket + tambahan</span><span id="r-biaya">Rp33.000.000</span></li>
+                <li><span>Dana cadangan</span><span id="r-cadangan">Rp1.650.000</span></li>
+                <li id="r-naik-baris" hidden><span>Perkiraan kenaikan harga</span><span id="r-naik">Rp0</span></li>
+                <li><span>Target tabungan</span><span id="r-target">Rp34.650.000</span></li>
+                <li><span>Tabungan yang sudah ada</span><span id="r-ada">− Rp0</span></li>
+                <li><span>Kekurangan</span><span id="r-kurang">Rp34.650.000</span></li>
+                <li class="total"><span>Setara per minggu</span><span id="r-minggu">Rp333.231</span></li>
+                <li class="total"><span>Setara per hari</span><span id="r-hari">Rp47.474</span></li>
+              </ul>
+              <p class="catatan">Setoran dibulatkan ke atas ke ribuan. Tanpa bunga atau bagi hasil. Angka yang kamu isi tidak dikirim ke mana pun.</p>
+              <a href="../celengan-rindu/" class="tombol tombol--emas">Catat setorannya di Celengan Rindu</a>
+            </div>
+          </div>
+
+          <!-- ===== RINCIAN PER BULAN ===== -->
+          <h2 style="font-size:1.45rem;margin-top:2.2em">Rincian tabungan per bulan</h2>
+          <p id="rincian-kosong" class="artikel-info" hidden>Rincian muncul kalau masih ada kekurangan dan setoran per bulan sudah terisi.</p>
+          <div class="tabel-gulir">
+            <table class="tabel tabel--lebar ringkas" id="tabel-rincian">
+              <thead><tr><th scope="col">Bulan ke</th><th scope="col">Bulan</th><th scope="col">Setoran</th><th scope="col">Terkumpul</th><th scope="col">Sisa</th><th scope="col">Progres</th></tr></thead>
+              <tbody id="rincian"></tbody>
+            </table>
+          </div>
+          <button type="button" class="tombol tombol--garis" id="tampil-semua" hidden>Tampilkan semua bulan</button>
+
+          <!-- ===== PERBANDINGAN DURASI ===== -->
+          <h2 style="font-size:1.45rem;margin-top:2.2em">Kalau waktunya beda, setorannya jadi berapa?</h2>
+          <div class="tabel-gulir">
+            <table class="tabel tabel--lebar" style="max-width:640px;min-width:420px">
+              <thead><tr><th scope="col">Dana lengkap dalam</th><th scope="col">Sekitar</th><th scope="col">Setoran per bulan</th></tr></thead>
+              <tbody id="perbandingan"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <div class="seksi artikel-badan">
+        <div class="wadah artikel">
+
+          <!-- ===== CARA HITUNG (teks statis, terbaca tanpa JS) ===== -->
+          <h2>Cara kalkulator ini menghitung</h2>
+          <ol>
+            <li><strong>Biaya:</strong> (biaya paket + biaya tambahan) × jumlah jemaah.</li>
+            <li><strong>Target tabungan:</strong> biaya + dana cadangan (persen dari biaya). Kalau kamu isi perkiraan kenaikan harga, target ikut naik sesuai lama menabung.</li>
+            <li><strong>Kekurangan:</strong> target tabungan − tabungan yang sudah ada.</li>
+            <li><strong>Setoran per bulan:</strong> kekurangan ÷ jumlah bulan, dibulatkan ke atas ke ribuan.</li>
+          </ol>
+          <p>Mode <strong>"Sanggup nabung berapa?"</strong> kebalikannya: dari setoran yang kamu sanggupi, kalkulator mencari bulan ke berapa tabunganmu menyentuh target.</p>
+
+          <table class="tabel">
+            <caption>Contoh: 1 orang, paket Rp30 juta + tambahan Rp3 juta, cadangan 5% (target Rp34.650.000), belum ada tabungan. Angka contoh, bukan harga paket.</caption>
+            <thead><tr><th scope="col">Dana lengkap dalam</th><th scope="col">Setoran per bulan</th></tr></thead>
+            <tbody>
+              <tr><td>12 bulan</td><td>Rp2.888.000</td></tr>
+              <tr><td>18 bulan</td><td>Rp1.925.000</td></tr>
+              <tr><td>24 bulan</td><td>Rp1.444.000</td></tr>
+              <tr><td>36 bulan</td><td>Rp963.000</td></tr>
+              <tr><td>48 bulan</td><td>Rp722.000</td></tr>
+            </tbody>
+          </table>
+
+          <h2>Biar hitungannya nggak meleset</h2>
+          <ul>
+            <li><strong>Pakai harga paket asli</strong> dari travel berizin, bukan perkiraan. Cek dulu izinnya lewat panduan <a href="../cek-travel-umroh-resmi/">cara cek travel umroh resmi</a>.</li>
+            <li><strong>Jangan lupa biaya di luar paket:</strong> paspor, vaksin meningitis, perlengkapan, dan uang saku. Daftarnya ada di <a href="../perlengkapan-umroh/">checklist perlengkapan umroh</a>.</li>
+            <li><strong>Hitung sampai batas pelunasan</strong>, bukan sampai tanggal berangkat.</li>
+            <li><strong>Simpan di rekening terpisah</strong> atas nama sendiri. Langkah lengkapnya di <a href="../cara-menabung-untuk-umroh/">cara menabung untuk umroh</a>.</li>
+            <li>Sedang menimbang pakai cicilan? Baca dulu <a href="../nabung-atau-cicilan-umroh/">nabung atau cicilan umroh</a>.</li>
+          </ul>
+          <p class="catatan-kecil">Kalkulator ini alat bantu hitung, bukan produk tabungan, investasi, atau penawaran kredit. Cerita Rihlah tidak menerima, menghimpun, atau mengelola dana jemaah.</p>
+
+          <!-- ===== FAQ ===== -->
+          <h2>Pertanyaan yang sering muncul</h2>
+          <div class="faq" style="margin:0">
+            <details>
+              <summary>Bagaimana cara menghitung tabungan umroh per bulan?</summary>
+              <p>Jumlahkan biaya paket, biaya tambahan, dan dana cadangan untuk semua jemaah, kurangi dengan tabungan yang sudah ada, lalu bagi dengan jumlah bulan sampai dana harus lengkap. Contoh: target Rp34.650.000 dalam 24 bulan berarti sekitar Rp1.444.000 per bulan.</p>
+            </details>
+            <details>
+              <summary>Kenapa perlu dana cadangan?</summary>
+              <p>Untuk jaga-jaga kalau harga paket, kurs, atau biaya dokumen naik, dan untuk keperluan yang tidak terduga. Kalkulator ini memakai 5% sebagai angka awal, dan bisa kamu ubah.</p>
+            </details>
+            <details>
+              <summary>Apakah kalkulator ini menghitung bunga atau bagi hasil?</summary>
+              <p>Tidak. Kalkulator ini menghitung setoran tanpa bunga atau bagi hasil, supaya hasilnya tidak terlalu optimis. Kalau tabunganmu mendapat bagi hasil, anggap itu bonus.</p>
+            </details>
+            <details>
+              <summary>Apakah ini sama dengan simulasi cicilan umroh?</summary>
+              <p>Bukan. Ini simulasi menabung dulu, bukan berutang. Tidak ada bunga, margin, atau cicilan yang masih jalan setelah pulang.</p>
+            </details>
+            <details>
+              <summary>Kenapa dana sebaiknya lengkap sebelum tanggal berangkat?</summary>
+              <p>Karena travel biasanya meminta pelunasan sekitar 1 sampai 2 bulan sebelum berangkat. Jadi hitung jumlah bulan sampai batas pelunasan, bukan sampai tanggal berangkat. Cek batas pelunasan di syarat dan ketentuan travelmu.</p>
+            </details>
+            <details>
+              <summary>Apakah angka yang saya isi disimpan?</summary>
+              <p>Tidak. Semua hitungan berjalan di browser kamu, dan angka yang kamu isi tidak dikirim ke server kami.</p>
+            </details>
+          </div>
+
+        </div>
+      </div>
+    </article>
+
+    <!-- ===== CTA GANDA: belum siap → template, sudah siap → WA ===== -->
+    <section class="seksi seksi--hijau">
+      <div class="wadah dua-kolom">
+        <div>
+          <span class="label">Sudah ketemu angkanya?</span>
+          <h2>Catat tiap setoran di Celengan Rindu</h2>
+          <p class="lead">Template Excel yang nyimpen rencana ini, nyatet tiap setoran, dan nunjukin progres sampai dana lengkap. Uangnya tetap di rekening kamu sendiri.</p>
+          <div class="grup-tombol">
+            <a href="../celengan-rindu/" class="tombol tombol--emas">Ambil template-nya</a>
+          </div>
+        </div>
+        <div>
+          <span class="label">Sudah siap berangkat?</span>
+          <h2>Tanya paket via WhatsApp</h2>
+          <p class="lead">Mau cocokin hasil hitunganmu dengan harga paket dan jadwal yang ada? Chat kami.</p>
+          <div class="grup-tombol">
+            <a href="#" data-wa="Assalamualaikum, gw habis pakai kalkulator tabungan umroh, mau tanya paket" class="tombol tombol--garis">Chat WhatsApp</a>
+          </div>
+          <p class="hero__catatan">Kami mitra referral <a href="../umroh/" style="color:inherit">Khazzanah Group</a> dan dapat komisi kalau kamu berangkat atas rekomendasi kami. <a href="../disclosure/" style="color:inherit">Baca disclosure</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="wadah">
+      <div class="footer__grid">
+        <div>
+          <a href="../" class="logo">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 37V18a13 13 0 0 1 26 0v19" fill="none" stroke="#F6EFE2" stroke-width="3"/><path d="M17.5 37 19 22h2l1.5 15z" fill="#C9A35B"/></svg>
+            <span>Cerita Rihlah</span>
+          </a>
+          <p style="margin-top:14px">Setiap Rindu Punya Jalan Pulang. Cerita umroh kami berdua.</p>
+        </div>
+        <div>
+          <h2>Jelajahi</h2>
+          <ul>
+            <li><a href="../cerita/">Cerita</a></li>
+            <li><a href="../tentang/">Tentang</a></li>
+            <li><a href="../umroh/">Umroh</a></li>
+            <li><a href="../celengan-rindu/">Celengan Rindu</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Terhubung</h2>
+          <ul>
+            <li><a href="https://instagram.com/ceritarihlah" target="_blank" rel="noopener">Instagram @ceritarihlah</a></li>
+            <li><a href="https://www.threads.net/@ceritarihlah" target="_blank" rel="noopener">Threads @ceritarihlah</a></li>
+            <li><a href="#" data-wa>WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bawah">
+        © <span data-tahun>2026</span> Cerita Rihlah. · <a href="../privasi/">Kebijakan Privasi</a> · <a href="../disclosure/">Disclosure</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="wa-float" data-wa aria-label="Chat WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>
+  </a>
+
+  <script src="../assets/js/main.js?v=2026120703"></script>
+  <script src="../assets/js/kalkulator.js?v=20261207"></script>
+</body>
+</html>
