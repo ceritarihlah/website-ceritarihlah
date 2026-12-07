@@ -42,4 +42,5 @@ Pencarian brand "cerita rihlah" sudah #1, tapi judul yang tampil masih dari situ
 
 /umroh/: FCP 1,5 dtk · LCP 1,5 dtk · TBT 0 ms · CLS 0 · Speed Index 3,8 dtk.
 Temuan aksesibilitas (kontras teks emas kecil, heading footer h4) sudah diperbaiki di commit 4e34c07 (style.css?v=20261207).
+Setelah upload (7 Des 2026, 19.05): Beranda mobile = **99 / 100 / 100 / 100**.
 Sisa saran performa: Google Fonts render-blocking (dampak kecil, skor sudah ≥98).
