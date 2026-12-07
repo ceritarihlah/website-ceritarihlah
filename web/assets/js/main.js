@@ -4,9 +4,8 @@
 // Nomor WA bisnis format internasional tanpa "+" / "0" depan, contoh: 6281234567890
 const NOMOR_WA = "6285721040605"; // 0857-2104-0605
 
-// Link unduh template Celengan Rindu. Isi dengan link lynk.id kalau sudah ada,
-// contoh: "https://lynk.id/ceritarihlah/xxxx". Kosong = pakai file di situs (/unduh/).
-const LINK_TEMPLATE = "";
+// Link template Celengan Rindu di lynk.id (dipakai semua tombol [data-template]).
+const LINK_TEMPLATE = "https://lynk.id/ceritarihlah/wz2d8g0gxer2"; // produk "Celengan Rindu: Template Tabungan Umroh"
 
 document.addEventListener("DOMContentLoaded", () => {
   // 1. Menu mobile buka/tutup
