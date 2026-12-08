@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 3. Semua link WhatsApp: isi nomor + pesan pembuka otomatis
   document.querySelectorAll("[data-wa]").forEach((a) => {
-    const pesan = a.dataset.wa || "Assalamualaikum, gw dapet info dari ceritarihlah.com";
+    const pesan = a.dataset.wa || "Assalamualaikum, saya dapat info dari ceritarihlah.com";
     a.href = `https://wa.me/${NOMOR_WA}?text=${encodeURIComponent(pesan)}`;
     a.target = "_blank";
     a.rel = "noopener";
