@@ -13,8 +13,7 @@
 param(
   [Parameter(Mandatory = $true)][ValidateSet("staging", "produksi")][string]$Mode,
   [switch]$Paksa,   # produksi tetap dibuat walau masih ada GANTI (tidak disarankan)
-  [switch]$Noindex,  # produksi + header noindex: tayang di domain utama tapi belum diindeks Google
-  [switch]$BekalPulang  # ikutkan /bekal-pulang/ ke ZIP. JANGAN dipakai sebelum Khazzanah setuju (lihat panduan/bekal-pulang-aktivasi.md)
+  [switch]$Noindex  # produksi + header noindex: tayang di domain utama tapi belum diindeks Google
 )
 # Tayang + noindex boleh walau masih ada GANTI (Google tidak mengindeks placeholder)
 if ($Mode -eq "produksi" -and $Noindex) { $Paksa = $true }
@@ -30,7 +29,6 @@ Write-Host "`n== Cek placeholder GANTI ==" -ForegroundColor Cyan
 $masalah = @()
 Get-ChildItem $web -Recurse -File -Include *.html, *.js, *.txt, *.xml |
   Where-Object { $_.FullName -notmatch '\\cerita\\_template\\' } |
-  Where-Object { $BekalPulang -or $_.FullName -notmatch '\\bekal-pulang\\' } |
   ForEach-Object {
     $isi = [IO.File]::ReadAllText($_.FullName, $utf8)
     $isi = [regex]::Replace($isi, '(?s)<!--.*?-->', '')          # buang komentar HTML
@@ -59,12 +57,6 @@ Copy-Item $web $tmp -Recurse
 $tmp = (Get-Item $tmp).FullName   # pakai path panjang (bukan 8.3), supaya nama file di ZIP benar
 # Template cerita tidak perlu ikut ke server
 Remove-Item (Join-Path $tmp "cerita\_template") -Recurse -Force -ErrorAction SilentlyContinue
-# Bekal Pulang belum boleh tayang sampai Khazzanah setuju: jangan ikut ke server kecuali -BekalPulang
-if (-not $BekalPulang) {
-  Remove-Item (Join-Path $tmp "bekal-pulang") -Recurse -Force -ErrorAction SilentlyContinue
-  Remove-Item (Join-Path $tmp "assets\css\bekal-pulang.css") -Force -ErrorAction SilentlyContinue
-  Write-Host "Bekal Pulang TIDAK ikut ZIP (belum tayang)." -ForegroundColor Yellow
-}
 
 # ---------- 3. Khusus staging: .htaccess versi uji coba ----------
 if ($Mode -eq "staging") {

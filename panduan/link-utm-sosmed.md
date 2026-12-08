@@ -47,6 +47,7 @@ Ganti `instagram`/`story` sesuai tempat postingnya.
 | Umroh pertama kali | https://ceritarihlah.com/umroh-pertama-kali/?utm_source=instagram&utm_medium=post&utm_campaign=pertama-kali |
 | Umroh orang tua / lansia | https://ceritarihlah.com/umroh-lansia/?utm_source=instagram&utm_medium=post&utm_campaign=lansia |
 | Doa & manasik | https://ceritarihlah.com/manasik-umroh/?utm_source=instagram&utm_medium=post&utm_campaign=manasik |
+| Bekal Pulang (bonus jamaah) | https://ceritarihlah.com/bekal-pulang/?utm_source=instagram&utm_medium=post&utm_campaign=bekal-pulang |
 
 Contoh WhatsApp broadcast / status:
 https://ceritarihlah.com/kalkulator-tabungan-umroh/?utm_source=whatsapp&utm_medium=broadcast&utm_campaign=kalkulator

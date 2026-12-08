@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Tambah <url> baru setiap ada artikel cerita baru, lalu update <lastmod>. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ceritarihlah.com/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://ceritarihlah.com/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://ceritarihlah.com/celengan-rindu/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://ceritarihlah.com/biaya-umroh/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://ceritarihlah.com/biaya-umroh/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://ceritarihlah.com/umroh-ramadhan/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://ceritarihlah.com/umroh-pertama-kali/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://ceritarihlah.com/perlengkapan-umroh/</loc><lastmod>2026-12-08</lastmod></url>
@@ -23,6 +23,7 @@
   <url><loc>https://ceritarihlah.com/cerita/umrohkan-orang-tua/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://ceritarihlah.com/tentang/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://ceritarihlah.com/umroh/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://ceritarihlah.com/privasi/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://ceritarihlah.com/disclosure/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://ceritarihlah.com/bekal-pulang/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://ceritarihlah.com/privasi/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://ceritarihlah.com/disclosure/</loc><lastmod>2026-12-08</lastmod></url>
 </urlset>
