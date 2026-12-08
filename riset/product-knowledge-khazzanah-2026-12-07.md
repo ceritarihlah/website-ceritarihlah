@@ -169,3 +169,14 @@ Paket wisata halal (Malaysia–Singapura–Thailand, Tiongkok), badal haji & bad
 
 ---
 Sumber: [khazzanahtours.com](https://khazzanahtours.com/) (beranda, paket umrah, detail paket 5402–5405, paket haji, Tentang Kami, Metode Pembayaran, Syarat & Ketentuan) · [medinaglobaltour.com](https://medinaglobaltour.com/) (beranda, Tentang Kami, Umroh, Syarat & Ketentuan) · [EMIS, profil PT Khazzanah Al-Anshary](https://www.emis.cn/php/company-profile/ID/Pt_Khazzanah_Al-Anshary_en_21601637.html). Dicek 7 Desember 2026.
+
+## Pengalaman kami sendiri (umroh November 2026, Medina Global Tour)
+
+Kesan langsung Deru (8 Des 2026), dipakai di /umroh/ bagian "Kami rekomendasiin karena udah ngerasain sendiri". Bahan utama halaman review P1 "Pengalaman umroh kami dengan Medina Global Tour".
+
+1. Mutawif: Ust. Thohir, kompeten dan profesional saat tawaf sampai selesai sa'i dan tahallul.
+2. Umroh wajib pakai transmitter, jadi lebih nyaman mengikuti semua rangkaian.
+3. Tour leader: Gus Chaezam, bertanggung jawab sejak keberangkatan, selama di Madinah dan Mekah, sampai tiba kembali di tanah air.
+4. Hotel Madinah sangat dekat (dengan masjid), hotel Mekah tidak terlalu jauh. Nama hotel & jarak persis belum ada.
+
+Belum ada: nama hotel, jarak, maskapai, menu/makan, hal yang kurang. Jangan ditambah tanpa konfirmasi.
