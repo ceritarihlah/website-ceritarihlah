@@ -3,6 +3,7 @@
 **Status: TAYANG sejak 8 Des 2026** (keputusan Deru: 7 poin Khazzanah & perjanjian
 mitra sudah beres; S&K berlaku sejak tanggal rilis). Sumber: `brief-sesi-8des2026.pdf`.
 
+- **Jadwal sesi (keputusan Deru 8 Des 2026):** sesi 1 setelah DP (booking) terverifikasi; sesi 2 & 3 setelah pelunasan terverifikasi, tidak perlu menunggu pulang umroh; semua sesi paling lambat 60 hari setelah tanggal kepulangan. Tertulis di hero, alur, tiket, FAQ, S&K /bekal-pulang/, blok sorotan (label "Setelah DP" / "Setelah pelunasan"), FAQ /umroh/, llms.txt.
 - Halaman: `web/bekal-pulang/index.html` + `web/assets/css/bekal-pulang.css`
 - Masuk `sitemap.xml` dan `llms.txt`.
 - Pengecualian suara situs: halaman `/bekal-pulang/` boleh pakai nama & suara Deru
