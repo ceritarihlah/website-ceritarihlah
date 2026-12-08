@@ -372,3 +372,26 @@ p { margin: 0 0 1em; }
 .kalk-ajak strong { color: var(--hijau); }
 .hero__ajak { margin-top: 1.2em; font-size: .95rem; color: var(--emas-muda); }
 .hero__ajak a { color: var(--krem); font-weight: 600; }
+
+/* ===== Sorot Bekal Pulang: blok highlight di halaman "siap berangkat" (bukan di halaman nabung/ibadah) ===== */
+.bp-sorot-seksi { padding-block: clamp(40px, 6vw, 72px); }
+.bp-sorot {
+  position: relative; overflow: hidden;
+  display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px); align-items: center;
+  background: var(--hijau); color: var(--krem);
+  border-radius: 22px; padding: clamp(28px, 5vw, 56px);
+  box-shadow: 0 18px 40px rgba(31, 77, 58, .18);
+}
+.bp-sorot::before { content: ""; position: absolute; inset: 10px; border: 1px solid rgba(201, 163, 91, .4); border-radius: 16px; pointer-events: none; }
+.bp-sorot > * { position: relative; }
+.bp-sorot__badge { display: inline-block; background: var(--emas-muda); color: var(--hijau); font-weight: 700; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; border-radius: 999px; padding: .35em .95em; }
+.bp-sorot h2 { color: var(--krem); margin: .45em 0 .4em; font-size: clamp(1.55rem, 3.2vw, 2.25rem); }
+.bp-sorot h2 em { font-style: normal; color: var(--emas); }
+.bp-sorot p { color: var(--emas-muda); margin: 0 0 1em; }
+.bp-sorot .tombol--garis { color: var(--krem); }
+.bp-sorot__catatan { font-size: .82rem; margin: 14px 0 0 !important; }
+.bp-sorot__sesi { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.bp-sorot__sesi li { background: rgba(255, 255, 255, .07); border: 1px solid rgba(246, 239, 226, .18); border-left: 4px solid var(--emas); border-radius: 12px; padding: 12px 16px; font-size: .93rem; color: var(--krem); line-height: 1.45; }
+.bp-sorot__sesi span { display: block; font-size: .74rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--emas-muda); }
+.bp-sorot__sesi strong { font-family: var(--judul); font-size: 1.2rem; font-weight: 600; color: var(--krem); margin-right: .35em; }
+@media (max-width: 860px) { .bp-sorot { grid-template-columns: minmax(0, 1fr); } }

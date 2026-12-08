@@ -6,7 +6,7 @@ mitra sudah beres; S&K berlaku sejak tanggal rilis). Sumber: `brief-sesi-8des202
 - Halaman: `web/bekal-pulang/index.html` + `web/assets/css/bekal-pulang.css`
 - Masuk `sitemap.xml` dan `llms.txt`.
 - Pengecualian suara situs: halaman `/bekal-pulang/` boleh pakai nama & suara Deru
-  ("saya"), karena bonusnya dari Deru pribadi. Halaman lain menyebutnya
+  ("saya"), cukup "Deru" tanpa nama lengkap, karena bonusnya dari Deru pribadi. Halaman lain menyebutnya
   "bonus pribadi dari pengelola Cerita Rihlah" tanpa nama, lalu menautkan ke sana.
 - S&K poin 1 & 20 ditulis netral ("mitra Cerita Rihlah"), karena yang terdaftar
   sebagai mitra di Khazzanah belum dipastikan (Desi atau Deru). Sesuaikan kalau perlu.
@@ -15,7 +15,10 @@ mitra sudah beres; S&K berlaku sejak tanggal rilis). Sumber: `brief-sesi-8des202
 
 | Halaman | Letak | Bentuk |
 |---|---|---|
-| `/umroh/` | `#paket`, di bawah "Info paket diperbarui…" | kotak "Bonus kalau daftar lewat kami: Bekal Pulang" |
+| `/umroh/` | hero (di bawah tombol) | ajakan "Bonus untuk jamaah…: Bekal Pulang →" |
+| `/umroh/` | setelah seksi `#paket` | blok sorotan hijau `.bp-sorot` |
+| Beranda | setelah seksi `#umroh` | blok sorotan hijau `.bp-sorot` |
+| `/biaya-umroh/`, `/umroh-pertama-kali/`, `/umroh-ramadhan/`, `/cek-travel-umroh-resmi/`, `/syarat-umroh/`, `/perlengkapan-umroh/`, `/perjalanan-umroh-dari-indonesia/`, `/tentang/` | sebelum seksi CTA hijau terakhir | blok sorotan hijau `.bp-sorot` (judul beda per halaman) |
 | `/umroh/` | tiap kartu paket, di bawah harga | link "+ Bonus Bekal Pulang" |
 | `/umroh/` | FAQ + JSON-LD | "Ada bonus kalau daftar umroh lewat Cerita Rihlah?" |
 | `/biaya-umroh/` | tabel harga paket | baris "Bonus kalau daftar lewat kami" |
@@ -24,7 +27,7 @@ mitra sudah beres; S&K berlaku sejak tanggal rilis). Sumber: `brief-sesi-8des202
 | `/privasi/` | bagian 2, 3, 4 | foto kwitansi via WA, kerahasiaan isi sesi, Zoom/Google Meet |
 | Semua halaman | footer "Jelajahi", setelah "Umroh" | link "Bekal Pulang" |
 
-**Sengaja tidak** dipasang di menu atas, `/celengan-rindu/`, dan kalkulator
+**Sengaja tidak** dipasang di menu atas, `/celengan-rindu/`, dan kalkulator, cara menabung, nabung-atau-cicilan, serta halaman ibadah (manasik, doa, ziarah, cerita duka)
 (Celengan = yang belum siap; Bekal Pulang = yang sudah memutuskan berangkat).
 
 Kalau kartu paket baru dibuat (setelah 9 Jan 2027), tambahkan lagi link
@@ -56,3 +59,10 @@ sesuaikan FAQ di sana (JSON-LD juga).
 - Hindari "perencana keuangan" / "financial planner", saham, kripto, investasi tertentu.
 - Nama bengkel Deru disamarkan; nama klien tidak ditulis di Cerita Rihlah.
 - Layanan berbayar (OMB) tidak ditawarkan di dalam sesi kecuali jamaah bertanya duluan.
+
+## Blok sorotan (`.bp-sorot`)
+
+Markup lengkap ada di salah satu halaman (cari `SOROT BEKAL PULANG`), CSS di akhir
+`assets/css/style.css`. Untuk halaman baru yang "siap berangkat": salin blok itu,
+ganti prefix link (`../`) dan judul `<h2>` (pakai `<em>Bekal Pulang</em>`), taruh
+sebelum seksi CTA hijau terakhir.
