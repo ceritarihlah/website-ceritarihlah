@@ -34,6 +34,17 @@ description: Pakai saat membuat halaman atau artikel baru di situs ceritarihlah.
 - Sorotan Bekal Pulang (`.bp-sorot`) hanya di halaman "siap berangkat". JANGAN di halaman nabung (celengan, kalkulator, cara menabung, nabung-atau-cicilan) dan halaman ibadah (manasik, doa, ziarah, cerita duka).
 - Fikih (manasik, doa, ziarah): tandai untuk direview ustaz.
 
+## Gaya tulisan (anti "AI banget")
+Setelah draf jadi, jalankan skill `humanizer` (mode file) untuk teks yang tampil saja; jangan ubah kode, link, angka, sumber, atau teks Arab. Pola yang sering muncul di situs ini:
+- Kontras "bukan X, tapi Y" / "Bukan cuma X, tapi juga Y": pakai hanya kalau bagian "bukan"-nya meluruskan anggapan yang memang dipegang pembaca (misal "kami bukan travel"). Selain itu, langsung tulis Y.
+- Pembuka basa-basi: "Intinya:", "Kuncinya:", "Satu hal:", "Yang saya bisa adalah". Hapus, langsung ke isinya.
+- Tiga fragmen berirama ("Yang indah, yang capek, yang bikin nangis.") dan frasa yang diulang di banyak halaman ("gambaran jujur sebelum berangkat", "bingung mulai dari mana"). Cek dulu dengan grep sebelum memakai frasa yang sama.
+- Kata jualan kosong: "transparan", "lahir", "kompeten dan profesional". Ganti dengan fakta (misal "bayarnya langsung ke Khazzanah").
+- Isi kartu yang mengulang judulnya. Kalimat pertama harus menambah informasi.
+- Tanpa em dash (—) dan en dash (–) di teks: rentang angka pakai "-" (9-12 hari), rentang kata pakai "sampai".
+- Kalimat yang menyelipkan keyword SEO secara kaku ("Ini cara menabung untuk umroh yang...").
+Yang dipertahankan: format "Jawaban singkat:", label tebal di daftar yang labelnya membawa informasi, CTA standar, tagline brand, dan kalimat disclosure/legal.
+
 ## Sambungkan
 - `web/sitemap.xml`: tambah `<url>` + `<lastmod>` hari ini.
 - `web/llms.txt`: satu baris berisi link + fakta kunci halaman itu.

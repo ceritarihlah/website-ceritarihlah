@@ -18,6 +18,7 @@ Skill cukup bilang "lihat CLAUDE.md bagian X".
 | `halaman-baru` | Bikin halaman/artikel baru di `web/` sesuai pola situs |
 | `upload-situs` | Bikin ZIP, upload ke cPanel, cek setelah tayang, kirim IndexNow |
 | `request-indexing` | Minta Google mengindeks ulang URL lewat Search Console |
+| `humanizer` | Membersihkan teks yang terdengar "AI banget" (dari github.com/blader/humanizer, MIT, v4.0.0, dipasang 9 Des 2026; jangan diedit supaya bisa diperbarui dari sumbernya) |
 
 ## Cara pakai
 - Ketik `/nama-skill` di Claude Code, misalnya `/request-indexing`.
