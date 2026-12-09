@@ -45,6 +45,7 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - File logo final (logo/final-gerbang-pulang/), cerita umroh untuk bagian GANTI lainnya (POV Desi/Deru/berdua).
 
 ## Tools
+- Skill project di `.claude/skills/` (panduan di `README.md` di folder itu): `halaman-baru`, `upload-situs`, `request-indexing`. Kalau ada pelajaran baru saat mengerjakan tugas itu, update skill-nya.
 - Claude in Chrome sudah terhubung (jalankan `claude --chrome`). Login cPanel dilakukan Deru sendiri; jangan ubah/hapus file di cPanel tanpa konfirmasi.
 
 ## Status tayang (6 Des 2026)

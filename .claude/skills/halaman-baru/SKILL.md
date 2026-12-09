@@ -1,0 +1,50 @@
+---
+name: halaman-baru
+description: Pakai saat membuat halaman atau artikel baru di situs ceritarihlah.com (folder web/), misalnya halaman SEO/AEO "umroh ...", halaman cerita, atau landing baru: struktur HTML, suara situs, FAQ + JSON-LD, tag GA4, lalu disambungkan ke sitemap, llms.txt, dan halaman terkait.
+---
+
+# Bikin halaman baru
+
+## Sebelum menulis
+1. Cek `riset/` (keyword, product knowledge Khazzanah, verifikasi regulasi) dan aturan suara di `CLAUDE.md`.
+2. Pilih halaman contoh yang paling mirip lalu salin strukturnya:
+   - Halaman informasi/SEO: misalnya `web/syarat-umroh/index.html`
+   - Artikel cerita: `web/cerita/_template/` (hapus `noindex` saat tayang)
+3. Folder baru: `web/<slug>/index.html`, slug huruf kecil pakai `-`, path aset pakai `../assets/...`.
+
+## Isi `<head>` (wajib)
+- Tag GA4 `G-V214B8WJC1` (salin persis dari halaman lain).
+- `<title>`, meta description, `canonical`, `og:*` dengan URL final `https://ceritarihlah.com/<slug>/`.
+- JSON-LD: author/publisher = Organization **Cerita Rihlah** (bukan nama orang), plus `FAQPage`.
+- `style.css?v=` dan `main.js?v=` = versi yang sama dengan halaman lain (jangan bikin versi baru kalau CSS/JS tidak berubah).
+
+## Pola isi
+1. **Jawaban dulu** (paragraf pertama langsung menjawab pertanyaan utama).
+2. Tabel ringkas kalau ada angka/perbandingan.
+3. Seksi pengalaman kami: hanya kalau sudah ada cerita asli dari Deru/Desi. Kalau belum, **jangan tampilkan placeholder**: simpan sebagai komentar HTML berisi judul + petunjuk isi.
+4. FAQ: teks di halaman = teks di JSON-LD **persis sama**.
+5. Sumber (link resmi: Kemenhaj/Kemenag, Kemenkes, NU Online, dll.).
+6. CTA ganda: WhatsApp (`data-wa="..."`, pakai "saya", semi formal) + tombol ke halaman/template yang relevan.
+
+## Aturan suara
+- Suara situs = "kami" sebagai institusi Cerita Rihlah. Byline "Oleh Cerita Rihlah".
+- Nama Deru/Desi hanya di halaman cerita (POV "Cerita Desi" / "Cerita Deru" / "Cerita kami berdua"). Pengecualian: `/bekal-pulang/`.
+- Status dengan Khazzanah = "mitra"/"mitra referral", bukan "agen". Tidak pakai "gw".
+- Paket travel: sebut PT penyelenggara + nomor izin (lihat `CLAUDE.md`), dan pasang link "+ Bonus Bekal Pulang".
+- Sorotan Bekal Pulang (`.bp-sorot`) hanya di halaman "siap berangkat". JANGAN di halaman nabung (celengan, kalkulator, cara menabung, nabung-atau-cicilan) dan halaman ibadah (manasik, doa, ziarah, cerita duka).
+- Fikih (manasik, doa, ziarah): tandai untuk direview ustaz.
+
+## Sambungkan
+- `web/sitemap.xml`: tambah `<url>` + `<lastmod>` hari ini.
+- `web/llms.txt`: satu baris berisi link + fakta kunci halaman itu.
+- Link masuk dari halaman terkait (minimal `/umroh/` atau halaman satu topik), supaya tidak jadi halaman yatim.
+
+## Cek
+1. Preview: `powershell -ExecutionPolicy Bypass -File .\preview.ps1` → http://localhost:8080/<slug>/ (cek juga tampilan HP).
+2. Tidak ada teks `GANTI` yang tampil (`siapkan-upload.ps1` juga mengecek ini).
+3. Validasi JSON-LD (tidak ada koma nyasar; FAQ sama dengan teks).
+
+## Setelah selesai
+1. Update `CLAUDE.md` (daftar halaman di "Progress web", total URL sitemap).
+2. Commit pakai `git commit -F <file>`.
+3. Lanjut skill `upload-situs`, lalu `request-indexing` untuk URL baru.
