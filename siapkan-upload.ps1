@@ -43,7 +43,8 @@ if ($masalah.Count) { $masalah | Format-Table -AutoSize | Out-String | Write-Hos
 # Halaman yang sengaja noindex (info saja)
 Write-Host "== Halaman noindex ==" -ForegroundColor Cyan
 Get-ChildItem $web -Recurse -Filter *.html | Where-Object {
-  [IO.File]::ReadAllText($_.FullName, $utf8) -match '<meta name="robots" content="noindex"'
+  # Buang komentar HTML dulu, supaya petunjuk di komentar tidak terbaca sebagai noindex
+  [regex]::Replace([IO.File]::ReadAllText($_.FullName, $utf8), '(?s)<!--.*?-->', '') -match '<meta name="robots" content="noindex"'
 } | ForEach-Object { Write-Host ("  " + $_.FullName.Substring($web.Length + 1)) }
 
 if ($Mode -eq "produksi" -and $masalah.Count -and -not $Paksa) {

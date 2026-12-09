@@ -21,7 +21,8 @@ powershell -ExecutionPolicy Bypass -File .\siapkan-upload.ps1 -Mode produksi -Pa
 - Hasil: `dist\ceritarihlah-produksi-<tanggal-jam>.zip`.
 
 ## Upload (cPanel DomaiNesia)
-- Login cPanel **dilakukan Deru sendiri**.
+- Login cPanel **dilakukan Deru sendiri**. Biasanya Deru login di member area DomaiNesia (my.domainesia.com), bukan di `:2083`. Dari situ: My Services → Hosting nuunna.com → Actions "Login to cPanel" (tautan SSO ber-token, `target=_blank`; ubah jadi `_self` lewat JS supaya terbuka di tab Claude, karena tab baru bisa kosong).
+- Upload ZIP lewat Chrome: buka `.../filemanager/upload-ajax.html?dir=%2Fhome%2Fnuunnaco%2Fceritarihlah.com`, lalu isi input file pakai tool `file_upload` dengan path `dist\...zip` (jangan klik tombol Select File).
 - Docroot: `/home/nuunnaco/ceritarihlah.com` (BUKAN `public_html`). Akun hosting ini punya banyak addon domain lain: **jangan sentuh folder lain**.
 - Langkah: File Manager → masuk docroot → Upload ZIP → klik kanan → Extract (timpa file lama) → hapus ZIP-nya.
 - Kalau Claude membantu lewat Chrome: minta konfirmasi Deru sebelum tiap langkah yang mengubah/menghapus file.
@@ -29,7 +30,8 @@ powershell -ExecutionPolicy Bypass -File .\siapkan-upload.ps1 -Mode produksi -Pa
 - JANGAN hapus: `google601355fd825c13a7.html`, `BingSiteAuth.xml`, `b9340d803c0441a993b8702b3b16967b.txt`, `.well-known`.
 
 ## Cek setelah tayang
-1. Status tiap URL yang berubah (ulangi 2–4x kalau hasilnya `000`/ukuran 0, server suka putus sesaat):
+0. Cek noindex/isi dengan membuang komentar HTML dulu: beberapa halaman punya petunjuk berisi teks `<meta name="robots" ...>` di dalam komentar, jadi grep biasa memberi alarm palsu.
+1. Status tiap URL yang berubah (ulangi 2-4x kalau hasilnya `000`/ukuran 0, server suka putus sesaat; hasil pertama kadang masih versi cache):
    `curl -s -o /dev/null -w "%{http_code} %{size_download}\n" https://ceritarihlah.com/<path>/`
 2. Versi CSS/JS baru sudah terpasang: `curl -s https://ceritarihlah.com/ | grep -oE "style\.css\?v=[0-9]+"`
 3. Buka 1–2 halaman yang berubah di browser (tampilan HP juga).
@@ -38,6 +40,8 @@ powershell -ExecutionPolicy Bypass -File .\siapkan-upload.ps1 -Mode produksi -Pa
 1. Kirim ke IndexNow (Bing dll.):
    - Semua URL sitemap: `powershell -ExecutionPolicy Bypass -File .\kirim-indexnow.ps1`
    - URL tertentu: `powershell -ExecutionPolicy Bypass -File .\kirim-indexnow.ps1 -Url https://ceritarihlah.com/.../`
+   - Banyak URL sekaligus: JANGAN lewat `-File` (array jadi 1 URL). Di sesi PowerShell: `Set-ExecutionPolicy -Scope Process Bypass -Force; & .\kirim-indexnow.ps1 -Url $daftarUrl`. Pastikan output "untuk N URL" sesuai jumlahnya.
+   - Perubahan kecil (perapian kata) cukup IndexNow; kuota request indexing Google simpan untuk halaman baru / isi baru.
 2. Masukkan URL baru/berubah ke antrean Google di `CLAUDE.md`, lalu jalankan skill `request-indexing`.
 3. Commit catatan `CLAUDE.md` pakai `git commit -F <file>`.
 
