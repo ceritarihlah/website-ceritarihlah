@@ -18,6 +18,7 @@ Skill cukup bilang "lihat CLAUDE.md bagian X".
 | `halaman-baru` | Bikin halaman/artikel baru di `web/` sesuai pola situs |
 | `upload-situs` | Bikin ZIP, upload ke cPanel, cek setelah tayang, kirim IndexNow |
 | `request-indexing` | Minta Google mengindeks ulang URL lewat Search Console |
+| `doc-coauthoring` | Menulis bareng secara terstruktur (gali konteks → brainstorm & tulis per bagian → reader testing dengan Claude baru tanpa konteks). Di project ini dipakai untuk: (1) menggali cerita asli Deru/Desi untuk seksi "cerita kami" yang masih disembunyikan, (2) reader test halaman dengan 10 pertanyaan target AEO (`riset/aeo-baseline-*.md`). Dari github.com/anthropics/skills, dipasang 9 Des 2026; jangan diedit |
 | `humanizer` | Membersihkan teks yang terdengar "AI banget" (dari github.com/blader/humanizer, MIT, v4.0.0, dipasang 9 Des 2026; jangan diedit supaya bisa diperbarui dari sumbernya) |
 
 ## Cara pakai
