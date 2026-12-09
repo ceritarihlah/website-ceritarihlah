@@ -22,7 +22,10 @@ powershell -ExecutionPolicy Bypass -File .\siapkan-upload.ps1 -Mode produksi -Pa
 
 ## Upload (cPanel DomaiNesia)
 - Login cPanel **dilakukan Deru sendiri**. Biasanya Deru login di member area DomaiNesia (my.domainesia.com), bukan di `:2083`. Dari situ: My Services → Hosting nuunna.com → Actions "Login to cPanel" (tautan SSO ber-token, `target=_blank`; ubah jadi `_self` lewat JS supaya terbuka di tab Claude, karena tab baru bisa kosong).
+- Kalau SSO berhenti di halaman error / loading lama (server lambat), token `cpsess...` itu tidak jadi aktif dan membuka URL-nya memunculkan form password: JANGAN isi password. Cek server pakai curl (`https://zia.id.domainesia.com:2083/`), lalu ulangi klik "Login to cPanel" dari halaman productdetails untuk token baru.
 - Upload ZIP lewat Chrome: buka `.../filemanager/upload-ajax.html?dir=%2Fhome%2Fnuunnaco%2Fceritarihlah.com`, lalu isi input file pakai tool `file_upload` dengan path `dist\...zip` (jangan klik tombol Select File).
+- Progres "100% complete" BELUM berarti file sampai (9 Des 2026 upload pertama hilang). Selalu cek lewat API di tab cPanel sebelum Extract: `fetch('/cpsess.../execute/Fileman/list_files?dir=%2Fhome%2Fnuunnaco%2Fceritarihlah.com&types=file')` → ZIP harus ada dengan ukuran sama. Kalau tidak ada, upload ulang.
+- Setelah Extract: hasil "inflating" harus = jumlah file ZIP, tanpa baris error. Hapus ZIP lewat Delete dengan "Skip the trash" TIDAK dicentang (masuk Trash, bisa dipulihkan).
 - Docroot: `/home/nuunnaco/ceritarihlah.com` (BUKAN `public_html`). Akun hosting ini punya banyak addon domain lain: **jangan sentuh folder lain**.
 - Langkah: File Manager → masuk docroot → Upload ZIP → klik kanan → Extract (timpa file lama) → hapus ZIP-nya.
 - Kalau Claude membantu lewat Chrome: minta konfirmasi Deru sebelum tiap langkah yang mengubah/menghapus file.
