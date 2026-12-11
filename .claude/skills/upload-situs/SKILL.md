@@ -26,6 +26,9 @@ powershell -ExecutionPolicy Bypass -File .\siapkan-upload.ps1 -Mode produksi -Pa
 - Kalau SSO berhenti di halaman error / loading lama (server lambat), token `cpsess...` itu tidak jadi aktif dan membuka URL-nya memunculkan form password: JANGAN isi password. Cek server pakai curl (`https://zia.id.domainesia.com:2083/`), lalu ulangi klik "Login to cPanel" dari halaman productdetails untuk token baru.
 - Upload ZIP lewat Chrome: buka `.../filemanager/upload-ajax.html?dir=%2Fhome%2Fnuunnaco%2Fceritarihlah.com`, lalu isi input file pakai tool `file_upload` dengan path `dist\...zip` (jangan klik tombol Select File).
 - Progres "100% complete" BELUM berarti file sampai (9 Des 2026 upload pertama hilang). Selalu cek lewat API di tab cPanel sebelum Extract: `fetch('/cpsess.../execute/Fileman/list_files?dir=%2Fhome%2Fnuunnaco%2Fceritarihlah.com&types=file')` → ZIP harus ada dengan ukuran sama. Kalau tidak ada, upload ulang.
+- Extract dan hapus ke Trash bisa lewat API (lebih cepat dari klik kanan), di tab cPanel:
+  `fetch('/cpsess.../json-api/cpanel?' + new URLSearchParams({cpanel_jsonapi_module:'Fileman', cpanel_jsonapi_func:'fileop', cpanel_jsonapi_apiversion:'2', op:'extract', sourcefiles:'<docroot>/<zip>', destfiles:'<docroot>', doubledecode:'0'}))`, lalu `op:'trash'` (tanpa destfiles) untuk ZIP-nya. Hitung `inflating:` di `cpanelresult.data[0].output`.
+- `.well-known` dan `.htaccess` hanya muncul di `list_files` kalau pakai `show_hidden=1`.
 - Setelah Extract: hasil "inflating" harus = jumlah file ZIP, tanpa baris error. Hapus ZIP lewat Delete dengan "Skip the trash" TIDAK dicentang (masuk Trash, bisa dipulihkan).
 - Docroot: `/home/nuunnaco/ceritarihlah.com` (BUKAN `public_html`). Akun hosting ini punya banyak addon domain lain: **jangan sentuh folder lain**.
 - Langkah: File Manager → masuk docroot → Upload ZIP → klik kanan → Extract (timpa file lama) → hapus ZIP-nya.
