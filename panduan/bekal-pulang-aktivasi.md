@@ -19,7 +19,7 @@ mitra sudah beres; S&K berlaku sejak tanggal rilis). Sumber: `brief-sesi-8des202
 | `/umroh/` | hero (di bawah tombol) | ajakan "Bonus untuk jamaah…: Bekal Pulang →" |
 | `/umroh/` | setelah seksi `#paket` | blok sorotan hijau `.bp-sorot` |
 | Beranda | setelah seksi `#umroh` | blok sorotan hijau `.bp-sorot` |
-| `/biaya-umroh/`, `/umroh-pertama-kali/`, `/umroh-ramadhan/`, `/cek-travel-umroh-resmi/`, `/syarat-umroh/`, `/perlengkapan-umroh/`, `/perjalanan-umroh-dari-indonesia/`, `/umroh-rombongan/`, `/cuti-umroh-karyawan/`, `/umroh-bawa-anak/`, `/tentang/` | sebelum seksi CTA hijau terakhir | blok sorotan hijau `.bp-sorot` (judul beda per halaman) |
+| `/biaya-umroh/`, `/umroh-pertama-kali/`, `/umroh-ramadhan/`, `/cek-travel-umroh-resmi/`, `/syarat-umroh/`, `/perlengkapan-umroh/`, `/perjalanan-umroh-dari-indonesia/`, `/umroh-rombongan/`, `/cuti-umroh-karyawan/`, `/umroh-bawa-anak/`, `/waktu-terbaik-umroh/`, `/tentang/` | sebelum seksi CTA hijau terakhir | blok sorotan hijau `.bp-sorot` (judul beda per halaman) |
 | `/umroh/` | tiap kartu paket, di bawah harga | link "+ Bonus Bekal Pulang" |
 | `/umroh/` | FAQ + JSON-LD | "Ada bonus kalau daftar umroh lewat Cerita Rihlah?" |
 | `/biaya-umroh/` | tabel harga paket | baris "Bonus kalau daftar lewat kami" |
