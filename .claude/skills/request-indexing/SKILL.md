@@ -11,7 +11,7 @@ description: Pakai saat minta Google mengindeks (ulang) halaman ceritarihlah.com
 
 ## Sebelum mulai
 1. Baca antrean di `CLAUDE.md`. Urutan prioritas: halaman baru → halaman jualan (`/umroh/`, `/bekal-pulang/`, `/biaya-umroh/`) → sisanya.
-2. Kuota Google sekitar **10-11 request per 24 jam bergulir** (request kemarin malam ikut terhitung). 11 Des 2026: 11 berhasil, request ke-12 muncul "Quota Exceeded". Jangan kirim lebih dari sisa kuota.
+2. Kuota Google sekitar **10-11 request per 24 jam bergulir** (request kemarin malam ikut terhitung). 11 Des 2026: 11 berhasil, request ke-12 muncul "Quota Exceeded". 12 Des 01.30 (kurang dari 24 jam setelah 11 request itu) hanya 1 yang berhasil: jendelanya memang 24 jam bergulir, jadi jadwalkan request sesudah jam yang sama hari sebelumnya. Jangan kirim lebih dari sisa kuota.
 3. Kalau hasil inspect cepat (±10 detik), satu URL bisa dikerjakan dalam satu `browser_batch`: dismiss dialog sebelumnya → klik kotak inspect → ketik URL → Enter → tunggu 10 detik → `zoom` kartu (cek URL benar) → klik REQUEST INDEXING (posisinya sama untuk "on Google" dan "not on Google") → tunggu 30 detik → screenshot.
 
 ## Langkah (Claude in Chrome)
@@ -25,7 +25,8 @@ description: Pakai saat minta Google mengindeks (ulang) halaman ceritarihlah.com
    3. Klik **REQUEST INDEXING** (kanan bawah kartu "URL is on Google"; posisinya bisa beda kalau statusnya "URL is not on Google").
    4. Tunggu ±20 detik (Google tes URL live dulu) → screenshot.
    5. "Indexing requested" = berhasil → klik **Dismiss** → URL berikutnya.
-4. Tutup tab yang dibuka Claude.
+4. Kalau halaman baru masih "URL is unknown to Google" dan bagian Discovery menulis "No referring sitemaps detected": buka menu **Sitemaps** (`/search-console/sitemaps?resource_id=...`), lihat "Last read" dan "Discovered pages". Kalau dibaca sebelum halaman baru tayang, kirim ulang `sitemap.xml` (ketik di kotak "Add a new sitemap" → SUBMIT). Tidak memakai kuota request (12 Des 2026: dibaca 11 Des saat masih 27 URL, dikirim ulang saat 33 URL).
+5. Tutup tab yang dibuka Claude.
 
 ## Kalau gagal
 - **"Oops! Something went wrong"**:
