@@ -28,7 +28,8 @@ dan melaporkan bagian ambigu, istilah yang belum dijelaskan, serta kontradiksi. 
 - /cerita/umrohkan-orang-tua/: patokan 1 orang Rp29,6 jt / berdua Rp59,2 jt sebelum link kalkulator.
 
 ## Masih terbuka (butuh data/keputusan Deru)
-1. Dua PT, satu kalimat rekening: footer semua halaman menulis "rekening resmi Khazzanah", padahal kita mitra di
+1. [TERJAWAB 11 Des 2026: rekening mengikuti PT penyelenggara (paket Khazzanah ke rekening Khazzanah, paket Medina ke rekening Medina). /disclosure/ dan saran cek rekening di /cek-travel-umroh-resmi/ + /umroh/ sudah benar. Kalimat "rekening resmi Khazzanah" di 21 halaman + llms.txt sudah diganti 11 Des 2026 (izin Deru) menjadi "rekening resmi PT yang menyelenggarakan paketmu" / "PT penyelenggara paket (Khazzanah atau Medina)".]
+   Dua PT, satu kalimat rekening: footer semua halaman menulis "rekening resmi Khazzanah", padahal kita mitra di
    PT Khazzanah Al-Anshary dan PT Medina Global Anshary. Perlu: paket mana diselenggarakan PT mana, dan rekening
    atas nama PT mana. /umroh-mandiri-vs-travel/ bercerita berangkat dengan Medina Global Tour.
 2. Konfirmasi izin di aplikasi Satu Haji (screenshot) untuk kedua PT, lalu ganti kalimat "data SIMPU" di

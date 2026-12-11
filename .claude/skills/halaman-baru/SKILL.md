@@ -31,6 +31,7 @@ description: Pakai saat membuat halaman atau artikel baru di situs ceritarihlah.
 - Nama Deru/Desi hanya di halaman cerita (POV "Cerita Desi" / "Cerita Deru" / "Cerita kami berdua"). Pengecualian: `/bekal-pulang/`.
 - Status dengan Khazzanah = "mitra"/"mitra referral", bukan "agen". Tidak pakai "gw".
 - Paket travel: sebut PT penyelenggara + nomor izin (lihat `CLAUDE.md`), dan pasang link "+ Bonus Bekal Pulang".
+- Rekening: tiap PT punya rekening sendiri (paket Khazzanah ke rekening Khazzanah, paket Medina ke rekening Medina). Catatan di CTA: "Pembayaran langsung ke rekening resmi PT yang menyelenggarakan paketmu, bukan ke kami." Jangan tulis "rekening resmi Khazzanah" saja.
 - Sorotan Bekal Pulang (`.bp-sorot`) hanya di halaman "siap berangkat". JANGAN di halaman nabung (celengan, kalkulator, cara menabung, nabung-atau-cicilan) dan halaman ibadah (manasik, doa, ziarah, cerita duka).
 - Fikih (manasik, doa, ziarah): tandai untuk direview ustaz.
 

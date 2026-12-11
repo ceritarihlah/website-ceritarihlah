@@ -106,6 +106,7 @@ Dari halaman Syarat & Ketentuan Khazzanah:
 - Semua pembayaran **hanya ke rekening resmi perusahaan** yang tertera di invoice, atau tunai di kantor pusat.
 - Tersedia **Virtual Account** (BCA, Mandiri, BSI, BNI, Muamalat, dll.), terverifikasi otomatis.
 - **"Cabang atau agen tidak diperkenankan menampung/mengendapkan dana jemaah."** → Sejalan dengan disclosure Cerita Rihlah: kami tidak pernah memegang uang jemaah.
+- **Dikonfirmasi Deru 11 Des 2026:** rekening mengikuti PT penyelenggara paket. Paket Khazzanah (PT Khazzanah Al-Anshary) dibayar ke rekening resmi Khazzanah; paket Medina Global Tour (PT Medina Global Anshary) ke rekening resmi Medina. Sejalan dengan saran situs "rekening atas nama PT yang terdaftar". Haji khusus hanya lewat PT Khazzanah Al-Anshary (satu-satunya yang punya izin PIHK).
 
 Medina Global Tour punya ketentuan sendiri: pelunasan paling lambat **H-30**; daftar kurang dari 20 hari sebelum berangkat harus langsung lunas.
 
