@@ -11,7 +11,8 @@ description: Pakai saat minta Google mengindeks (ulang) halaman ceritarihlah.com
 
 ## Sebelum mulai
 1. Baca antrean di `CLAUDE.md`. Urutan prioritas: halaman baru → halaman jualan (`/umroh/`, `/bekal-pulang/`, `/biaya-umroh/`) → sisanya.
-2. Kuota Google sekitar **10 request per 24 jam bergulir** (request kemarin malam ikut terhitung). Jangan kirim lebih dari sisa kuota.
+2. Kuota Google sekitar **10-11 request per 24 jam bergulir** (request kemarin malam ikut terhitung). 11 Des 2026: 11 berhasil, request ke-12 muncul "Quota Exceeded". Jangan kirim lebih dari sisa kuota.
+3. Kalau hasil inspect cepat (±10 detik), satu URL bisa dikerjakan dalam satu `browser_batch`: dismiss dialog sebelumnya → klik kotak inspect → ketik URL → Enter → tunggu 10 detik → `zoom` kartu (cek URL benar) → klik REQUEST INDEXING (posisinya sama untuk "on Google" dan "not on Google") → tunggu 30 detik → screenshot.
 
 ## Langkah (Claude in Chrome)
 1. Baca skill `chrome-browser`, lalu `tabs_context_mcp` (createIfEmpty) dan pakai tab baru.
