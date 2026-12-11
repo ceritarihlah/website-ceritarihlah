@@ -11,6 +11,7 @@ description: Pakai saat menayangkan perubahan situs ceritarihlah.com ke server (
    Cek seragam: `grep -rhoE "style\.css\?v=[0-9]+|main\.js\?v=[0-9]+" web --include=*.html | sort | uniq -c`
 3. Halaman yang isinya berubah: update `<lastmod>` di `web/sitemap.xml`.
 4. FAQ yang diubah: teks di JSON-LD harus sama persis dengan teks di halaman.
+5. Teks baru atau yang diubah sudah lewat review akhir RASA (`panduan/standar-editorial-bahasa.md`).
 
 ## Bikin ZIP
 ```powershell

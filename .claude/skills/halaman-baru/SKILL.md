@@ -34,6 +34,11 @@ description: Pakai saat membuat halaman atau artikel baru di situs ceritarihlah.
 - Sorotan Bekal Pulang (`.bp-sorot`) hanya di halaman "siap berangkat". JANGAN di halaman nabung (celengan, kalkulator, cara menabung, nabung-atau-cicilan) dan halaman ibadah (manasik, doa, ziarah, cerita duka).
 - Fikih (manasik, doa, ziarah): tandai untuk direview ustaz.
 
+## Standar bahasa (wajib)
+Tulis dengan skill `bahasa-indonesia-plain`, lalu `humanizer`, lalu review akhir RASA, sesuai `panduan/standar-editorial-bahasa.md`.
+Yang paling sering bertabrakan dengan skill itu: FAQ tetap dipakai, tanpa em/en dash, `<title>`/H1 pakai kapital judul EYD (H2 ke bawah sentence case), rentang angka di teks baru pakai "sampai", "dan" bukan "&", ejaan kata kunci "umroh" tetap di judul/meta.
+Laporkan catatan RASA singkat ke Deru saat halaman selesai.
+
 ## Gaya tulisan (anti "AI banget")
 Setelah draf jadi, jalankan skill `humanizer` (mode file) untuk teks yang tampil saja; jangan ubah kode, link, angka, sumber, atau teks Arab. Pola yang sering muncul di situs ini:
 - Kontras "bukan X, tapi Y" / "Bukan cuma X, tapi juga Y": pakai hanya kalau bagian "bukan"-nya meluruskan anggapan yang memang dipegang pembaca (misal "kami bukan travel"). Selain itu, langsung tulis Y.
