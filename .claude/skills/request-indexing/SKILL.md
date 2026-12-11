@@ -21,6 +21,7 @@ description: Pakai saat minta Google mengindeks (ulang) halaman ceritarihlah.com
 3. Untuk tiap URL:
    1. Klik kotak "Inspect any URL" di atas → ketik URL lengkap (`https://ceritarihlah.com/.../`) → Enter → tunggu ±8 detik.
    2. Screenshot: pastikan alamat di atas kartu = URL yang dimaksud.
+      Kalau kartunya "URL is on Google": buka "Page indexing" lalu lihat "Last crawl". Kalau tanggalnya SESUDAH perubahan penting terakhir di halaman itu, jangan request (hemat kuota); catat saja "sudah terindeks". Halaman baru juga sering terindeks sendiri dalam hitungan jam lewat sitemap dan link internal (contoh: /cuti-umroh-karyawan/, 11 Des 2026), jadi selalu inspect dulu.
    3. Klik **REQUEST INDEXING** (kanan bawah kartu "URL is on Google"; posisinya bisa beda kalau statusnya "URL is not on Google").
    4. Tunggu ±20 detik (Google tes URL live dulu) → screenshot.
    5. "Indexing requested" = berhasil → klik **Dismiss** → URL berikutnya.
