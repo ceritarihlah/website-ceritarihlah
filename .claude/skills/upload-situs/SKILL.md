@@ -6,7 +6,9 @@ description: Pakai saat menayangkan perubahan situs ceritarihlah.com ke server (
 # Upload situs ke cPanel
 
 ## Sebelum bikin ZIP
+0. **Cek branch:** `git branch --show-current` harus `main`. ZIP dibuat dari folder `web/` di branch yang sedang aktif, jadi branch lain (misalnya `storytelling-engine-v1`) hanya boleh di-upload setelah Deru setuju dan branch itu sudah di-merge ke `main`.
 1. Semua perubahan di `web/` sudah di-commit.
+1b. Jalankan `powershell -ExecutionPolicy Bypass -File .\cek-situs.ps1` (H1, title, meta, canonical, JSON-LD, FAQ = JSON-LD, link internal + anchor, GANTI, sitemap). Hasilnya harus **LULUS**. Kalau ada MASALAH, perbaiki dulu atau laporkan ke Deru.
 2. Kalau `assets/css/*.css` atau `assets/js/*.js` berubah: **naikkan `?v=`** di SEMUA halaman (server cache 30 hari).
    Cek seragam: `grep -rhoE "style\.css\?v=[0-9]+|main\.js\?v=[0-9]+" web --include=*.html | sort | uniq -c`
 3. Halaman yang isinya berubah: update `<lastmod>` di `web/sitemap.xml`.

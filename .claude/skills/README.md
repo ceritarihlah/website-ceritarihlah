@@ -24,10 +24,13 @@ Skill cukup bilang "lihat CLAUDE.md bagian X".
 
 ## Urutan kerja tulisan bahasa Indonesia (wajib)
 1. Fakta dan brief (`CLAUDE.md`, `riset/`).
-2. Struktur: `halaman-baru` (situs, SEO/GEO/AEO), `storytelling-konten-brand` (sosmed), `personal-branding-solopreneur` (positioning), `doc-coauthoring` (cerita asli).
+2. Struktur: `halaman-baru` (situs, SEO/GEO/AEO), `storytelling-konten-brand` (sosmed), `personal-branding-solopreneur` (positioning), `doc-coauthoring` (cerita asli). Baca dengan lensa STOP-STAY-FEEL-FINISH-SEND dan peta narasi di `panduan/storytelling-engine.md` (SOP Storytelling Engine v1.0, sejak 12 Des 2026).
 3. Tulis dengan `bahasa-indonesia-plain`.
 4. Buang pola AI dengan `humanizer`.
 5. Review akhir RASA, lalu cek aset SEO (FAQ = JSON-LD, kata kunci, title/meta).
+6. Gerbang rilis: rubrik storytelling 100 poin (SOP bagian 6), lalu untuk situs `cek-situs.ps1` harus LULUS.
+
+Pilot konten sosmed 30 hari (draf, belum diposting): `panduan/pilot-konten-30-hari.md`.
 
 Kalau aturan bertabrakan, ikuti urutan prioritas dan tabel konflik di `panduan/standar-editorial-bahasa.md`.
 Konten situs yang sudah tayang hanya diubah atas instruksi Deru.

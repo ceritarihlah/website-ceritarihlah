@@ -55,11 +55,14 @@ Yang dipertahankan: format "Jawaban singkat:", label tebal di daftar yang labeln
 - `web/sitemap.xml`: tambah `<url>` + `<lastmod>` hari ini.
 - `web/llms.txt`: satu baris berisi link + fakta kunci halaman itu.
 - Link masuk dari halaman terkait (minimal `/umroh/` atau halaman satu topik), supaya tidak jadi halaman yatim.
+- Kalau halamannya cocok dengan salah satu tahap di seksi `#jalur` beranda (niat dan menabung, persiapan, keberangkatan, ibadah, pulang), boleh ditambahkan ke kartu tahap itu (paling banyak 4 link per kartu). Cerita baru: masuk blok "Sudah bisa dibaca" di /cerita/. Aturan lengkap: `panduan/storytelling-engine.md` bagian 4.
 
 ## Cek
 1. Preview: `powershell -ExecutionPolicy Bypass -File .\preview.ps1` → http://localhost:8080/<slug>/ (cek juga tampilan HP).
 2. Tidak ada teks `GANTI` yang tampil (`siapkan-upload.ps1` juga mengecek ini).
 3. Validasi JSON-LD (tidak ada koma nyasar; FAQ sama dengan teks).
+4. Jalankan `powershell -ExecutionPolicy Bypass -File .\cek-situs.ps1` sampai **LULUS** (poin 2 dan 3 ikut dicek otomatis, plus H1, canonical, link internal, dan sitemap).
+5. Nilai halaman dengan rubrik storytelling (`panduan/storytelling-engine.md` bagian 6): target total 85, Trust minimal 14, tanpa pemblokir.
 
 ## Setelah selesai
 1. Update `CLAUDE.md` (daftar halaman di "Progress web", total URL sitemap).
