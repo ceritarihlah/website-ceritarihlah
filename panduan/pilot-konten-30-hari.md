@@ -1,9 +1,9 @@
 # Pilot konten 30 hari: Storytelling Engine v1.0
 
-Usulan periode: **Senin, 14 Desember 2026 sampai Selasa, 12 Januari 2027** (sejalan dengan fase F1 "Bukti dan launch").
+Periode: **Senin, 14 Desember 2026 sampai Selasa, 12 Januari 2027** (sejalan dengan fase F1 "Bukti dan launch"). **Disetujui Deru 12 Des 2026.** Paket per minggu (bahan siap posting, link UTM, status) ada di `konten/pilot/minggu-N.md`; slide dibuat sebagai HTML lalu di-render ke PNG dengan `konten/pilot/_alat/render-slide.ps1`.
 Launch Celengan Rindu 4 Januari 2027 jatuh di minggu 4.
-SOP dan aturan format: `panduan/storytelling-engine.md`. Semua naskah di bawah ini **draf**: tidak ada yang diposting,
-dijadwalkan, atau diiklankan sebelum Deru menyetujui tiap konten.
+SOP dan aturan format: `panduan/storytelling-engine.md`. Naskah di bawah ini rencana awal; versi final ada di paket mingguan. Claude tidak memposting,
+menjadwalkan, atau mengiklankan apa pun: Deru yang memposting, dan memposting berarti Deru menyetujui konten itu.
 
 ## 1. Aturan pilot
 - Ritme realistis untuk sekitar 15 jam per minggu: 3 konten feed per minggu, tiap konten diadaptasi ke 1 posting Threads, ditambah Story harian dari bahan yang sama.

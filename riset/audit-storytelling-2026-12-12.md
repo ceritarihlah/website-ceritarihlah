@@ -49,7 +49,7 @@ Dipetakan ke jalur perjalanan di brief:
 | Tanya via WhatsApp | Ya | `data-wa`, pesan otomatis "saya". |
 | Info paket Khazzanah/Medina | Ya | Data 7 Des 2026, berangkat 9 Jan 2027. Harus diganti setelah tanggal itu. |
 | Bekal Pulang | Ya | Bonus untuk jemaah yang daftar lewat kami. Sesi 1 setelah DP, sesi 2 dan 3 setelah pelunasan. Bukan layanan perencana keuangan berlisensi. |
-| Form email / MailerLite, WA Channel, pengingat bulanan | **Belum** | Form Celengan Rindu ke MailerLite masih rencana (tenggat akhir Des 2026). Jangan dijanjikan di konten. |
+| Form email / MailerLite, WA Channel, pengingat bulanan | **Belum** | Form MailerLite **dibatalkan** (keputusan Deru 12 Des 2026: Celengan Rindu cukup lewat lynk.id). WA Channel dan pengingat bulanan belum ada. Jangan dijanjikan di konten. |
 
 ### Bukti (proof) yang tersedia
 - 9 foto asli November 2026 (sudah diolah: jemaah lain di-blur, tanpa EXIF) + 6 thumbnail Instagram.
@@ -93,7 +93,7 @@ Status: **Dikerjakan** = sudah diubah (branch `storytelling-engine-v1` di-merge 
 | A07 | Semua halaman kecuali /bekal-pulang/, /tentang/, kalkulator | Tidak ada `og:image`. Pratinjau saat dibagikan ke WhatsApp/IG tanpa gambar (SEND). | Pasang `og:image` per halaman dari foto asli yang sudah diolah. Metadata, jadi butuh izin. | P1 | grep `og:image` | Disetujui dan tayang 12 Des 2026 |
 | A08 | Menu atas semua halaman | Tidak ada pintu "Panduan". /umroh/ jadi hub panduan, tapi labelnya "Umroh" (paket). | Pertimbangkan item menu "Panduan" atau ganti label. Berlaku di 34 halaman, jadi butuh izin. | P2 | `<nav>` | Disetujui dan tayang 12 Des 2026 |
 | A09 | `main.js` | KPI "klik panduan" belum punya event. | Event `klik_jalur` untuk link di seksi jalur (perlu ubah main.js + naikkan `?v=` di semua halaman). Sementara bisa diukur lewat Path exploration GA4. | P2 | main.js | Disetujui dan tayang 12 Des 2026 |
-| A10 | /celengan-rindu/ | Belum ada form email (MailerLite), padahal tenggat akhir Des 2026 untuk launch 4 Jan 2027. Kunjungan kembali dan nurture belum punya kanal milik sendiri. | Siapkan akun MailerLite dan form. Layanan eksternal, butuh keputusan Deru. | P1 | tidak ada `<form>` | Butuh data |
+| A10 | /celengan-rindu/ | Belum ada form email (MailerLite), padahal tenggat akhir Des 2026 untuk launch 4 Jan 2027. Kunjungan kembali dan nurture belum punya kanal milik sendiri. | Siapkan akun MailerLite dan form. Layanan eksternal, butuh keputusan Deru. | P1 | tidak ada `<form>` | Ditutup 12 Des 2026: Deru memilih lynk.id, tanpa form MailerLite |
 | A11 | /cerita/ | 6 cerita seri belum ditulis. Tanpa ini skor STAY dan FINISH /cerita/ tetap rendah. | Gali dengan `doc-coauthoring`, mulai dari bagian 1 (alasan berangkat). Jangan dikarang. | P1 | kartu "Segera tayang" | Butuh data |
 | A12 | Beranda hero | Slot foto hero masih kosong (gradien). | Foto Madinah/Mekah asli tanpa wajah jemaah lain. | P2 | komentar `--hero-foto` | Butuh data |
 | A13 | Skill akun `storytelling-konten-brand` | Palet visual di skill (#123C33, #C9A24A, #F6F0E4, Inter Display) beda dengan brand kit `CLAUDE.md` (#1F4D3A, #C9A35B, #F6EFE2, Fraunces + DM Sans). | SOP memakai brand kit `CLAUDE.md`. Skill akun tidak diedit dari sini; Deru bisa memperbaruinya di pengaturan skill. | P2 | SKILL.md bagian 7 | Usulan |

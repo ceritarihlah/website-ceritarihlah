@@ -127,7 +127,7 @@ Tema sensitif (almarhum anak, almarhumah ibu, duka): hanya diangkat atas keputus
 | Klik panduan | GA4 Path exploration dari `/` dan dari kanal sosial ke halaman panduan | Usulan event `klik_jalur` menunggu izin (audit A09) |
 | Penggunaan fitur | Event GA4 `pakai_kalkulator`, `unduh_template`, `klik_whatsapp` | Sudah aktif |
 | Save dan share | Instagram Insights (simpan, bagikan), repost Threads | Catat per ID konten |
-| Kunjungan kembali | GA4 returning users | Nanti juga open rate MailerLite kalau form sudah ada |
+| Kunjungan kembali | GA4 returning users | Tanpa email nurture (MailerLite dibatalkan 12 Des 2026; Celengan Rindu lewat lynk.id). Pantau juga jumlah pembeli/pengunduh di dasbor lynk.id |
 | Opt-in Bekal Pulang yang sah | Jumlah jemaah dengan kwitansi terverifikasi yang mengklaim sesi | Dicatat manual oleh Deru, tanpa data pribadi di repo |
 
 **Tidak diukur:** kualitas ibadah, kekhusyukan, atau perbandingan kesalehan. Engagement di konten duka tidak dijadikan target.

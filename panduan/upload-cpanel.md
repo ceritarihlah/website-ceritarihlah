@@ -41,7 +41,7 @@ Lihat bagian A di `CHECKLIST-go-live.md`. Ringkasnya:
 5. Tes di HP:
    - [ ] Beranda dan semua menu terbuka
    - [ ] Tombol WhatsApp (setelah `NOMOR_WA` diisi)
-   - [ ] Form Celengan Rindu (setelah MailerLite tersambung, cek email masuk)
+   - [ ] Tombol template Celengan Rindu membuka produk lynk.id (form MailerLite dibatalkan 12 Des 2026)
    - [ ] Alamat ngawur, misalnya `/coba-salah`, menampilkan halaman 404 "Jalannya nggak ketemu"
    - [ ] `/paket` dan `/blog-detail/apa-saja` pindah ke halaman baru
    - [ ] Lighthouse mobile ≥ 90 (Chrome → DevTools → Lighthouse → Mobile)

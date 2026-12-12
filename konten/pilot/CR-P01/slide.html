@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>CR-P01 Isi koper umroh kami (cover + kartu penutup Reels 1080x1920)</title>
+<!-- Sumber fakta: /perlengkapan-umroh/ seksi "Yang paling kepake" (pengalaman November 2026).
+     Teks utama sengaja di tengah supaya tetap terbaca saat cover dipotong 3:4 di grid profil.
+     Render: powershell -ExecutionPolicy Bypass -File .\konten\pilot\_alat\render-slide.ps1 -Html .\konten\pilot\CR-P01\slide.html -Jumlah 2 -Tinggi 1920 -->
+<link rel="stylesheet" href="../_alat/slide.css">
+</head>
+<body>
+
+<!-- 1. Cover Reels -->
+<section class="slide slide--story slide--hijau">
+  <svg class="gerbang" viewBox="0 0 40 40"><path d="M7 40V18a13 13 0 0 1 26 0v22" fill="none" stroke="#C9A35B" stroke-width="2.4"/></svg>
+  <span class="label">Isi koper umroh kami</span>
+  <div class="isi">
+    <h1 class="judul judul--besar">Hanger baju ternyata tidak terpakai sama sekali.</h1>
+    <p class="teks">Ini 4 barang yang justru paling sering kami pakai saat umroh November lalu.</p>
+  </div>
+  <div class="kaki">
+    <span class="logo"><svg viewBox="0 0 40 40"><path d="M7 37V18a13 13 0 0 1 26 0v19" fill="none" stroke="#F6EFE2" stroke-width="3"/><path d="M17.5 37 19 22h2l1.5 15z" fill="#C9A35B"/></svg>Cerita Rihlah</span>
+    <span>Sebelum berangkat</span>
+  </div>
+</section>
+
+<!-- 2. Kartu penutup (frame terakhir video) -->
+<section class="slide slide--story">
+  <span class="label">Checklist lengkap</span>
+  <div class="isi">
+    <h2 class="judul judul--besar">Checklist perlengkapan pria dan wanita.</h2>
+    <p class="teks">Kebutuhan tiap orang bisa berbeda. Daftar lengkapnya ada di</p>
+    <p class="alamat" style="color: var(--hijau)">ceritarihlah.com/perlengkapan-umroh</p>
+    <span class="pil">Link di bio</span>
+    <p class="teks">Simpan untuk dicek lagi saat packing.</p>
+  </div>
+  <div class="kaki">
+    <span class="logo"><svg viewBox="0 0 40 40"><path d="M7 37V18a13 13 0 0 1 26 0v19" fill="none" stroke="#1F4D3A" stroke-width="3"/><path d="M17.5 37 19 22h2l1.5 15z" fill="#C9A35B"/></svg>Cerita Rihlah</span>
+    <span>ceritarihlah.com</span>
+  </div>
+</section>
+
+<script>
+  const n = parseInt(location.hash.slice(1), 10);
+  if (n) {
+    document.body.classList.add('render');
+    document.querySelectorAll('.slide').forEach((s, i) => { s.style.display = (i + 1 === n) ? 'flex' : 'none'; });
+  }
+</script>
+</body>
+</html>
