@@ -82,15 +82,67 @@
     <!-- Nanti ganti foto: tambahkan style="--hero-foto: url('assets/img/hero-madinah.jpg')" di section ini -->
     <section class="hero">
       <div class="wadah">
-        <span class="label">Cerita Rihlah</span>
-        <h1>Setiap Rindu Punya Jalan Pulang</h1>
-        <p class="lead">Ini catatan perjalanan umroh kami: dari rindu, memutuskan berangkat, sampai berdiri di depan Masjid Nabawi. Kalau kamu lagi di fase "pengen tapi belum tahu mulai dari mana", mampir dulu.</p>
+        <!-- Storytelling Engine v1.0 (12 Des 2026): H1 = proposisi (STOP), tagline tetap tampil sebagai label. <title> & meta TIDAK diubah. Sebelumnya: label "Cerita Rihlah", H1 = tagline, CTA emas "Mulai Celengan Rindu" ke lynk.id. Audit: riset/audit-storytelling-2026-12-12.md -->
+        <span class="label">Setiap Rindu Punya Jalan Pulang</span>
+        <h1>Perjalanan ke Tanah Suci dimulai jauh sebelum berangkat.</h1>
+        <p class="lead">Di sini kami menulis cerita umroh kami sendiri dan panduan praktis untuk tiap tahapnya, dari niat dan doa sampai hari-hari setelah pulang.</p>
         <div class="grup-tombol">
-          <a href="https://lynk.id/ceritarihlah/wz2d8g0gxer2" data-template target="_blank" rel="noopener" class="tombol tombol--emas">Mulai Celengan Rindu</a>
-          <a href="#cerita" class="tombol tombol--garis">Baca ceritanya</a>
+          <a href="#jalur" class="tombol tombol--emas">Mulai persiapan</a>
+          <a href="#cerita" class="tombol tombol--garis">Baca cerita kami</a>
         </div>
         <p class="hero__ajak">Belum tahu harus nabung berapa? <a href="kalkulator-tabungan-umroh/">Hitung di kalkulator tabungan umroh &rarr;</a></p>
         <!-- GANTI: foto hero Madinah/Mekah (slot --hero-foto) -->
+      </div>
+    </section>
+
+    <!-- ===== JALUR PERJALANAN (Storytelling Engine v1.0, 12 Des 2026) =====
+         Tiap tahap hanya menautkan halaman/fitur yang SUDAH ADA. Halaman baru: tambahkan link di tahap yang cocok.
+         Komponen lama (.kartu, .tiga-kolom), tanpa CSS baru. SOP: panduan/storytelling-engine.md -->
+    <section class="seksi seksi--putih" id="jalur">
+      <div class="wadah">
+        <div class="tengah">
+          <span class="label">Langkah demi langkah</span>
+          <h2>Kamu sedang di tahap mana?</h2>
+          <p class="lead">Pilih tahap yang paling dekat dengan kondisimu sekarang. Tiap panduan kami lengkapi dengan sumber dan tanggal pembaruan.</p>
+        </div>
+        <div class="tiga-kolom" style="margin-top:40px">
+          <div class="kartu">
+            <p class="kartu__meta">1 · Niat dan menabung</p>
+            <h3>Sudah niat, dananya belum cukup</h3>
+            <p>Hitung setoran per bulan sesuai rencana berangkat, lalu catat tiap setoran di <a href="celengan-rindu/">template Celengan Rindu</a>. Uangnya tetap di rekeningmu sendiri. Patokan harganya ada di <a href="biaya-umroh/">biaya umroh 2027</a>.</p>
+            <a href="kalkulator-tabungan-umroh/" class="lanjut">Buka kalkulator tabungan →</a>
+          </div>
+          <div class="kartu">
+            <p class="kartu__meta">2 · Persiapan</p>
+            <h3>Baru pertama kali umroh</h3>
+            <p>Urutan persiapan sejak tiga bulan sebelum berangkat, <a href="syarat-umroh/">syarat dokumen dan vaksin</a>, sampai <a href="perlengkapan-umroh/">isi koper pria dan wanita</a>. Ada juga panduan untuk <a href="umroh-lansia/">orang tua lansia</a> dan <a href="umroh-wanita/">jemaah wanita</a>.</p>
+            <a href="umroh-pertama-kali/" class="lanjut">Persiapan umroh pertama kali →</a>
+          </div>
+          <div class="kartu">
+            <p class="kartu__meta">3 · Keberangkatan</p>
+            <h3>Siap memilih travel dan jadwal</h3>
+            <p>Pastikan izin PPIU travel sebelum transfer apa pun, lalu pilih bulan berangkat lewat <a href="waktu-terbaik-umroh/">waktu terbaik umroh</a>. Travel yang kami pakai sendiri, beserta catatan komisi kami, ada di <a href="umroh/">paket umroh Khazzanah Group</a>.</p>
+            <a href="cek-travel-umroh-resmi/" class="lanjut">Cara cek travel umroh resmi →</a>
+          </div>
+          <div class="kartu">
+            <p class="kartu__meta">4 · Ibadah di Tanah Suci</p>
+            <h3>Ingin paham tata cara umrah</h3>
+            <p>Urutan umrah dari ihram di miqat sampai tahallul, <a href="doa-umroh/">doa-doanya</a>, dan <a href="ziarah-madinah-mekah/">tempat ziarah di Madinah dan Mekah</a>. Untuk pertanyaan fikih, tetap tanyakan ke ustaz atau pembimbing ibadahmu.</p>
+            <a href="manasik-umroh/" class="lanjut">Baca manasik umroh →</a>
+          </div>
+          <div class="kartu">
+            <p class="kartu__meta">5 · Pulang</p>
+            <h3>Pulang membawa rencana</h3>
+            <p>Jemaah yang mendaftar lewat kami dapat tiga sesi bedah usaha dan keuangan praktis, gratis. Sesi terakhirnya menyusun rencana 90 hari, supaya usahamu langsung punya arah sepulang umroh. Kalau niat berikutnya haji, pelajari dulu <a href="haji/">masa tunggu haji reguler dan khusus</a>.</p>
+            <a href="bekal-pulang/" class="lanjut">Lihat Bekal Pulang →</a>
+          </div>
+          <div class="kartu">
+            <p class="kartu__meta">Belum yakin?</p>
+            <h3>Ceritakan kondisimu dulu</h3>
+            <p>Kirim pesan lewat WhatsApp: rencana berangkat dengan siapa, kapan, dan apa yang masih mengganjal. Kami tunjukkan panduan yang cocok. Kamu tidak harus mendaftar paket apa pun.</p>
+            <a href="#" data-wa="Assalamualaikum, saya ingin bertanya soal persiapan umroh dari ceritarihlah.com" class="lanjut">Ngobrol via WhatsApp →</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -116,16 +168,17 @@
         <div class="tengah">
           <span class="label">Series: Rindu yang Pulang</span>
           <h2>Cerita dari Madinah &amp; Mekah</h2>
-          <p class="lead">Ditulis pelan-pelan, satu cerita tiap minggu. Ikuti juga versi videonya di Instagram <a href="https://instagram.com/ceritarihlah" target="_blank" rel="noopener">@ceritarihlah</a>.</p>
+          <p class="lead">Kami menerbitkannya satu per satu begitu selesai ditulis. Foto dan video pendek perjalanannya ada di Instagram <a href="https://instagram.com/ceritarihlah" target="_blank" rel="noopener">@ceritarihlah</a>.</p>
         </div>
+        <!-- Kartu 1 = cerita yang SUDAH tayang (12 Des 2026; sebelumnya kartu "Bagian 1 · Rindu", masih ada di /cerita/). Foto ilustrasi dari perjalanan yang sama, bukan foto momen badal. Nama Deru tidak ditulis di beranda. -->
         <div class="tiga-kolom" style="margin-top:40px">
           <article class="kartu kartu--cerita">
-            <div class="foto"><img src="assets/img/kami-berdua-ziarah.jpg" alt="Kami berdua tersenyum di area ziarah, dengan latar pegunungan batu dan langit biru" width="1200" height="750" loading="lazy" decoding="async"></div>
+            <div class="foto"><img src="assets/img/kami-jumatan-kabah.jpg" alt="Kami berdua berteduh di bawah kain putih saat salat Jumat di pelataran Masjidil Haram" width="1200" height="750" loading="lazy" decoding="async"></div>
             <div class="kartu__isi">
-              <p class="kartu__meta">Bagian 1 · Rindu</p>
-              <h3>Kenapa akhirnya kami berangkat</h3>
-              <p>Tentang almarhum anak kami, dan niat menghadiahkan pahala umroh untuknya.</p>
-              <span class="lanjut lanjut--nanti">Segera tayang</span>
+              <p class="kartu__meta">Sudah tayang · Orang tua</p>
+              <h3>Umrohkan orang tua dulu atau diri sendiri?</h3>
+              <p>Cara menimbangnya, dan cerita badal umroh untuk almarhumah ibu yang wafat sebulan sebelum kami berangkat.</p>
+              <a href="cerita/umrohkan-orang-tua/" class="lanjut">Baca ceritanya →</a>
             </div>
           </article>
           <article class="kartu kartu--cerita">
