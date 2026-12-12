@@ -11,7 +11,7 @@ description: Pakai saat minta Google mengindeks (ulang) halaman ceritarihlah.com
 
 ## Sebelum mulai
 1. Baca antrean di `CLAUDE.md`. Urutan prioritas: halaman baru → halaman jualan (`/umroh/`, `/bekal-pulang/`, `/biaya-umroh/`) → sisanya.
-2. Kuota Google sekitar **10-11 request per 24 jam bergulir** (request kemarin malam ikut terhitung). 11 Des 2026: 11 berhasil, request ke-12 muncul "Quota Exceeded". 12 Des 01.30 (kurang dari 24 jam setelah 11 request itu) hanya 1 yang berhasil: jendelanya memang 24 jam bergulir, jadi jadwalkan request sesudah jam yang sama hari sebelumnya. Jangan kirim lebih dari sisa kuota.
+2. Kuota Google sekitar **10-11 request per 24 jam bergulir** (request kemarin malam ikut terhitung). 11 Des 2026: 11 berhasil, request ke-12 muncul "Quota Exceeded". 12 Des 01.30 (kurang dari 24 jam setelah 11 request itu) hanya 1 yang berhasil: jendelanya memang 24 jam bergulir, jadi jadwalkan request sesudah jam yang sama hari sebelumnya. Jangan kirim lebih dari sisa kuota. 12 Des 21.57: kena "Quota Exceeded" padahal baru 8 request berhasil dalam 24 jam terakhir. Anggap sisa kuota tidak pasti: kerjakan URL paling penting dulu, dan kalau langsung kena kuota, kirim ulang sitemap (tidak memakai kuota) lalu jadwalkan ulang setelah jam request terbanyak kemarin lewat 24 jam.
 3. Kalau hasil inspect cepat (±10 detik), satu URL bisa dikerjakan dalam satu `browser_batch`: dismiss dialog sebelumnya → klik kotak inspect → ketik URL → Enter → tunggu 10 detik → `zoom` kartu (cek URL benar) → klik REQUEST INDEXING (posisinya sama untuk "on Google" dan "not on Google") → tunggu 30 detik → screenshot.
 
 ## Langkah (Claude in Chrome)
