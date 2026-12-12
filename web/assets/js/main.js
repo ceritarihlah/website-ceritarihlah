@@ -57,9 +57,10 @@ document.addEventListener("DOMContentLoaded", () => {
     a.addEventListener("click", () => catat("unduh_template"))
   );
 
-  // 6. KPI "klik panduan" (Storytelling Engine v1.0): link di seksi #jalur beranda.
+  // 6. KPI "klik panduan" (Storytelling Engine v1.0): link di seksi #jalur beranda dan kartu
+  //    tahap di /panduan/ (section dengan atribut data-jalur). Param halaman membedakan asalnya.
   //    Link WhatsApp di seksi itu sudah tercatat sebagai klik_whatsapp, jadi dilewati.
-  document.querySelectorAll("#jalur a:not([data-wa])").forEach((a) =>
+  document.querySelectorAll("#jalur a:not([data-wa]), [data-jalur] a:not([data-wa])").forEach((a) =>
     a.addEventListener("click", () => catat("klik_jalur", { tujuan: a.getAttribute("href") }))
   );
 });

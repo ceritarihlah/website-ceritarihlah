@@ -56,7 +56,7 @@ Yang dipertahankan: format "Jawaban singkat:", label tebal di daftar yang labeln
 - `web/sitemap.xml`: tambah `<url>` + `<lastmod>` hari ini.
 - `web/llms.txt`: satu baris berisi link + fakta kunci halaman itu.
 - Link masuk dari halaman terkait (minimal `/umroh/` atau halaman satu topik), supaya tidak jadi halaman yatim.
-- Tambahkan halaman panduan baru ke daftar tahapnya di `web/panduan/index.html` (satu baris: link deskriptif + isi singkat). Wajib, karena menu "Panduan" semua halaman mengarah ke sana.
+- Tambahkan halaman panduan baru sebagai kartu di tahapnya di `web/panduan/index.html` (salin satu `<div class="kartu">`: `kartu__meta` = label halaman itu, `<h3><a ... class="lanjut">` judul deskriptif + panah, satu kalimat isi yang menambah informasi). Wajib, karena menu "Panduan" semua halaman mengarah ke sana.
 - Kalau halamannya cocok dengan salah satu tahap di seksi `#jalur` beranda (niat dan menabung, persiapan, keberangkatan, ibadah, pulang), boleh ditambahkan ke kartu tahap itu (paling banyak 4 link per kartu). Cerita baru: masuk blok "Sudah bisa dibaca" di /cerita/. Aturan lengkap: `panduan/storytelling-engine.md` bagian 4.
 
 ## Cek
