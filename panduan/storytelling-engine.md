@@ -112,7 +112,7 @@ promosi mitra tanpa disclosure, janji spiritual ("pasti mabrur", "pasti dipanggi
 
 ## 7. Guardrail dan izin dokumentasi
 Sebelum memakai foto, video, atau cerita orang lain, cek lima hal ini:
-1. **Izin:** orang yang wajahnya terlihat atau ceritanya dipakai sudah setuju, sebaiknya tertulis (chat WhatsApp cukup). Simpan buktinya.
+1. **Izin:** orang yang wajahnya terlihat atau ceritanya dipakai sudah setuju, sebaiknya tertulis (chat WhatsApp cukup). Simpan buktinya. Template pesan WhatsApp, cara menyimpan bukti, dan langkah kalau izin dicabut: `panduan/izin-dokumentasi.md`.
 2. **Privasi:** wajah jemaah lain diburamkan, EXIF dihapus, tidak ada nomor paspor, kwitansi, atau alamat yang terbaca.
 3. **Adab:** tidak merekam orang yang sedang beribadah dari dekat tanpa izin, dan mengikuti aturan rekam di masjid.
 4. **Akurasi:** tempat, tanggal, dan urutan kejadian sesuai fakta. Kalau lupa detailnya, tulis lebih umum, jangan menebak.

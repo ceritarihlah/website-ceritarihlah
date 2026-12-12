@@ -45,6 +45,7 @@ Ganti `instagram`/`story` sesuai tempat postingnya.
 | Cek travel resmi | https://ceritarihlah.com/cek-travel-umroh-resmi/?utm_source=instagram&utm_medium=post&utm_campaign=cek-travel |
 | Perlengkapan / koper | https://ceritarihlah.com/perlengkapan-umroh/?utm_source=instagram&utm_medium=reels&utm_campaign=perlengkapan |
 | Umroh pertama kali | https://ceritarihlah.com/umroh-pertama-kali/?utm_source=instagram&utm_medium=post&utm_campaign=pertama-kali |
+| Syarat dokumen umroh | https://ceritarihlah.com/syarat-umroh/?utm_source=instagram&utm_medium=post&utm_campaign=syarat |
 | Umroh orang tua / lansia | https://ceritarihlah.com/umroh-lansia/?utm_source=instagram&utm_medium=post&utm_campaign=lansia |
 | Doa & manasik | https://ceritarihlah.com/manasik-umroh/?utm_source=instagram&utm_medium=post&utm_campaign=manasik |
 | Bekal Pulang (bonus jamaah) | https://ceritarihlah.com/bekal-pulang/?utm_source=instagram&utm_medium=post&utm_campaign=bekal-pulang |

@@ -154,7 +154,7 @@ Dari GA4: sesi dengan `utm_source=instagram` dan `threads`, event `klik_whatsapp
 - **Desain:** dua konten di format dan tata letak yang sama (format pemenang minggu 1 sampai 2; default Sebelum Berangkat), topik setara, jam tayang sama. Yang dibedakan hanya jenis hook.
 - **Keterbatasan:** akun kecil tidak bisa uji A/B murni. Topik yang berbeda ikut memengaruhi hasil, jadi hasilnya petunjuk, bukan bukti. Ulangi di minggu 4.
 - **CR-P07 (hook pertanyaan):** "Paspormu masih berlaku sampai kapan?" Isi: syarat dokumen umroh (paspor berlaku minimal 6 bulan dari tanggal berangkat, vaksin meningitis ACYW yang dicatat di sertifikat vaksin internasional, KTP, KK, pas foto; visa dan tiket diurus travel berizin). Sumber: /syarat-umroh/ (Kemenkes). Link `utm_campaign=syarat`.
-- **CR-P08 (hook pernyataan):** "Persiapan umroh pertama kali dimulai sekitar 3 bulan sebelum berangkat." Isi: lima rukun umrah (ihram, tawaf, sa'i, tahallul, tertib), pilih travel berizin, paspor, vaksin, ikut manasik. Sumber: /umroh-pertama-kali/ (NU Online soal rukun umrah). Link `utm_campaign=umroh-pertama-kali`.
+- **CR-P08 (hook pernyataan):** "Persiapan umroh pertama kali dimulai sekitar 3 bulan sebelum berangkat." Isi (diubah 12 Des 2026 saat bahan final dibuat): timeline persiapan 3 bulan, 2 bulan, 1 bulan, 2-3 minggu, dan 1 minggu sebelum berangkat, supaya strukturnya setara dengan CR-P07 dan tidak masuk materi fikih yang masih menunggu review ustaz. Rukun umrah cukup disebut di slide penutup. Sumber: /umroh-pertama-kali/. Link `utm_campaign=pertama-kali` (mengikuti `panduan/link-utm-sosmed.md`).
 - **KPI utama:** simpan per reach (keputusan), bagikan dan klik link (pendukung).
 
 ### CR-P09: Satu Menit, tawaf wada

@@ -73,3 +73,36 @@ body.render { background: var(--krem); }
 .logo { display: flex; align-items: center; gap: 16px; font-family: 'Fraunces', serif; font-size: 34px; color: var(--hijau); }
 .slide--hijau .logo { color: var(--krem); }
 .logo svg { width: 52px; height: 52px; }
+
+/* ---------- Komponen tambahan (minggu 2-4) ---------- */
+/* Lencana tahap/kategori di atas judul */
+.lencana { align-self: flex-start; background: var(--hijau); color: var(--krem); font-weight: 600; font-size: 32px;
+  padding: 14px 32px; border-radius: 999px; }
+/* Angka besar (DM Sans: angka Fraunces terlalu dekoratif) */
+.angka { font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 148px; line-height: 1; letter-spacing: -.02em;
+  color: var(--hijau); margin-top: 32px; }
+.slide--hijau .angka { color: var(--krem); }
+/* Tabel rincian angka */
+.rincian { list-style: none; margin-top: 44px; border-top: 2px solid var(--krem-tua); }
+.rincian li { display: flex; justify-content: space-between; gap: 24px; font-size: 40px; padding: 24px 0;
+  border-bottom: 2px solid var(--krem-tua); }
+.rincian li span:last-child { font-weight: 600; color: var(--hijau); white-space: nowrap; }
+.rincian li.total { border-bottom: 0; font-weight: 600; }
+.rincian li.total span:last-child { font-size: 48px; }
+/* Kotak rumus */
+.rumus { background: #fff; border: 3px solid var(--krem-tua); border-radius: 24px; padding: 36px 40px; margin-top: 44px;
+  font-size: 40px; line-height: 1.5; font-weight: 500; color: var(--hijau); }
+/* Foto selebar slide */
+.foto { display: block; width: calc(100% + 192px); margin: 40px -96px 0; height: 560px; object-fit: cover; }
+/* Kalimat kondisi kecil di atas judul */
+.kondisi { font-size: 40px; line-height: 1.4; color: var(--teks-pudar); margin-top: 32px; max-width: 23em; }
+/* Alur sesi (Bekal Pulang) */
+.alur { list-style: none; margin-top: 40px; }
+.alur li { display: flex; gap: 28px; align-items: flex-start; padding: 26px 0; border-bottom: 2px solid var(--krem-tua); }
+.alur li:last-child { border-bottom: 0; }
+.alur .kapan { flex: 0 0 250px; font-size: 28px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--emas); padding-top: 8px; }
+.alur .apa { font-size: 38px; line-height: 1.35; }
+.alur .apa strong { font-family: 'Fraunces', serif; font-weight: 600; color: var(--hijau); }
+/* Kotak disclosure di slide hijau */
+.disclosure { margin-top: 44px; padding: 28px 32px; border: 2px solid rgba(246, 239, 226, .3); border-radius: 20px;
+  font-size: 30px; line-height: 1.45; color: var(--emas-muda); }
