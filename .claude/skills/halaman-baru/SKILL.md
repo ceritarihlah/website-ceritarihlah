@@ -15,7 +15,7 @@ description: Pakai saat membuat halaman atau artikel baru di situs ceritarihlah.
 ## Isi `<head>` (wajib)
 - Tag GA4 `G-V214B8WJC1` (salin persis dari halaman lain).
 - `<title>`, meta description, `canonical`, `og:*` dengan URL final `https://ceritarihlah.com/<slug>/`.
-- `og:image` (URL absolut ke foto asli di `assets/img/`, sejak 12 Des 2026 semua halaman punya) dan menu atas disalin dari halaman lain: Cerita, Panduan (`../#jalur`), Tentang, Umroh, Kalkulator, tombol Celengan Rindu.
+- `og:image` (URL absolut ke foto asli di `assets/img/`, sejak 12 Des 2026 semua halaman punya) dan menu atas disalin dari halaman lain: Cerita, Panduan (`../panduan/`), Tentang, Umroh, Kalkulator, tombol Celengan Rindu.
 - JSON-LD: author/publisher = Organization **Cerita Rihlah** (bukan nama orang), plus `FAQPage`.
 - `style.css?v=` dan `main.js?v=` = versi yang sama dengan halaman lain (jangan bikin versi baru kalau CSS/JS tidak berubah).
 
@@ -56,6 +56,7 @@ Yang dipertahankan: format "Jawaban singkat:", label tebal di daftar yang labeln
 - `web/sitemap.xml`: tambah `<url>` + `<lastmod>` hari ini.
 - `web/llms.txt`: satu baris berisi link + fakta kunci halaman itu.
 - Link masuk dari halaman terkait (minimal `/umroh/` atau halaman satu topik), supaya tidak jadi halaman yatim.
+- Tambahkan halaman panduan baru ke daftar tahapnya di `web/panduan/index.html` (satu baris: link deskriptif + isi singkat). Wajib, karena menu "Panduan" semua halaman mengarah ke sana.
 - Kalau halamannya cocok dengan salah satu tahap di seksi `#jalur` beranda (niat dan menabung, persiapan, keberangkatan, ibadah, pulang), boleh ditambahkan ke kartu tahap itu (paling banyak 4 link per kartu). Cerita baru: masuk blok "Sudah bisa dibaca" di /cerita/. Aturan lengkap: `panduan/storytelling-engine.md` bagian 4.
 
 ## Cek
