@@ -80,7 +80,7 @@ baseline paling tepat diambil **tepat sebelum deploy**, untuk 28 hari terakhir:
 Bandingkan 28 hari setelah tayang dengan 28 hari sebelumnya, dengan sumber trafik yang sama. Trafik masih kecil, jadi hasil awal bersifat petunjuk, bukan bukti.
 
 ## 4. Temuan, rekomendasi, dan prioritas
-Status: **Dikerjakan** = sudah diubah di branch `storytelling-engine-v1` (belum tayang). **Usulan** = butuh persetujuan Deru. **Butuh data** = butuh cerita, foto, atau keputusan Deru.
+Status: **Dikerjakan** = sudah diubah (branch `storytelling-engine-v1` di-merge ke `main` dan **tayang 12 Des 2026 19.20** setelah Deru setuju). **Usulan** = butuh persetujuan Deru. **Butuh data** = butuh cerita, foto, atau keputusan Deru. Usulan A07-A09 dan `og:description` /cerita/ ikut disetujui dan tayang 12 Des 2026 (commit 7e4f7fd).
 
 | ID | Path | Masalah | Rekomendasi | Prio | Bukti | Status |
 |---|---|---|---|---|---|---|
@@ -90,9 +90,9 @@ Status: **Dikerjakan** = sudah diubah di branch `storytelling-engine-v1` (belum 
 | A04 | `web/index.html`, `web/cerita/index.html` | Janji "satu cerita tiap minggu" belum terpenuhi (Trust). | Ganti dengan kalimat jujur: diterbitkan satu per satu begitu selesai. | P1 | lead seksi cerita | Dikerjakan (teks tampil). `og:description` /cerita/ masih memuat janji itu: **Usulan** |
 | A05 | `web/cerita/index.html`, beranda | Cerita yang sudah tayang tidak ditautkan dari hub /cerita/ dan beranda. Semua kartu "Segera tayang" (STAY, FINISH). | Blok "Sudah bisa dibaca" di /cerita/, kartu pertama beranda menautkan cerita itu. Nama Deru tidak ditulis di beranda. | P1 | grep: `umrohkan-orang-tua` hanya ditautkan dari /badal-umroh/ dan /umroh-lansia/ | Dikerjakan |
 | A06 | `web/cerita/umrohkan-orang-tua/index.html` baris 141 | Link `../badal-umroh/` rusak (404). | Ubah ke `../../badal-umroh/`. | P0 | `cek-situs.ps1` | Dikerjakan di `main` (bug murni, ikut upload berikutnya) |
-| A07 | Semua halaman kecuali /bekal-pulang/, /tentang/, kalkulator | Tidak ada `og:image`. Pratinjau saat dibagikan ke WhatsApp/IG tanpa gambar (SEND). | Pasang `og:image` per halaman dari foto asli yang sudah diolah. Metadata, jadi butuh izin. | P1 | grep `og:image` | Usulan |
-| A08 | Menu atas semua halaman | Tidak ada pintu "Panduan". /umroh/ jadi hub panduan, tapi labelnya "Umroh" (paket). | Pertimbangkan item menu "Panduan" atau ganti label. Berlaku di 34 halaman, jadi butuh izin. | P2 | `<nav>` | Usulan |
-| A09 | `main.js` | KPI "klik panduan" belum punya event. | Event `klik_jalur` untuk link di seksi jalur (perlu ubah main.js + naikkan `?v=` di semua halaman). Sementara bisa diukur lewat Path exploration GA4. | P2 | main.js | Usulan |
+| A07 | Semua halaman kecuali /bekal-pulang/, /tentang/, kalkulator | Tidak ada `og:image`. Pratinjau saat dibagikan ke WhatsApp/IG tanpa gambar (SEND). | Pasang `og:image` per halaman dari foto asli yang sudah diolah. Metadata, jadi butuh izin. | P1 | grep `og:image` | Disetujui dan tayang 12 Des 2026 |
+| A08 | Menu atas semua halaman | Tidak ada pintu "Panduan". /umroh/ jadi hub panduan, tapi labelnya "Umroh" (paket). | Pertimbangkan item menu "Panduan" atau ganti label. Berlaku di 34 halaman, jadi butuh izin. | P2 | `<nav>` | Disetujui dan tayang 12 Des 2026 |
+| A09 | `main.js` | KPI "klik panduan" belum punya event. | Event `klik_jalur` untuk link di seksi jalur (perlu ubah main.js + naikkan `?v=` di semua halaman). Sementara bisa diukur lewat Path exploration GA4. | P2 | main.js | Disetujui dan tayang 12 Des 2026 |
 | A10 | /celengan-rindu/ | Belum ada form email (MailerLite), padahal tenggat akhir Des 2026 untuk launch 4 Jan 2027. Kunjungan kembali dan nurture belum punya kanal milik sendiri. | Siapkan akun MailerLite dan form. Layanan eksternal, butuh keputusan Deru. | P1 | tidak ada `<form>` | Butuh data |
 | A11 | /cerita/ | 6 cerita seri belum ditulis. Tanpa ini skor STAY dan FINISH /cerita/ tetap rendah. | Gali dengan `doc-coauthoring`, mulai dari bagian 1 (alasan berangkat). Jangan dikarang. | P1 | kartu "Segera tayang" | Butuh data |
 | A12 | Beranda hero | Slot foto hero masih kosong (gradien). | Foto Madinah/Mekah asli tanpa wajah jemaah lain. | P2 | komentar `--hero-foto` | Butuh data |

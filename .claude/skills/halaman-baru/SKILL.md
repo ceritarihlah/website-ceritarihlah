@@ -15,6 +15,7 @@ description: Pakai saat membuat halaman atau artikel baru di situs ceritarihlah.
 ## Isi `<head>` (wajib)
 - Tag GA4 `G-V214B8WJC1` (salin persis dari halaman lain).
 - `<title>`, meta description, `canonical`, `og:*` dengan URL final `https://ceritarihlah.com/<slug>/`.
+- `og:image` (URL absolut ke foto asli di `assets/img/`, sejak 12 Des 2026 semua halaman punya) dan menu atas disalin dari halaman lain: Cerita, Panduan (`../#jalur`), Tentang, Umroh, Kalkulator, tombol Celengan Rindu.
 - JSON-LD: author/publisher = Organization **Cerita Rihlah** (bukan nama orang), plus `FAQPage`.
 - `style.css?v=` dan `main.js?v=` = versi yang sama dengan halaman lain (jangan bikin versi baru kalau CSS/JS tidak berubah).
 
