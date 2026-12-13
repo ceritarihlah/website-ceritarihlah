@@ -47,6 +47,17 @@ sisi Saudi vs syarat Indonesia), komponen biaya (tiket, paket layanan Nusuk, vis
 karangan, FAQ berapa hari/pakai visa apa/keluarga/istilah "backpacker". Itinerary dan rincian biaya per orang ditulis setelah
 Kemenhaj menjalankan programnya.
 
+## Keputusan Deru (13 Des 2026, setelah koreksi tayang 20.10)
+"perluas aja bro, beda pages boleh" → dibuat halaman terpisah `/cara-umroh-mandiri/` (cara, biaya, berapa hari, visa, contoh susunan
+9 hari, backpacker, keluarga). /umroh-mandiri-vs-travel/ tetap fokus legal, syarat, perbandingan; keduanya saling link supaya tidak
+bersaing. Halaman baru selalu membuka dengan status "belum dijalankan" supaya tidak terbaca sebagai ajakan.
+- Angka paket Nusuk Umrah TIDAK ditulis: umrah.nusuk.sa diblokir pengambil halaman, /FAQ sedang "under maintenance" (13 Des 2026).
+- Durasi paket mitra: 9 sampai 10 hari (product knowledge Khazzanah), bukan 9 sampai 12.
+- Aturan hotel Nusuk Masar sebelum visa (Gulf News) tidak bisa dibaca (timeout) → tidak ditulis.
+- Rubrik (penilai Claude): Stop 14, Stay 14, Feel 11, Finish 14, Send 13, Brand 9, Trust 14 = 89. Feel rendah karena belum ada
+  pengalaman asli umroh mandiri (kami berangkat lewat travel), jadi sengaja tidak ada seksi pengalaman.
+- REVIEW USTAZ: urutan ihram dan miqat Bir Ali di contoh susunan.
+
 ## Cek ulang
 - Status program dan Sistem Informasi Kementerian: tiap 2 minggu (cari "umrah mandiri" di berita + haji.go.id/regulasi).
 - Putusan MK 239/PUU-XXIV/2026.
