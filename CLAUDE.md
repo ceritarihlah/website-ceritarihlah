@@ -42,7 +42,8 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Situs live & terindeks, sitemap 39 URL (upload terakhir 13 Des 19.45: /uang-saku-umroh/ + /nusuk-umroh/).
 - Seksi Kompetisi Nusuk di /nusuk-umroh/ wajib dicek ulang/dihapus setelah programnya selesai.
 - Google 13 Des 19.50: 6 URL di-request (visa, paspor, vaksin, uang saku, nusuk, syarat); /panduan/ sudah terindeks (tidak di-request); sitemap dikirim ulang (terbaca 39). ANTREAN GOOGLE: /umroh-mandiri-vs-travel/ (status "belum dijalankan" tayang 13 Des 20.10; sisa kuota malam ini tidak pasti, aman setelah 14 Des 19.50).
-- Umroh mandiri: Kemenhaj (23 Jul 2026) menyatakan program BELUM dijalankan; jangan tulis cara/itinerary seolah sudah bisa. /cara-umroh-mandiri/ dibuat 13 Des (Deru setuju halaman terpisah), BELUM TAYANG: ZIP menunggu "gass"; sitemap lokal 40 URL (`riset/keyword-umroh-mandiri-2026-12-13.md`).
+- Umroh mandiri: Kemenhaj (23 Jul 2026) menyatakan program BELUM dijalankan; jangan tulis cara/itinerary seolah sudah bisa. /cara-umroh-mandiri/ dibuat 13 Des (Deru setuju halaman terpisah).
+- BELUM TAYANG (Deru: "upload nanti sekalian"): /cara-umroh-mandiri/ + /itinerary-umroh/ (13 Des); sitemap lokal 41 URL. Itinerary: contoh susunan kami, tab itinerary mitra kosong; minta itinerary tertulis Khazzanah (`riset/keyword-itinerary-umroh-2026-12-13.md`).
 - Pilot sosmed 30 hari (mulai 14 Des): `panduan/pilot-konten-30-hari.md`, bahan di `konten/pilot/`. Deru yang memposting.
 - Menunggu dari Deru: screenshot Satu Haji kedua PT, harga anak/bayi, paket Ramadhan 2027 + jadwal setelah 9 Jan 2027 (kartu paket harus diganti), cerita asli untuk seksi yang disembunyikan, logo final, review ustaz.
 
