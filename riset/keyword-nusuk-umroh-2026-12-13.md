@@ -61,4 +61,10 @@ khusus, padahal Nusuk disebut di 7 halaman (visa, ziarah, bawa anak, mandiri vs 
 - Klaim "aplikasi Nusuk tersedia dalam bahasa Indonesia" (belum terverifikasi).
 
 ## Rubrik storytelling (panduan/storytelling-engine.md bagian 6)
-Lihat skor di laporan akhir; pengalaman asli belum ada (seksi disembunyikan sebagai komentar HTML).
+- Skor rubrik (penilai pertama Claude): Stop 14, Stay 14, Feel 10, Finish 14, Send 14, Brand 10, Trust 14 = 90. Lolos
+  (minimal 85, Trust minimal 14). Feel paling rendah karena pengalaman asli belum ada (seksi disembunyikan sebagai komentar HTML).
+  Trust tidak 15 karena aturan Raudhah 365 hari dan langkah daftar berasal dari artikel 2025 (Gulf News, detikInet).
+
+## Cek ulang
+- Kompetisi Nusuk: cek status di aplikasi/@MyNusuk tiap minggu; ubah atau hapus seksi + FAQ 7 setelah program selesai.
+- Aturan Raudhah (365 hari, jalur instan) dan menu aplikasi: tiap awal musim (musim 1449 H sekitar Mei 2027).
