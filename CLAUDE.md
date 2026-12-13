@@ -41,7 +41,7 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 ## Status terkini (13 Des 2026)
 - Situs live & terindeks, sitemap 39 URL (upload terakhir 13 Des 19.45: /uang-saku-umroh/ + /nusuk-umroh/).
 - Seksi Kompetisi Nusuk di /nusuk-umroh/ wajib dicek ulang/dihapus setelah programnya selesai.
-- ANTREAN GOOGLE (setelah 13 Des 19.35): /panduan/, /visa-umroh/, /paspor-umroh/, /vaksin-umroh/, /uang-saku-umroh/, /nusuk-umroh/ (inspect dulu), lalu /syarat-umroh/.
+- Google 13 Des 19.50: 6 URL di-request (visa, paspor, vaksin, uang saku, nusuk, syarat); /panduan/ sudah terindeks (tidak di-request); sitemap dikirim ulang (terbaca 39). ANTREAN GOOGLE: kosong. Kuota berikutnya aman setelah 14 Des 19.50.
 - Pilot sosmed 30 hari (mulai 14 Des): `panduan/pilot-konten-30-hari.md`, bahan di `konten/pilot/`. Deru yang memposting.
 - Menunggu dari Deru: screenshot Satu Haji kedua PT, harga anak/bayi, paket Ramadhan 2027 + jadwal setelah 9 Jan 2027 (kartu paket harus diganti), cerita asli untuk seksi yang disembunyikan, logo final, review ustaz.
 
