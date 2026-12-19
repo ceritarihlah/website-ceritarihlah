@@ -1,0 +1,26 @@
+﻿## air zamzam umroh (3 saran)
+"air zamzam umroh","jatah air zamzam umroh","bawa air zamzam saat umroh"
+## air zamzam (10 saran)
+"air zamzam","air zamzam 5 liter","air zamzam terdekat","air zamzam dari mana","air zamzam ph berapa","air zamzam adalah","air zamzam asli","air zamzam berasal dari mana","air zamzam untuk apa","air zamzam terbuat dari apa"
+## bawa air zamzam (10 saran)
+"bawa air zamzam di bagasi pesawat","bawa air zamzam di koper bagasi","bawa air zamzam saat umroh","bawa air zamzam di bagasi","bawa air zamzam di koper","bawa air zamzam di pesawat","cara bawa air zamzam di pesawat","aturan bawa air zamzam di pesawat","bolehkah bawa air zamzam di pesawat","maksimal bawa air zamzam"
+## air zamzam boleh dibawa (8 saran)
+"apakah air zamzam boleh dibawa pulang","air zamzam tidak boleh dibawa pulang","apakah air zamzam boleh dibawa ke pesawat","air zamzam yang boleh dibawa","kenapa air zamzam tidak boleh dibawa pulang","kenapa air zamzam tidak boleh dibawa ke pesawat","kenapa air zamzam tidak boleh dibawa","berapa liter air zamzam yang boleh dibawa"
+## zamzam umroh berapa liter (0 saran)
+
+## air zamzam 5 liter (10 saran)
+"air zamzam 5 liter","air zamzam 5 liter harga","air zamzam 5 liter berapa kg","air zamzam 5 liter berapa","harga air zamzam 5 liter di indonesia","kantong air zamzam 5 liter","berat air zamzam 5 liter","ukuran air zamzam 5 liter","kemasan air zamzam 5 liter","botol air zamzam 5 liter"
+## oleh oleh umroh (10 saran)
+"oleh oleh umroh","oleh oleh umroh terdekat","oleh oleh umroh bekasi","oleh oleh umroh jakarta","oleh oleh umroh apa saja","oleh oleh umroh bandung","oleh oleh umroh karawang","oleh oleh umroh bogor","oleh oleh umroh cirebon","oleh oleh umroh untuk laki laki"
+## oleh oleh umroh bea cukai (1 saran)
+"oleh oleh umroh kena bea cukai"
+## bea cukai umroh (1 saran)
+"bea cukai umroh"
+## air zamzam bagasi (5 saran)
+"air zamzam masuk bagasi pesawat","air zamzam masuk bagasi atau kabin","air zamzam boleh masuk bagasi pesawat","membawa air zamzam di bagasi","apakah air zamzam dihitung bagasi"
+## air zamzam pesawat (5 saran)
+"air zamzam masuk bagasi pesawat","air zamzam di kabin pesawat","membawa air zamzam di pesawat","air zamzam boleh masuk bagasi pesawat","air zamzam boleh masuk kabin pesawat"
+## air zamzam asli (10 saran)
+"air zamzam asli","air zamzam asli dan palsu","air zamzam asli beli dimana","air zamzam asli arab","air zamzam asli atau palsu","air zamzam asli dari mana","kandungan air zamzam asli","ciri air zamzam asli","membedakan air zamzam asli dan palsu","rasa air zamzam asli"
+## harga air zamzam (10 saran)
+"harga air zamzam 5 liter","harga air zamzam 5 liter di indonesia","harga air zamzam","harga air zamzam botol kecil","harga air zamzam 5 liter di bandara jeddah","harga air zamzam asli","harga air zamzam di indonesia","harga air zamzam 1 liter","harga air zamzam di bandara jeddah","harga air zamzam di mekah"

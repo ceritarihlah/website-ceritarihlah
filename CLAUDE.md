@@ -38,8 +38,8 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Server sering putus-sambung: ulangi cek 2-4x sebelum menyimpulkan gagal.
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
-## Status terkini (13 Des 2026)
-- Situs live & terindeks, sitemap 41 URL (upload terakhir 13 Des 20.35: /cara-umroh-mandiri/ + /itinerary-umroh/).
+## Status terkini (19 Des 2026)
+- Situs live & terindeks, sitemap 41 URL di server (upload terakhir 13 Des 20.35). BELUM diupload (sitemap lokal 42 URL): /air-zamzam-umroh/ (dibuat 19 Des; aturan umroh bertanggal 2022-2023, Madinah belum ada sumber, lihat `riset/keyword-air-zamzam-umroh-2026-12-13.md`).
 - Seksi Kompetisi Nusuk di /nusuk-umroh/ wajib dicek ulang/dihapus setelah programnya selesai.
 - Google 13 Des 19.50: 6 URL di-request (visa, paspor, vaksin, uang saku, nusuk, syarat); /panduan/ sudah terindeks (tidak di-request); sitemap dikirim ulang (terbaca 39). ANTREAN GOOGLE (aman setelah 14 Des 19.50): /cara-umroh-mandiri/, /itinerary-umroh/ (baru), /umroh-mandiri-vs-travel/ (status "belum dijalankan"); kirim ulang sitemap (41).
 - Umroh mandiri: Kemenhaj (23 Jul 2026) menyatakan program BELUM dijalankan; jangan tulis cara/itinerary seolah sudah bisa. /cara-umroh-mandiri/ dibuat 13 Des (Deru setuju halaman terpisah).
