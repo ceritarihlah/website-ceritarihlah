@@ -39,9 +39,9 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
 ## Status terkini (19 Des 2026)
-- Situs live & terindeks, sitemap 41 URL di server (upload terakhir 13 Des 20.35). BELUM diupload (sitemap lokal 43 URL): /air-zamzam-umroh/ (aturan umroh bertanggal 2022-2023, Madinah belum ada sumber, `riset/keyword-air-zamzam-umroh-2026-12-13.md`) dan /internet-umroh/ (dibuat 19 Des; HARGA Telkomsel/XL berubah tiap musim, cek ulang tiap awal musim; IM3 belum terbaca; `riset/keyword-internet-umroh-2026-12-19.md`).
+- Situs live & terindeks, sitemap 43 URL (upload terakhir 19 Des 10.59: /air-zamzam-umroh/ + /internet-umroh/). /air-zamzam-umroh/: aturan umroh bertanggal 2022-2023, Madinah belum ada sumber (`riset/keyword-air-zamzam-umroh-2026-12-13.md`). /internet-umroh/: HARGA Telkomsel/XL berubah tiap musim, cek ulang tiap awal musim; IM3 belum terbaca (`riset/keyword-internet-umroh-2026-12-19.md`).
 - Seksi Kompetisi Nusuk di /nusuk-umroh/ wajib dicek ulang/dihapus setelah programnya selesai.
-- Google 13 Des 19.50: 6 URL di-request (visa, paspor, vaksin, uang saku, nusuk, syarat); /panduan/ sudah terindeks (tidak di-request); sitemap dikirim ulang (terbaca 39). ANTREAN GOOGLE (aman setelah 14 Des 19.50): /cara-umroh-mandiri/, /itinerary-umroh/ (baru), /umroh-mandiri-vs-travel/ (status "belum dijalankan"); kirim ulang sitemap (41).
+- Google 13 Des 19.50: 6 URL di-request (visa, paspor, vaksin, uang saku, nusuk, syarat); /panduan/ sudah terindeks (tidak di-request); sitemap dikirim ulang (terbaca 39). ANTREAN GOOGLE (kuota bebas sejak 14 Des 19.50, tunggu "lanjut indexing"): /air-zamzam-umroh/, /internet-umroh/, /cara-umroh-mandiri/, /itinerary-umroh/, /umroh-mandiri-vs-travel/ (status "belum dijalankan"); kirim ulang sitemap (43).
 - Umroh mandiri: Kemenhaj (23 Jul 2026) menyatakan program BELUM dijalankan; jangan tulis cara/itinerary seolah sudah bisa. /cara-umroh-mandiri/ dibuat 13 Des (Deru setuju halaman terpisah).
 - /itinerary-umroh/: contoh susunan kami (tab itinerary mitra kosong); menunggu itinerary tertulis Khazzanah (`riset/keyword-itinerary-umroh-2026-12-13.md`).
 - Pilot sosmed 30 hari (mulai 14 Des): `panduan/pilot-konten-30-hari.md`, bahan di `konten/pilot/`. Deru yang memposting.
