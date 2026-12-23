@@ -39,7 +39,7 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
 ## Status terkini (23 Des 2026)
-- MENUNGGU "gass": /hotel-umroh/ (ZIP 20261223-1628, commit f70fe42, sitemap lokal 68 URL).
+- TAYANG 23 Des ("gass", ZIP 20261223-1628, 98 file, sitemap 68 URL, IndexNow 200 untuk 3 URL): /hotel-umroh/. Antrean Google 28.
 - TAYANG 23 Des ("gas", ZIP 20261223-1622, 97 file, sitemap 67 URL, IndexNow 200 untuk 3 URL): /umroh-quad-triple-double/. Antrean Google 27. Harganya ikut diganti saat kartu paket /umroh/ diganti.
 - TAYANG 23 Des ("gass", ZIP 20261223-1616, 96 file, sitemap 66 URL, IndexNow 200 untuk 7 URL): /hadiah-umroh-orang-tua/, /perjanjian-umroh/, /ucapan-selamat-umroh/. Antrean Google 26 halaman. Daftar review ustaz (belum dikirim/dijawab): panduan/daftar-review-ustaz-2026-12-23.md.
 - TAYANG 23 Des (Deru: "sampai 10 baru upload", ZIP 20261223-1602, 93 file, sitemap 63 URL, IndexNow 200 untuk 18 URL): pakaian-ihram, tahallul-umroh, tawaf-wada-umroh, raudhah, sai-umroh, sewa-kursi-roda-mekkah, tawaf-umroh, masjid-quba, obat-umroh, jabal-uhud. PERLU REVIEW USTAZ: semua kecuali kursi roda dan obat. Antrean Google 23 halaman.

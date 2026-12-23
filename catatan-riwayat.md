@@ -163,3 +163,6 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 
 ## 23 Des 2026: /hotel-umroh/ (belum tayang)
 - Commit f70fe42, ZIP ceritarihlah-produksi-20261223-1628.zip. IndexNow setelah upload: /hotel-umroh/, /umroh-quad-triple-double/, /panduan/.
+
+## 23 Des 2026: upload /hotel-umroh/ (TAYANG)
+- ZIP 20261223-1628: 98/98 file, ZIP server ke Trash. Google belum di-request (antrean 28).
