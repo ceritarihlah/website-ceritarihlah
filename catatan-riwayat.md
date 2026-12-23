@@ -119,3 +119,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 ## 23 Des 2026: /agen-umroh-khazzanah/ (belum tayang)
 - Permintaan keagenan. Commit b796a7f, ZIP ceritarihlah-produksi-20261223-1535.zip (memuat juga /dp-umroh/), cek-situs LULUS. IndexNow setelah upload: /agen-umroh-khazzanah/, /dp-umroh/, /khazzanah-tour/, /biaya-umroh/, /panduan/.
 - Upload 23 Des ("gasss"): ZIP 20261223-1535 tayang; 5 halaman live sama persis dengan lokal, sitemap 53, IndexNow 200. Antrean Google bertambah: /dp-umroh/, /agen-umroh-khazzanah/.
+- Indexing 23 Des (sesudah upload keagenan): request /khazzanah-tour/ kena "Quota Exceeded"; sitemap dikirim ulang (berhasil). Antrean 13: khazzanah-tour, agen-umroh-khazzanah, dp-umroh, miqat, oleh-oleh, walimatul-safar, larangan-ihram, koper, cara-umroh-mandiri, kereta-cepat, itinerary, asuransi, internet.
