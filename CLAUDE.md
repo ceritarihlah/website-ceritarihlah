@@ -39,7 +39,7 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
 ## Status terkini (23 Des 2026)
-- MENUNGGU "gass": /dp-umroh/ (23 Des, commit bc5b0d8, ZIP 20261223-1531, sitemap lokal 52 URL). Riset: `riset/keyword-dp-umroh-2026-12-23.md`; syarat travel cek ulang tiap awal musim.
+- MENUNGGU "gass": /agen-umroh-khazzanah/ + /dp-umroh/ dalam satu ZIP 20261223-1535 (commit b796a7f, sitemap lokal 53 URL). Riset: `riset/keyword-keagenan-2026-12-23.md`.
 - TAYANG 23 Des ("gas", ZIP 20261223-1518, 81 file, sitemap 51 URL, IndexNow 200 untuk 3 URL): /khazzanah-tour/. Masuk antrean Google. Riset: `riset/keyword-khazzanah-tour-2026-12-23.md`; halaman kota menunggu daftar cabang resmi dari Khazzanah, izin pakai nama perlu ditanyakan.
 - TAYANG 23 Des ("gas", ZIP 20261223-1505, 80 file, sitemap 50 URL, IndexNow 200 untuk 4 URL): /koper-umroh/. Masuk antrean Google. Riset: `riset/keyword-koper-umroh-2026-12-23.md`; cek ulang bagasi tiap awal musim.
 - TAYANG 23 Des ("gas", ZIP 20261223-1457, 79 file, sitemap 49 URL, IndexNow 200 untuk 4 URL): /larangan-ihram-umroh/ (PERLU REVIEW USTAZ). Masuk antrean Google (belum di-request). Menunggu keputusan Deru: kalimat sabun wangi di /manasik-umroh/ (ulama beda pendapat).
