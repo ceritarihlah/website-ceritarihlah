@@ -114,7 +114,7 @@ Medina Global Tour punya ketentuan sendiri: pelunasan paling lambat **H-30**; da
 
 ⚠️ **Ada dua versi ketentuan, perlu dikonfirmasi ke Khazzanah mana yang berlaku:**
 
-**Versi halaman S&K (lebih lengkap):**
+**Versi halaman S&K (lebih lengkap):** (dipakai; dikonfirmasi Deru 23 Des 2026)
 - Pembatalan harus **tertulis** lewat cabang/kantor pusat; tanggal surat jadi dasar hitungan.
 - Sehari setelah proses administrasi: potong **Rp1.000.000**, sisa kembali maks. 7 hari kerja.
 - Setelah visa diproses: potong admin + visa + BRN/provider.
