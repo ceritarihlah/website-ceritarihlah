@@ -87,3 +87,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - Perintah "start". Commit 405af88, ZIP dist/ceritarihlah-produksi-20261223-1426.zip (77 file), cek-situs LULUS (48 halaman, 47 URL sitemap).
 - Setelah upload: IndexNow untuk /oleh-oleh-umroh/, /panduan/, /perlengkapan-umroh/, /uang-saku-umroh/, /air-zamzam-umroh/; Google antre bersama /miqat-umroh/.
 - TAYANG 23 Des ("gas"): extract 77 file tanpa error, ZIP di server ke Trash, 5 halaman 200, IndexNow 200 untuk 5 URL. Google belum di-request (antre: /miqat-umroh/, /oleh-oleh-umroh/).
+- Google 23 Des (lanjut indexing): request /oleh-oleh-umroh/ ditolak "Quota Exceeded"; /miqat-umroh/ hanya di-inspect (unknown to Google). Sitemap dikirim ulang, terbaca 47. Coba lagi 24 Des.
