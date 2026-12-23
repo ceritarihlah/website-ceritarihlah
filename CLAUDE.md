@@ -39,6 +39,7 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
 ## Status terkini (23 Des 2026)
+- MENUNGGU "gass": /koper-umroh/ (23 Des, commit ae3d7d9, ZIP 20261223-1505, sitemap lokal 50 URL). Riset: `riset/keyword-koper-umroh-2026-12-23.md`; cek ulang bagasi tiap awal musim.
 - TAYANG 23 Des ("gas", ZIP 20261223-1457, 79 file, sitemap 49 URL, IndexNow 200 untuk 4 URL): /larangan-ihram-umroh/ (PERLU REVIEW USTAZ). Masuk antrean Google (belum di-request). Menunggu keputusan Deru: kalimat sabun wangi di /manasik-umroh/ (ulama beda pendapat).
 - TAYANG 23 Des ("gas", ZIP 20261223-1452, 78 file, sitemap 48 URL, IndexNow 200 untuk 48 URL): /walimatul-safar-umroh/ (PERLU REVIEW USTAZ) + perbaikan audit (`riset/audit-seo-geo-aeo-2026-12-23.md`): link ke 5 halaman belum terindeks, twitter:card. ANTREAN GOOGLE (23 Des "Quota Exceeded", ulangi mulai 24 Des; sitemap sudah dikirim ulang): miqat, oleh-oleh, walimatul-safar, cara-umroh-mandiri, kereta-cepat, itinerary, asuransi, internet (mabrur sudah di-request 21 Des).
 - TAYANG 23 Des ("start" lalu "gas", ZIP 20261223-1426, 77 file): halaman baru /oleh-oleh-umroh/ (commit 405af88), sitemap 47 URL, IndexNow 200 untuk 5 URL. PERLU REVIEW USTAZ (seksi hukum oleh-oleh). Riset: `riset/keyword-oleh-oleh-umroh-2026-12-23.md`.

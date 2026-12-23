@@ -100,3 +100,6 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 ## 23 Des 2026: /larangan-ihram-umroh/ (belum tayang)
 - Perintah "next keyword". Commit ba7cbbc, ZIP ceritarihlah-produksi-20261223-1457.zip, cek-situs LULUS. IndexNow setelah upload: /larangan-ihram-umroh/, /manasik-umroh/, /miqat-umroh/, /panduan/.
 - TAYANG 23 Des ("gas"): /larangan-ihram-umroh/, extract 79 file tanpa error, ZIP server ke Trash, sitemap 49, IndexNow 200 untuk 4 URL. Google antre.
+
+## 23 Des 2026: /koper-umroh/ (belum tayang)
+- Perintah "next keyword". Commit ae3d7d9, ZIP ceritarihlah-produksi-20261223-1505.zip, cek-situs LULUS. IndexNow setelah upload: /koper-umroh/, /perlengkapan-umroh/, /oleh-oleh-umroh/, /panduan/.
