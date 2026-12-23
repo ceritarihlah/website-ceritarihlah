@@ -103,3 +103,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 
 ## 23 Des 2026: /koper-umroh/ (belum tayang)
 - Perintah "next keyword". Commit ae3d7d9, ZIP ceritarihlah-produksi-20261223-1505.zip, cek-situs LULUS. IndexNow setelah upload: /koper-umroh/, /perlengkapan-umroh/, /oleh-oleh-umroh/, /panduan/.
+- TAYANG 23 Des ("gas"): /koper-umroh/, extract 80 file tanpa error, ZIP server ke Trash, sitemap 50, IndexNow 200 untuk 4 URL. Google antre (10 URL).
