@@ -96,3 +96,6 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 ## 23 Des 2026: audit SEO/GEO/AEO + tayang
 - "gas": /walimatul-safar-umroh/, link ke kereta/itinerary/asuransi/internet/cara-mandiri, twitter:card. ZIP 20261223-1452 (78 file), extract tanpa error, ZIP server ke Trash, 48/48 URL 200, IndexNow 200 untuk 48 URL.
 - Google: request /miqat-umroh/ "Quota Exceeded" (status: Discovered - currently not indexed). Sitemap dikirim ulang.
+
+## 23 Des 2026: /larangan-ihram-umroh/ (belum tayang)
+- Perintah "next keyword". Commit ba7cbbc, ZIP ceritarihlah-produksi-20261223-1457.zip, cek-situs LULUS. IndexNow setelah upload: /larangan-ihram-umroh/, /manasik-umroh/, /miqat-umroh/, /panduan/.
