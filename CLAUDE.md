@@ -39,6 +39,7 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
 ## Status terkini (23 Des 2026)
+- MENUNGGU "gass": /umroh-quad-triple-double/ (ZIP 20261223-1622, commit a1821d5, sitemap lokal 67 URL). Harganya ikut diganti saat kartu paket /umroh/ diganti.
 - TAYANG 23 Des ("gass", ZIP 20261223-1616, 96 file, sitemap 66 URL, IndexNow 200 untuk 7 URL): /hadiah-umroh-orang-tua/, /perjanjian-umroh/, /ucapan-selamat-umroh/. Antrean Google 26 halaman. Daftar review ustaz (belum dikirim/dijawab): panduan/daftar-review-ustaz-2026-12-23.md.
 - TAYANG 23 Des (Deru: "sampai 10 baru upload", ZIP 20261223-1602, 93 file, sitemap 63 URL, IndexNow 200 untuk 18 URL): pakaian-ihram, tahallul-umroh, tawaf-wada-umroh, raudhah, sai-umroh, sewa-kursi-roda-mekkah, tawaf-umroh, masjid-quba, obat-umroh, jabal-uhud. PERLU REVIEW USTAZ: semua kecuali kursi roda dan obat. Antrean Google 23 halaman.
 - TAYANG 23 Des ("gasss", ZIP 20261223-1535, sitemap 53 URL, IndexNow 200 untuk 5 URL): /agen-umroh-khazzanah/ + /dp-umroh/. Belum di-request di Google (antrean 13 halaman). Tanyakan ke Khazzanah apakah khazzanahtour.co.id resmi. Riset: `riset/keyword-keagenan-2026-12-23.md`, `riset/keyword-dp-umroh-2026-12-23.md`.

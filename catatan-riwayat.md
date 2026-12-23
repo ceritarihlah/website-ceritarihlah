@@ -154,3 +154,6 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 
 ## 23 Des 2026: upload 3 halaman (TAYANG)
 - ZIP 20261223-1616: 96/96 file di-extract tanpa error, ZIP di server ke Trash. 7 halaman live sama dengan lokal, sitemap 66, IndexNow 200 untuk 7 URL. Google belum di-request (antrean 26).
+
+## 23 Des 2026: /umroh-quad-triple-double/ (belum tayang)
+- Commit a1821d5, ZIP ceritarihlah-produksi-20261223-1622.zip. IndexNow setelah upload: /umroh-quad-triple-double/, /biaya-umroh/, /panduan/.
