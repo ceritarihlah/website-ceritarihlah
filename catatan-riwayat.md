@@ -105,3 +105,6 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - Perintah "next keyword". Commit ae3d7d9, ZIP ceritarihlah-produksi-20261223-1505.zip, cek-situs LULUS. IndexNow setelah upload: /koper-umroh/, /perlengkapan-umroh/, /oleh-oleh-umroh/, /panduan/.
 - TAYANG 23 Des ("gas"): /koper-umroh/, extract 80 file tanpa error, ZIP server ke Trash, sitemap 50, IndexNow 200 untuk 4 URL. Google antre (10 URL).
 - Google 23 Des (15.09, "lanjut indexing"): /miqat-umroh/ masih "Quota Exceeded". Sitemap dikirim ulang (terbaca 50). Antre 10: miqat, oleh-oleh, walimatul-safar, larangan-ihram, koper, cara-umroh-mandiri, kereta-cepat, itinerary, asuransi, internet.
+
+## 23 Des 2026: /khazzanah-tour/ (belum tayang)
+- Permintaan keyword brand mitra. Commit 0b9fb7c, ZIP ceritarihlah-produksi-20261223-1518.zip, cek-situs LULUS. IndexNow setelah upload: /khazzanah-tour/, /umroh/, /panduan/.
