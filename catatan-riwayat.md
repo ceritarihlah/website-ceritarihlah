@@ -108,3 +108,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 
 ## 23 Des 2026: /khazzanah-tour/ (belum tayang)
 - Permintaan keyword brand mitra. Commit 0b9fb7c, ZIP ceritarihlah-produksi-20261223-1518.zip, cek-situs LULUS. IndexNow setelah upload: /khazzanah-tour/, /umroh/, /panduan/.
+- TAYANG 23 Des ("gas"): /khazzanah-tour/, extract 81 file tanpa error, ZIP server ke Trash, sitemap 51, IndexNow 200 untuk 3 URL. Google antre (11 URL).
