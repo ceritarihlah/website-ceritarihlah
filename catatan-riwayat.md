@@ -123,3 +123,6 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 
 ## 23 Des 2026: /pakaian-ihram/ (belum tayang)
 - Commit b687260, ZIP ceritarihlah-produksi-20261223-1547.zip. IndexNow setelah upload: /pakaian-ihram/, /larangan-ihram-umroh/, /manasik-umroh/, /perlengkapan-umroh/, /panduan/.
+
+## 23 Des 2026: /tahallul-umroh/ (belum tayang)
+- Deru: upload di akhir. Commit 33d2ec5, ZIP ceritarihlah-produksi-20261223-1549.zip (memuat /pakaian-ihram/). IndexNow setelah upload: /pakaian-ihram/, /tahallul-umroh/, /larangan-ihram-umroh/, /manasik-umroh/, /perlengkapan-umroh/, /panduan/.
