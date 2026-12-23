@@ -112,3 +112,6 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - Google 23 Des sore ("lanjut indexing"): /khazzanah-tour/ "Quota Exceeded" (status: unknown to Google), sitemap dikirim ulang. Antre 11.
 - GA4 dicek (hanya baca): aktif, 28 hari (25 Nov-22 Des) 50 pengguna, 258 page_view, unduh_template 8, klik_whatsapp 6, pakai_kalkulator 6 (bisa termasuk tes sendiri). Key event belum ditandai; Search Console belum ditautkan.
 - GA4 23 Des ("gass"): klik_whatsapp dan unduh_template jadi key event; properti Search Console https://ceritarihlah.com/ ditautkan ke GA4 (LINK CREATED). Laporan Search Console di GA4 belum dipublikasikan lewat Library.
+
+## 23 Des 2026: /dp-umroh/ (belum tayang)
+- Perintah "next keyword". Commit bc5b0d8, ZIP ceritarihlah-produksi-20261223-1531.zip, cek-situs LULUS. IndexNow setelah upload: /dp-umroh/, /biaya-umroh/, /panduan/.
