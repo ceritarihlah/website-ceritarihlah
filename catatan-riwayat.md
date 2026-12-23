@@ -129,3 +129,6 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 
 ## 23 Des 2026: /tawaf-wada-umroh/ (belum tayang)
 - Commit c955839, ZIP ceritarihlah-produksi-20261223-1552.zip (memuat /pakaian-ihram/ dan /tahallul-umroh/). IndexNow setelah upload ditambah: /tawaf-wada-umroh/, /umroh-wanita/.
+
+## 23 Des 2026: /raudhah/ (belum tayang)
+- Commit 08ec6b8, ZIP ceritarihlah-produksi-20261223-1553.zip (memuat 3 halaman sebelumnya). IndexNow setelah upload ditambah: /raudhah/, /nusuk-umroh/, /ziarah-madinah-mekah/.
