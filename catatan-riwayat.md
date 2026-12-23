@@ -148,3 +148,6 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 
 ## 23 Des 2026: /perjanjian-umroh/ (belum tayang)
 - Commit a965e0d, ZIP ceritarihlah-produksi-20261223-1614.zip (memuat /hadiah-umroh-orang-tua/). IndexNow setelah upload ditambah: /perjanjian-umroh/, /cek-travel-umroh-resmi/.
+
+## 23 Des 2026: /ucapan-selamat-umroh/ (belum tayang)
+- Commit f2c351a, ZIP ceritarihlah-produksi-20261223-1616.zip (memuat 2 halaman sebelumnya). IndexNow setelah upload ditambah: /ucapan-selamat-umroh/, /walimatul-safar-umroh/.
