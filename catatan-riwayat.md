@@ -142,3 +142,6 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 ## 23 Des 2026: upload 10 halaman
 - ZIP 20261223-1602: extract 93/93 tanpa error, ZIP ke Trash, 18 halaman live sama persis dengan lokal, sitemap 63, IndexNow 200. Antrean Google bertambah 10 (total 23): pakaian-ihram, tahallul-umroh, tawaf-wada-umroh, raudhah, sai-umroh, sewa-kursi-roda-mekkah, tawaf-umroh, masjid-quba, obat-umroh, jabal-uhud.
 - Indexing 23 Des (setelah upload 10 halaman): /khazzanah-tour/ masih "Quota Exceeded" (status kini Discovered); sitemap dikirim ulang, Google mencatat 63 halaman. Antrean 23.
+
+## 23 Des 2026: /hadiah-umroh-orang-tua/ (belum tayang)
+- Commit 3a9789f, ZIP ceritarihlah-produksi-20261223-1611.zip. IndexNow setelah upload: /hadiah-umroh-orang-tua/, /umroh-lansia/, /panduan/.
