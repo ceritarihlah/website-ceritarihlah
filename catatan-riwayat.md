@@ -132,3 +132,6 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 
 ## 23 Des 2026: /raudhah/ (belum tayang)
 - Commit 08ec6b8, ZIP ceritarihlah-produksi-20261223-1553.zip (memuat 3 halaman sebelumnya). IndexNow setelah upload ditambah: /raudhah/, /nusuk-umroh/, /ziarah-madinah-mekah/.
+
+## 23 Des 2026: /sai-umroh/ (belum tayang)
+- Commit 769a889, ZIP ceritarihlah-produksi-20261223-1555.zip (memuat 4 halaman sebelumnya). IndexNow setelah upload ditambah: /sai-umroh/.
