@@ -151,3 +151,6 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 
 ## 23 Des 2026: /ucapan-selamat-umroh/ (belum tayang)
 - Commit f2c351a, ZIP ceritarihlah-produksi-20261223-1616.zip (memuat 2 halaman sebelumnya). IndexNow setelah upload ditambah: /ucapan-selamat-umroh/, /walimatul-safar-umroh/.
+
+## 23 Des 2026: upload 3 halaman (TAYANG)
+- ZIP 20261223-1616: 96/96 file di-extract tanpa error, ZIP di server ke Trash. 7 halaman live sama dengan lokal, sitemap 66, IndexNow 200 untuk 7 URL. Google belum di-request (antrean 26).
