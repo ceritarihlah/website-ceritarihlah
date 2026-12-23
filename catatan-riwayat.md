@@ -135,3 +135,6 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 
 ## 23 Des 2026: /sai-umroh/ (belum tayang)
 - Commit 769a889, ZIP ceritarihlah-produksi-20261223-1555.zip (memuat 4 halaman sebelumnya). IndexNow setelah upload ditambah: /sai-umroh/.
+
+## 23 Des 2026: /sewa-kursi-roda-mekkah/ (belum tayang)
+- Commit 9641124, ZIP ceritarihlah-produksi-20261223-1557.zip (memuat 5 halaman sebelumnya). IndexNow setelah upload ditambah: /sewa-kursi-roda-mekkah/, /umroh-lansia/.
