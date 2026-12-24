@@ -59,3 +59,13 @@
 .rencana textarea { width: 100%; font: inherit; font-size: .92rem; padding: 12px; border: 1.5px solid var(--krem-tua); border-radius: 10px; }
 .rencana [hidden] { display: none; }
 @media (max-width: 480px) { .biaya__rinci { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- /sebelum-transfer-umroh/ ---------- */
+.rencana .kartu { min-width: 0; }
+.rencana .tabel th, .rencana .tabel td { font-size: .9rem; vertical-align: top; overflow-wrap: anywhere; }
+.rencana .tabel { table-layout: fixed; }
+@media (max-width: 640px) { .rencana .tabel th, .rencana .tabel td { font-size: .82rem; padding: .6em .4em; overflow-wrap: break-word; hyphens: auto; } }
+.rencana .tabel tbody th { font-weight: 600; color: var(--hijau); }
+.rencana .tabel td:last-child { font-weight: 400; color: inherit; }
+.tanya__teks { white-space: pre-wrap; }
+#cetak pre { white-space: pre-wrap; font: inherit; }

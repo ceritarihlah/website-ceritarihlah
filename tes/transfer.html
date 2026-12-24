@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>Tes Sebelum Transfer</title></head>
+<body>
+<!-- Cara menjalankan: buka file ini di browser. Semua baris harus PASS. -->
+<pre id="hasil">BELUM JALAN</pre>
+<iframe id="f" style="width:390px;height:800px"></iframe>
+<script src="../web/assets/js/biaya/model.js"></script>
+<script src="../web/assets/js/transfer/model.js"></script>
+<script>
+const T = CrTransfer, log = [];
+const cek = (nama, a, b) => log.push((JSON.stringify(a) === JSON.stringify(b) ? "PASS " : "FAIL ") + nama + (JSON.stringify(a) === JSON.stringify(b) ? "" : " => " + JSON.stringify(a)));
+const dasar = { durasi: "9", kamar: "quad", makan: "ya", transport: "ya", visa: "ya" };
+const tw = (paket, mode, tambahan, kolom) => ({ paket, mode, tambahan, kolom: Object.assign({}, dasar, kolom) });
+
+const ok = T.banding(2, tw(30000000, "included", null), tw(29000000, "extra", 1500000));
+cek("sebanding", [ok.bisa, ok.a.total, ok.b.total, ok.selisih], [true, 60000000, 61000000, 1000000]);
+cek("tidak ada pemenang", Object.keys(ok).filter((k) => /menang|terbaik|skor|aman/i.test(k)), []);
+cek("kamar beda", T.banding(1, tw(1, "included", null), tw(1, "included", null, { kamar: "double" })).alasan, ["Tipe kamar berbeda."]);
+cek("biaya belum jelas", T.banding(1, tw(1, "unknown", null), tw(1, "included", null)).bisa, false);
+cek("harga kosong", T.banding(1, tw(null, "included", null), tw(1, "included", null)).bisa, false);
+const q = T.pertanyaan("A", tw(null, "unknown", null, { durasi: "" }), { izin: "dicatat" });
+cek("pertanyaan memuat yang kosong", [/harga paket per orang\?/.test(q), /Berapa hari/.test(q), /nomor izin PPIU/.test(q), /rekening atas nama/.test(q)], [true, true, false, true]);
+
+const f = document.getElementById("f");
+f.onload = () => setTimeout(() => {
+  try {
+    const d = f.contentDocument, w = f.contentWindow, $ = (i) => d.getElementById(i);
+    const isi = (i, v) => { $(i).value = v; $(i).dispatchEvent(new w.Event("input", { bubbles: true })); $(i).dispatchEvent(new w.Event("change", { bubbles: true })); };
+    cek("awal belum bisa disandingkan", [$("transfer").hidden, $("status-banding").textContent], [false, "Belum bisa disandingkan"]);
+    cek("B kosong tidak ikut ditanyakan", /Penawaran B/.test($("tanya-daftar").textContent), false);
+    ["a", "b"].forEach((s) => { isi(s + "-mode", "included"); isi(s + "-durasi", "9"); isi(s + "-kamar", "quad"); isi(s + "-makan", "ya"); isi(s + "-transport", "ya"); isi(s + "-visa", "ya"); });
+    isi("a-paket", "30000000"); isi("b-paket", "29000000");
+    cek("selisih di halaman", $("status-banding").textContent, "Selisih total Rp1.000.000");
+    isi("a-nama", "<img src=x onerror=alert(1)>");
+    cek("nama tidak jadi HTML", $("tabel-banding").querySelector("img"), null);
+    isi("a-nama", "Paket Januari");
+    w.dispatchEvent(new w.Event("beforeprint"));
+    cek("cetak berisi pertanyaan", [/Untuk Paket Januari/.test($("cetak").textContent), /30\.000\.000/.test($("cetak").textContent)], [true, false]);
+    isi("a-paket", "-1");
+    cek("galat", [$("status-banding").textContent, $("salin").disabled, $("a-paket").value], ["Periksa isianmu", true, "-1"]);
+    isi("a-paket", "30000000");
+    cek("URL bersih dan tanpa simpanan", [w.location.search + w.location.hash, Object.keys(w.localStorage).filter((k) => /transfer|tawar/i.test(k)).length], ["", 0]);
+    d.querySelectorAll("#tawaran details").forEach((x) => (x.open = true));
+    cek("tidak meluber 390px", d.documentElement.scrollWidth <= 390, true);
+  } catch (e) { log.push("FAIL galat " + e.message); }
+  document.getElementById("hasil").textContent = log.join("\n");
+}, 300);
+f.src = "../web/sebelum-transfer-umroh/index.html";
+</script>
+</body></html>

@@ -70,7 +70,7 @@
       tugas: ["Cari tahu kisaran biaya paket dan tambahannya", "Sepakati siapa saja yang berangkat", "Pilih perkiraan waktu berangkat"] },
     menabung: { nama: "Sedang menabung", judul: "Tentukan target biaya, lalu setoran", alasan: "Harga paket belum tentu mencakup semua kebutuhan.", tombol: "Hitung biaya nyata", link: "biaya-nyata-umroh",
       tugas: ["Hitung total biaya, termasuk yang di luar paket", "Tentukan setoran per bulan", "Catat setoran pertama"] },
-    memilih: { nama: "Memilih travel", judul: "Cek izin dan rincian sebelum bayar", alasan: "Sebelum membayar DP, minta rincian biaya, jadwal, dan penyelenggara secara tertulis.", tombol: "Cara cek travel resmi", link: "cek-travel-umroh-resmi",
+    memilih: { nama: "Memilih travel", judul: "Cek izin dan rincian sebelum bayar", alasan: "Sebelum membayar DP, minta rincian biaya, jadwal, dan penyelenggara secara tertulis.", tombol: "Cek sebelum transfer", link: "sebelum-transfer-umroh",
       tugas: ["Cek izin penyelenggara di kanal resmi", "Minta rincian biaya dan jadwal tertulis", "Baca perjanjian dan aturan pembatalan", "Cocokkan nama rekening dengan nama perusahaan"] },
     persiapan: { nama: "Persiapan berangkat", judul: "Mulai dari yang belum selesai", alasan: "Cek ulang syarat terbaru bersama travel atau otoritas resmi.", tombol: "Buka checklist persiapan", link: "#checklist",
       tugas: ["Kumpulkan dokumen", "Jadwalkan konsultasi kesehatan", "Ikuti manasik", "Siapkan koper"] },
