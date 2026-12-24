@@ -173,3 +173,6 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 
 ## 24 Des 2026: upload tiga alat (TAYANG)
 - ZIP 20261224-1041: 109/109 file di-extract tanpa error, ZIP server ke Trash. 16 file live sama dengan lokal, sitemap 71, IndexNow 200 untuk 6 URL. Antrean Google bertambah 3.
+
+## 24 Des 2026: /umroh-hamil/ TAYANG
+- ZIP 20261224-1143, 110/110 file, ZIP server ke Trash, 5 file live sama dengan lokal, IndexNow 200 untuk 3 URL. Angka maskapai dari cuplikan pencarian, di halaman diberi keterangan simulasi.
