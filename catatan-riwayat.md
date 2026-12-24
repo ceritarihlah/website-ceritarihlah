@@ -170,3 +170,6 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 ## 24 Des 2026: Rencana, Biaya Nyata, Sebelum Transfer (CR-DUC-001 P0, branch duc-p0, BELUM TAYANG)
 - Tiga halaman baru + sambungan beranda, /panduan/, /privasi/, sitemap (71 URL), llms.txt. Laporan: C:\Users\Thinkpad T440p\CR-DUC-001-tahap0\LAPORAN-TAHAP-0.md
 - Setelah upload, IndexNow: /rencana-umroh/, /biaya-nyata-umroh/, /sebelum-transfer-umroh/, /, /panduan/, /privasi/. PENDING: cek sumber Nusuk/Kemenkes/SATUSEHAT/PPIU, uji HP asli.
+
+## 24 Des 2026: upload tiga alat (TAYANG)
+- ZIP 20261224-1041: 109/109 file di-extract tanpa error, ZIP server ke Trash. 16 file live sama dengan lokal, sitemap 71, IndexNow 200 untuk 6 URL. Antrean Google bertambah 3.
