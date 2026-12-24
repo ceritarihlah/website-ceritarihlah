@@ -1,0 +1,45 @@
+/* Rencana Umroh, hanya dipakai di /rencana-umroh/. Warna, font, tombol ikut style.css */
+.rencana { max-width: 760px; display: grid; gap: 24px; }
+.rencana[hidden], #cetak { display: none; }
+.rencana .kartu { padding: clamp(20px, 4vw, 32px); }
+.rencana h2 { font-size: 1.45rem; }
+.rencana__tiga { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.rencana__tiga .field { margin: 0; }
+.rencana .field select, .rencana .field input[type="date"] { min-height: 48px; min-width: 0; }
+.langkah { background: var(--hijau); color: var(--krem); border-radius: var(--radius); padding: clamp(24px, 4vw, 36px); }
+.langkah .label { color: var(--emas-muda); }
+.langkah h2 { color: var(--krem); }
+.langkah p { color: var(--emas-muda); }
+.rencana__kepala { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.rencana__hitung { font-size: .9rem; color: var(--teks-pudar); white-space: nowrap; }
+.rencana progress { width: 100%; height: 8px; accent-color: var(--hijau); }
+.kategori { border: 1px solid var(--krem-tua); border-radius: 12px; padding: 0 16px; margin-bottom: 12px; }
+.kategori summary { cursor: pointer; font-weight: 600; color: var(--hijau); padding: 16px 0; display: flex; justify-content: space-between; gap: 12px; }
+.kategori summary::after { content: "+"; color: var(--emas-teks); }
+.kategori[open] summary::after { content: "-"; }
+.kategori summary span:first-child { flex: 1; }
+.kategori__hitung { color: var(--teks-pudar); font-weight: 500; }
+.kategori__catatan, .tugas__info { font-size: .85rem; color: var(--teks-pudar); }
+.tugas { border-top: 1px solid var(--krem-tua); padding-top: 14px; }
+.tugas label { font-weight: 500; }
+.tugas__info { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0 0; }
+.tugas__penting { color: var(--emas-teks); font-weight: 600; }
+.rencana__centang { display: flex; gap: 10px; align-items: flex-start; min-height: 44px; }
+.rencana__centang input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--hijau); flex: none; }
+.tl { list-style: none; margin: 0; padding: 0; }
+.tl > li { border-left: 3px solid var(--emas); padding: 0 0 4px 16px; margin-bottom: 16px; }
+.tl__kepala { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 0 0 4px; }
+.tl__tanggal { color: var(--hijau); font-weight: 600; }
+.tl ul { margin: 0; padding-left: 1.2em; font-size: .92rem; }
+.tl__lewat, .tl__beres { font-size: .85rem; color: var(--teks-pudar); margin: 0 0 6px; }
+.rencana__pesan { font-size: .9rem; color: var(--hijau); margin: 8px 0 0; }
+.rencana__pesan:empty { display: none; }
+.rencana .grup-tombol [hidden], #hapus-yakin[hidden] { display: none; }
+@media (max-width: 640px) { .rencana__tiga { grid-template-columns: minmax(0, 1fr); } }
+@media print {
+  body > *:not(#cetak) { display: none !important; }
+  body { background: #fff; font-size: 11pt; }
+  #cetak { display: block; }
+  #cetak h1 { font-size: 18pt; }
+  #cetak h2 { font-size: 13pt; margin-top: 1em; break-after: avoid; }
+}

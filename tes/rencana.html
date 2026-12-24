@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>Tes Rencana Umroh</title></head>
+<body>
+<!-- Cara menjalankan: buka file ini di browser. Semua baris harus PASS. -->
+<pre id="hasil">BELUM JALAN</pre>
+<iframe id="f" style="width:390px;height:800px"></iframe>
+<script src="../web/assets/js/rencana/katalog.js"></script>
+<script src="../web/assets/js/rencana/model.js"></script>
+<script>
+const { KATALOG: K, TAHAP: T, PROFIL: P } = CrKatalog, M = CrModel, log = [];
+const cek = (nama, a, b) => log.push((JSON.stringify(a) === JSON.stringify(b) ? "PASS " : "FAIL ") + nama + (JSON.stringify(a) === JSON.stringify(b) ? "" : " => " + JSON.stringify(a)));
+const semua = (p) => M.groups(K, p).flatMap((g) => g.tasks);
+
+cek("jumlah tugas per profil", ["sendiri", "pasangan", "keluarga", "ortu"].map((p) => semua(p).length), [20, 21, 23, 22]);
+cek("id unik", new Set(semua("keluarga").map((t) => t.id)).size, 23);
+const tg = [{ id: "a", critical: true }, { id: "b" }, { id: "c" }, { id: "d" }];
+cek("2 selesai 1 tanya 1 NA", M.progress(tg, { a: "done", b: "done", c: "ask", d: "na" }), { done: 2, total: 3, ask: 1, critical: 0 });
+cek("tugas penting tolak NA", M.status(tg[0], "na"), "todo");
+cek("semua NA", M.progress([{ id: "x" }], { x: "na" }).total, 0);
+cek("belum konfirmasi = relatif", M.timeline(K, "2027-06-15", false, "2026-12-24").mode, "relative");
+cek("H tanggal 15 Jun 2027", M.timeline(K, "2027-06-15", true, "2026-12-24").rows.map((r) => r.date), ["2027-03-17", "2027-04-16", "2027-05-16", "2027-06-08", "2027-06-14"]);
+cek("titik sudah lewat", M.timeline(K, "2027-01-05", true, "2026-12-24").rows[0].elapsed, true);
+cek("tanggal lampau", M.timeline(K, "2026-12-01", true, "2026-12-24").mode, "past");
+cek("tanggal tidak valid", M.timeline(K, "2027-02-30", true, "2026-12-24").mode, "relative");
+cek("kabisat", M.dateMs("2028-02-29") !== null, true);
+cek("batas hari WIB", M.todayWib(new Date("2026-12-23T17:00:00Z")), "2026-12-24");
+const simpanan = M.serialize(K, T, Object.assign(M.kosong(), { statuses: { passport: "done", vaccines: "done", icv: "ask", healthrules: "done", healthconsult: "done", packing: "na", asing: "done", "niat-0": "done" } }));
+cek("kesehatan tidak disimpan", Object.keys(JSON.parse(simpanan).statuses).sort(), ["niat-0", "packing", "passport"]);
+cek("data rusak", [M.restore(K, T, P, "{x"), M.restore(K, T, P, '{"schemaVersion":1}'), M.restore(K, T, P, '{"schemaVersion":2,"stage":"toString","profile":"sendiri"}')], [null, null, null]);
+cek("pulih", M.restore(K, T, P, simpanan).statuses.passport, "done");
+
+// Tes halaman sungguhan (perlu --allow-file-access-from-files di Edge)
+const f = document.getElementById("f"), tulis = () => (document.getElementById("hasil").textContent = log.join("\n"));
+let tahapTes = 0;
+f.onload = () => setTimeout(() => {
+  try {
+    const d = f.contentDocument, w = f.contentWindow, $ = (i) => d.getElementById(i);
+    const ubah = (i, v) => { const e = $(i); if (e.type === "checkbox") e.checked = v; else e.value = v; e.dispatchEvent(new w.Event("change")); };
+    if (tahapTes === 0) {
+      w.localStorage.clear(); tahapTes = 1; w.location.reload(); return;
+    }
+    if (tahapTes === 1) {
+      cek("halaman tampil", $("rencana").hidden, false);
+      cek("belum menyimpan apa pun", w.localStorage.length, 0);
+      const stages = Object.keys(T).map((k) => { ubah("tahap", k); return $("langkah-judul").textContent === T[k].judul; });
+      cek("enam tahap punya satu langkah", stages.every(Boolean), true);
+      cek("jumlah awal", $("cek-hitung").textContent, "0 dari 20 selesai");
+      ubah("profil", "keluarga"); cek("ganti profil", $("cek-hitung").textContent, "0 dari 23 selesai");
+      cek("tugas penting tanpa opsi NA", [...$("st-passport").options].map((o) => o.value).includes("na"), false);
+      ubah("st-passport", "done"); ubah("st-vaccines", "done"); ubah("st-packing", "na");
+      cek("hitung setelah status", $("cek-hitung").textContent, "2 dari 22 selesai");
+      cek("masih belum menyimpan", w.localStorage.length, 0);
+      ubah("tanggal", "2027-06-15"); cek("tanggal belum dikonfirmasi", d.querySelectorAll(".tl__tanggal").length, 0);
+      ubah("yakin", true); cek("tanggal dikonfirmasi", d.querySelector(".tl__tanggal").textContent, "17 Maret 2027");
+      ubah("bulan", "2027-08"); cek("ganti bulan mengosongkan tanggal", [$("tanggal").value, $("yakin").checked], ["", false]);
+      ubah("simpan", true);
+      cek("tersimpan tanpa kesehatan", /vaccines/.test(w.localStorage.getItem(M.KUNCI)), false);
+      w.dispatchEvent(new w.Event("beforeprint"));
+      const li = [...$("cetak").querySelectorAll("li")].map((x) => x.textContent);
+      cek("cetak tanpa status kesehatan", li.filter((x) => /vaksin|meningitis/i.test(x) && /\((Selesai|Belum|Perlu)/.test(x)).length, 0);
+      cek("tidak meluber 390px", d.documentElement.scrollWidth <= 390, true);
+      tahapTes = 2; w.location.reload(); return;
+    }
+    if (tahapTes === 2) {
+      cek("muat ulang: paspor tetap", $("st-passport").value, "done");
+      cek("muat ulang: kesehatan kosong", $("st-vaccines").value, "todo");
+      $("hapus").click(); $("hapus-ya").click();
+      cek("hapus rencana", [w.localStorage.getItem(M.KUNCI), $("st-passport").value], [null, "todo"]);
+      tulis();
+    }
+  } catch (e) { log.push("FAIL galat " + e.message); tulis(); }
+}, 300);
+f.src = "../web/rencana-umroh/index.html";
+</script>
+</body></html>
