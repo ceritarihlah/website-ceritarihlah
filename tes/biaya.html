@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>Tes Biaya Nyata</title></head>
+<body>
+<!-- Cara menjalankan: buka file ini di browser. Semua baris harus PASS. -->
+<pre id="hasil">BELUM JALAN</pre>
+<iframe id="f" style="width:390px;height:800px"></iframe>
+<script src="../web/assets/js/biaya/model.js"></script>
+<script>
+const M = CrBiaya, log = [];
+const cek = (nama, a, b) => log.push((JSON.stringify(a) === JSON.stringify(b) ? "PASS " : "FAIL ") + nama + (JSON.stringify(a) === JSON.stringify(b) ? "" : " => " + JSON.stringify(a)));
+const it = (id, mode, amount, scope) => ({ id, mode, amount, scope: scope || "individual" });
+
+const q8 = M.hitung(2, 29900000, [it("a", "extra", 1850000), it("b", "extra", 3000000)], 5);
+cek("QA-08", [q8.subtotal, q8.cadangan, q8.total], [69500000, 3475000, 72975000]);
+cek("QA-09 termasuk tidak dijumlah", M.hitung(2, 29900000, [it("a", "included", 1850000), it("b", "extra", 3000000)], 5).total, 69090000);
+cek("QA-09 belum tahu bukan nol", M.hitung(1, 100, [it("a", "unknown", null), it("b", "extra", null), it("c", "extra", 0)], 0).belum, ["a", "b"]);
+const q10 = M.hitung(2, 1000000, [it("g", "extra", 100001, "group")], 0);
+cek("QA-10 total grup utuh", q10.total, 2100001);
+cek("QA-10 tidak dibulatkan diam-diam", M.untukKalkulator(2, 1000000, q10).bisa, false);
+cek("kalkulator cocok", M.untukKalkulator(2, 29900000, q8), { bisa: true, jemaah: 2, paket: 29900000, tambahan: 4850000 });
+cek("QA-11 isian salah", ["-5", "1,5", "abc", "1e9", "Infinity", "99999999999", "1.00"].map((x) => M.bacaRupiah(x) === undefined), Array(7).fill(true));
+cek("rupiah sah", [M.bacaRupiah("29.900.000"), M.bacaRupiah("0"), M.bacaRupiah(" ")], [29900000, 0, null]);
+cek("jumlah jemaah", ["0", "1", "50", "51", "1.5", ""].map((x) => M.bacaOrang(x) !== undefined), [false, true, true, false, false, false]);
+
+const f = document.getElementById("f");
+f.onload = () => setTimeout(() => {
+  try {
+    const d = f.contentDocument, w = f.contentWindow, $ = (i) => d.getElementById(i);
+    const isi = (i, v) => { $(i).value = v; $(i).dispatchEvent(new w.Event("input", { bubbles: true })); $(i).dispatchEvent(new w.Event("change", { bubbles: true })); };
+    cek("halaman tampil, paket kosong", [$("biaya").hidden, $("hasil-total").textContent], [false, "Isi harga paket"]);
+    isi("orang", "2"); isi("paket", "29900000");
+    cek("format ribuan", $("paket").value, "29.900.000");
+    cek("status belum lengkap", /5 biaya belum diketahui/.test($("hasil-status").textContent), true);
+    isi("mode-perlengkapan", "extra"); isi("nilai-perlengkapan", "1850000"); isi("mode-saku", "extra"); isi("nilai-saku", "3000000");
+    cek("QA-08 di halaman", $("hasil-total").textContent, "Rp72.975.000");
+    cek("pertanyaan tinggal 3", $("tanya-daftar").children.length, 3);
+    isi("nilai-saku", "-1");
+    cek("galat, isian tetap ada", [$("hasil-total").textContent, $("nilai-saku").value, $("salin-ringkasan").disabled], ["Periksa isianmu", "-1", true]);
+    isi("nilai-saku", "3000000");
+    cek("tanpa penyimpanan", w.localStorage.getItem("cr.biaya"), null);
+    cek("URL bersih", w.location.search + w.location.hash, "");
+    cek("tidak meluber 390px", d.documentElement.scrollWidth <= 390, true);
+  } catch (e) { log.push("FAIL galat " + e.message); }
+  document.getElementById("hasil").textContent = log.join("\n");
+}, 300);
+f.src = "../web/biaya-nyata-umroh/index.html";
+</script>
+</body></html>

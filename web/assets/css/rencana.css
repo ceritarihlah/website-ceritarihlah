@@ -43,3 +43,19 @@
   #cetak h1 { font-size: 18pt; }
   #cetak h2 { font-size: 13pt; margin-top: 1em; break-after: avoid; }
 }
+
+/* ---------- /biaya-nyata-umroh/ ---------- */
+.biaya__item { border: 0; border-top: 1px solid var(--krem-tua); margin: 0; padding: 14px 0 0; min-width: 0; }
+.biaya__item legend { font-weight: 600; color: var(--hijau); float: left; width: 100%; padding: 0 0 8px; }
+.biaya__item legend + * { clear: both; }
+.biaya__rinci { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.biaya__rinci[hidden] { display: none; }
+.rencana .field input[aria-invalid="true"] { border-color: #A33A2B; }
+.biaya__total { font-family: var(--judul); font-weight: 600; font-size: clamp(2rem, 7vw, 2.9rem); line-height: 1.15; margin: 0 0 .3em; font-variant-numeric: tabular-nums; }
+.langkah .biaya__total { color: #fff; }
+.langkah .kalk-rinci { margin-bottom: 18px; }
+.langkah .kalk-rinci[hidden] { display: none; }
+.langkah .tombol:disabled { opacity: .5; cursor: default; }
+.rencana textarea { width: 100%; font: inherit; font-size: .92rem; padding: 12px; border: 1.5px solid var(--krem-tua); border-radius: 10px; }
+.rencana [hidden] { display: none; }
+@media (max-width: 480px) { .biaya__rinci { grid-template-columns: minmax(0, 1fr); } }
