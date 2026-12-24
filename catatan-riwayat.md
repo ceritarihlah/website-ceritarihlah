@@ -166,3 +166,7 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 
 ## 23 Des 2026: upload /hotel-umroh/ (TAYANG)
 - ZIP 20261223-1628: 98/98 file, ZIP server ke Trash. Google belum di-request (antrean 28).
+
+## 24 Des 2026: Rencana, Biaya Nyata, Sebelum Transfer (CR-DUC-001 P0, branch duc-p0, BELUM TAYANG)
+- Tiga halaman baru + sambungan beranda, /panduan/, /privasi/, sitemap (71 URL), llms.txt. Laporan: C:\Users\Thinkpad T440p\CR-DUC-001-tahap0\LAPORAN-TAHAP-0.md
+- Setelah upload, IndexNow: /rencana-umroh/, /biaya-nyata-umroh/, /sebelum-transfer-umroh/, /, /panduan/, /privasi/. PENDING: cek sumber Nusuk/Kemenkes/SATUSEHAT/PPIU, uji HP asli.

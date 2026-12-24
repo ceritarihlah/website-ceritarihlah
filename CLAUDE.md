@@ -38,7 +38,8 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Server sering putus-sambung: ulangi cek 2-4x sebelum menyimpulkan gagal.
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
-## Status terkini (23 Des 2026)
+## Status terkini (24 Des 2026)
+- 24 Des: tiga alat baru (/rencana-umroh/, /biaya-nyata-umroh/, /sebelum-transfer-umroh/) siap di branch `duc-p0`, BELUM TAYANG (tunggu izin Deru). Keyword "umroh hamil" dikerjakan sesudahnya.
 - TAYANG 23 Des ("gass", ZIP 20261223-1628, 98 file, sitemap 68 URL, IndexNow 200 untuk 3 URL): /hotel-umroh/. Antrean Google 28.
 - TAYANG 23 Des ("gas", ZIP 20261223-1622, 97 file, sitemap 67 URL, IndexNow 200 untuk 3 URL): /umroh-quad-triple-double/. Antrean Google 27. Harganya ikut diganti saat kartu paket /umroh/ diganti.
 - TAYANG 23 Des ("gass", ZIP 20261223-1616, 96 file, sitemap 66 URL, IndexNow 200 untuk 7 URL): /hadiah-umroh-orang-tua/, /perjanjian-umroh/, /ucapan-selamat-umroh/. Antrean Google 26 halaman. Daftar review ustaz (belum dikirim/dijawab): panduan/daftar-review-ustaz-2026-12-23.md.
