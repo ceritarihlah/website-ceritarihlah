@@ -176,3 +176,8 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 
 ## 24 Des 2026: /umroh-hamil/ TAYANG
 - ZIP 20261224-1143, 110/110 file, ZIP server ke Trash, 5 file live sama dengan lokal, IndexNow 200 untuk 3 URL. Angka maskapai dari cuplikan pencarian, di halaman diberi keterangan simulasi.
+
+## 27 Des 2026: audit WEB-01 + perbaikan F-01 dan F-07 (TAYANG)
+- Audit read-only CR-DUC-001@V1.2: lima fitur P0 sudah ada. F-01: status persiapan-1 dan pulang-2 ikut tersimpan. F-07: tombol WA menutupi isian alat.
+- Commit 60b54c4 (branch fix-f01, digabung ke main), ZIP 20261227-2056, 110/110 file, ZIP server ke Trash, 7 file live sama dengan lokal, uji live 27/27, IndexNow 200 untuk 3 URL. Tidak perlu request Google. Rollback: ZIP 20261224-1143.
+- Belum dikerjakan: F-02 (review sumber Nusuk/Kemenkes/SATUSEHAT/PPIU), F-03 (tinjau sumber sebelum 22 Jan 2027), uji HP asli, fokus setelah "Hapus rencana", kontras garis fokus, tinggi satu judul FAQ.

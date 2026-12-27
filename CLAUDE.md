@@ -38,7 +38,8 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Server sering putus-sambung: ulangi cek 2-4x sebelum menyimpulkan gagal.
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
-## Status terkini (24 Des 2026)
+## Status terkini (27 Des 2026)
+- TAYANG 27 Des (ZIP 20261227-2056, commit 60b54c4): perbaikan alat (status kesehatan tidak lagi tersimpan; tombol WA melayang disembunyikan di 3 halaman alat sampai 920 px). PENDING: review sumber kesehatan/regulasi (tinjau sebelum 22 Jan 2027), uji HP asli.
 - TAYANG 24 Des ("gas", ZIP 20261224-1143, 110 file, sitemap 72 URL, IndexNow 200 untuk 3 URL): /umroh-hamil/. Angka Garuda/Saudia ditandai "simulasi" (keputusan Deru). PERLU REVIEW USTAZ. ANTREAN GOOGLE: /umroh-hamil/. Riset: `riset/keyword-umroh-hamil-2026-12-24.md`.
 - GOOGLE 24 Des ("lanjut indexing"): 16 URL di-request (tiga alat baru, agen-umroh-khazzanah, dp-umroh, quad-triple-double, hotel, perjanjian, koper, miqat, hadiah-umroh, oleh-oleh, tawaf-umroh, raudhah, pakaian-ihram, obat), tanpa "Quota Exceeded"; sisanya sudah terindeks sendiri; sitemap dikirim ulang. ANTREAN KOSONG. Pantau /internet-umroh/: "Crawled - currently not indexed".
 - TAYANG 24 Des ("gass", ZIP 20261224-1041, 109 file, sitemap 71 URL, IndexNow 200 untuk 6 URL): tiga alat baru /rencana-umroh/, /biaya-nyata-umroh/, /sebelum-transfer-umroh/ (CR-DUC-001 P0). PENDING: cek sumber Nusuk/Kemenkes/SATUSEHAT/PPIU, uji HP asli. Berikutnya: keyword "umroh hamil".
