@@ -406,3 +406,6 @@ p { margin: 0 0 1em; }
 .ig-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; border-radius: 10px; overflow: hidden; }
 .ig-grid img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; display: block; }
 .ig-kartu__ajak { display: block; text-align: center; margin-top: 14px; font-weight: 600; font-size: .95rem; }
+
+/* Teks Arab doa: besar dan rata kanan. Harus lebih kuat dari ".artikel-badan p". */
+.artikel-badan p.doa-arab { font-size: 1.55rem; line-height: 2.2; text-align: right; margin: .6em 0 .4em; color: var(--hijau); }

@@ -187,3 +187,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - PERLU REVIEW USTAZ. Belum ada sumber: doa banyak jenazah, doa anak perempuan, takbir kurang setelah imam salam.
 - UPDATE 27 Des: TAYANG (ZIP 20261227-2105, 111/111 di-extract, ZIP ke Trash, 6 file live sama dengan lokal, IndexNow 200 untuk 4 URL). Antrean Google: /sholat-jenazah-masjidil-haram/. Temuan: .artikel-badan p mengalahkan ukuran .doa-arab (teks Arab kecil), belum diperbaiki.
 - Google 27 Des (~21.3x): inspect /sholat-jenazah-masjidil-haram/ = "URL is unknown to Google"; Request Indexing kena "Quota Exceeded" (0 berhasil). sitemap.xml dikirim ulang. Antrean: 1 URL.
+- 27 Des: teks Arab doa diperbesar (aturan `.artikel-badan p.doa-arab` di style.css, ?v=2026122701, 8 halaman berteks Arab). Di-commit, menunggu izin upload.
