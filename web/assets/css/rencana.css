@@ -69,3 +69,6 @@
 .rencana .tabel td:last-child { font-weight: 400; color: inherit; }
 .tanya__teks { white-space: pre-wrap; }
 #cetak pre { white-space: pre-wrap; font: inherit; }
+
+/* Di HP dan tablet, tombol WA melayang menutupi isian alat (F-07). WA tetap ada di bagian bawah halaman dan footer. */
+@media (max-width: 920px) { .wa-float { display: none; } }

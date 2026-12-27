@@ -54,7 +54,9 @@
   function idAman(katalog, tahap) {
     const prep = katalog.groups.filter((g) => g.id !== "health").flatMap((g) => g.tasks)
       .concat(katalog.profileTasks.filter((t) => t.group !== "health"));
-    const perTahap = Object.keys(tahap).flatMap((k) => tahap[k].tugas.map((_, i) => ({ id: k + "-" + i, critical: false })));
+    const perTahap = Object.keys(tahap).flatMap((k) => tahap[k].tugas
+      .map((_, i) => ({ id: k + "-" + i, critical: false }))
+      .filter((_, i) => !(tahap[k].kesehatan || []).includes(i))); // tugas tahap soal kesehatan juga tidak disimpan
     return prep.concat(perTahap);
   }
   function saring(katalog, tahap, statuses) {

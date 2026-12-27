@@ -73,11 +73,13 @@
     memilih: { nama: "Memilih travel", judul: "Cek izin dan rincian sebelum bayar", alasan: "Sebelum membayar DP, minta rincian biaya, jadwal, dan penyelenggara secara tertulis.", tombol: "Cek sebelum transfer", link: "sebelum-transfer-umroh",
       tugas: ["Cek izin penyelenggara di kanal resmi", "Minta rincian biaya dan jadwal tertulis", "Baca perjanjian dan aturan pembatalan", "Cocokkan nama rekening dengan nama perusahaan"] },
     persiapan: { nama: "Persiapan berangkat", judul: "Mulai dari yang belum selesai", alasan: "Cek ulang syarat terbaru bersama travel atau otoritas resmi.", tombol: "Buka checklist persiapan", link: "#checklist",
-      tugas: ["Kumpulkan dokumen", "Jadwalkan konsultasi kesehatan", "Ikuti manasik", "Siapkan koper"] },
+      tugas: ["Kumpulkan dokumen", "Jadwalkan konsultasi kesehatan", "Ikuti manasik", "Siapkan koper"],
+      kesehatan: [1] }, // urutan tugas (mulai dari 0) yang statusnya tidak boleh disimpan
     ibadah: { nama: "Di Tanah Suci", judul: "Ikuti panduan bersama pembimbing", alasan: "Tanyakan hal yang membingungkan langsung ke pembimbing rombongan.", tombol: "Buka panduan manasik", link: "manasik-umroh",
       tugas: ["Simpan kontak pembimbing dan alamat hotel", "Buka panduan doa", "Atur waktu istirahat"] },
     pulang: { nama: "Sudah pulang", judul: "Beri waktu untuk merenung", alasan: "Pilih satu kebiasaan kecil yang ingin dijaga setelah pulang.", tombol: "Lihat Bekal Pulang", link: "bekal-pulang",
-      tugas: ["Tulis hal yang paling membekas", "Pilih satu kebiasaan yang ingin dijaga", "Cek kesehatan kalau ada keluhan"] }
+      tugas: ["Tulis hal yang paling membekas", "Pilih satu kebiasaan yang ingin dijaga", "Cek kesehatan kalau ada keluhan"],
+      kesehatan: [2] }
   };
 
   const PROFIL = { sendiri: "Sendiri", pasangan: "Bersama pasangan", keluarga: "Bersama keluarga", ortu: "Mendampingi orang tua" };

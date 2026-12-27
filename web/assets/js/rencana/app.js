@@ -27,7 +27,8 @@
     const lama = window.localStorage.getItem(M.KUNCI);
     if (lama !== null) {
       const hasil = M.restore(KATALOG, TAHAP, PROFIL, lama);
-      if (hasil) { s = hasil; simpanAktif = true; pesan("Rencana tersimpanmu sudah dimuat."); }
+      // simpan() setelah muat: menulis ulang data lama supaya status kesehatan yang pernah tersimpan ikut hilang
+      if (hasil) { s = hasil; simpanAktif = true; pesan("Rencana tersimpanmu sudah dimuat."); simpan(); }
       else pesan("Rencana tersimpan tidak terbaca, jadi kami mulai dari awal.");
     }
   } catch (e) { pesan("Browser ini tidak mengizinkan penyimpanan. Rencana tetap bisa dipakai dan dicetak."); }

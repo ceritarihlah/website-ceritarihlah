@@ -29,6 +29,12 @@ cek("kesehatan tidak disimpan", Object.keys(JSON.parse(simpanan).statuses).sort(
 cek("data rusak", [M.restore(K, T, P, "{x"), M.restore(K, T, P, '{"schemaVersion":1}'), M.restore(K, T, P, '{"schemaVersion":2,"stage":"toString","profile":"sendiri"}')], [null, null, null]);
 cek("pulih", M.restore(K, T, P, simpanan).statuses.passport, "done");
 
+// F-01: tugas tahap soal kesehatan tidak disimpan, termasuk dari data lama
+const dataTahap = { "persiapan-0": "done", "persiapan-1": "done", "pulang-0": "done", "pulang-2": "done" };
+cek("tugas tahap kesehatan tidak disimpan", Object.keys(JSON.parse(M.serialize(K, T, Object.assign(M.kosong(), { statuses: dataTahap }))).statuses).sort(), ["persiapan-0", "pulang-0"]);
+const dataLama = JSON.stringify({ schemaVersion: 2, stage: "persiapan", month: "", date: "", confirmed: false, profile: "sendiri", statuses: dataTahap });
+cek("data lama disaring saat dibaca", Object.keys(M.restore(K, T, P, dataLama).statuses).sort(), ["persiapan-0", "pulang-0"]);
+
 // Tes halaman sungguhan (perlu --allow-file-access-from-files di Edge)
 const f = document.getElementById("f"), tulis = () => (document.getElementById("hasil").textContent = log.join("\n"));
 let tahapTes = 0;
@@ -66,6 +72,16 @@ f.onload = () => setTimeout(() => {
       cek("muat ulang: kesehatan kosong", $("st-vaccines").value, "todo");
       $("hapus").click(); $("hapus-ya").click();
       cek("hapus rencana", [w.localStorage.getItem(M.KUNCI), $("st-passport").value], [null, "todo"]);
+      w.localStorage.setItem(M.KUNCI, dataLama);
+      tahapTes = 3; w.location.reload(); return;
+    }
+    if (tahapTes === 3) {
+      cek("data lama dibersihkan saat halaman dibuka", /persiapan-1|pulang-2/.test(w.localStorage.getItem(M.KUNCI)), false);
+      cek("data lama: tugas lain tetap", [$("st-persiapan-0").value, $("st-persiapan-1").value], ["done", "todo"]);
+      ubah("st-persiapan-1", "done");
+      cek("tugas kesehatan tetap bisa dipakai di sesi ini", [$("st-persiapan-1").value, $("tahap-hitung").textContent], ["done", "2 dari 4 selesai"]);
+      cek("tetap tidak masuk simpanan", /persiapan-1/.test(w.localStorage.getItem(M.KUNCI)), false);
+      w.localStorage.clear();
       tulis();
     }
   } catch (e) { log.push("FAIL galat " + e.message); tulis(); }
