@@ -39,7 +39,7 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
 ## Status terkini (27 Des 2026)
-- BELUM TAYANG (27 Des, menunggu izin upload): halaman baru /sholat-jenazah-masjidil-haram/ (sitemap lokal 73 URL). PERLU REVIEW USTAZ. Riset: `riset/keyword-sholat-jenazah-2026-12-27.md`.
+- TAYANG 27 Des ("gas, upload", ZIP 20261227-2105, 111 file, sitemap 73 URL, IndexNow 200 untuk 4 URL): /sholat-jenazah-masjidil-haram/. PERLU REVIEW USTAZ. ANTREAN GOOGLE: halaman ini. Riset: `riset/keyword-sholat-jenazah-2026-12-27.md`.
 - TAYANG 27 Des (ZIP 20261227-2056, commit 60b54c4): perbaikan alat (status kesehatan tidak lagi tersimpan; tombol WA melayang disembunyikan di 3 halaman alat sampai 920 px). PENDING: review sumber kesehatan/regulasi (tinjau sebelum 22 Jan 2027), uji HP asli.
 - TAYANG 24 Des ("gas", ZIP 20261224-1143, 110 file, sitemap 72 URL, IndexNow 200 untuk 3 URL): /umroh-hamil/. Angka Garuda/Saudia ditandai "simulasi" (keputusan Deru). PERLU REVIEW USTAZ. ANTREAN GOOGLE: /umroh-hamil/. Riset: `riset/keyword-umroh-hamil-2026-12-24.md`.
 - GOOGLE 24 Des ("lanjut indexing"): 16 URL di-request (tiga alat baru, agen-umroh-khazzanah, dp-umroh, quad-triple-double, hotel, perjanjian, koper, miqat, hadiah-umroh, oleh-oleh, tawaf-umroh, raudhah, pakaian-ihram, obat), tanpa "Quota Exceeded"; sisanya sudah terindeks sendiri; sitemap dikirim ulang. ANTREAN KOSONG. Pantau /internet-umroh/: "Crawled - currently not indexed".
