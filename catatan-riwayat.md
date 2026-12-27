@@ -181,3 +181,7 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - Audit read-only CR-DUC-001@V1.2: lima fitur P0 sudah ada. F-01: status persiapan-1 dan pulang-2 ikut tersimpan. F-07: tombol WA menutupi isian alat.
 - Commit 60b54c4 (branch fix-f01, digabung ke main), ZIP 20261227-2056, 110/110 file, ZIP server ke Trash, 7 file live sama dengan lokal, uji live 27/27, IndexNow 200 untuk 3 URL. Tidak perlu request Google. Rollback: ZIP 20261224-1143.
 - Belum dikerjakan: F-02 (review sumber Nusuk/Kemenkes/SATUSEHAT/PPIU), F-03 (tinjau sumber sebelum 22 Jan 2027), uji HP asli, fokus setelah "Hapus rencana", kontras garis fokus, tinggi satu judul FAQ.
+
+## 27 Des 2026: halaman /sholat-jenazah-masjidil-haram/ (belum tayang)
+- Halaman baru + kartu /panduan/, link dari /manasik-umroh/ dan /doa-umroh/, sitemap 73 URL, llms.txt. cek-situs LULUS.
+- PERLU REVIEW USTAZ. Belum ada sumber: doa banyak jenazah, doa anak perempuan, takbir kurang setelah imam salam.
