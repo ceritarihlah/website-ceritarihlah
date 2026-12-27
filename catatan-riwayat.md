@@ -188,3 +188,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - UPDATE 27 Des: TAYANG (ZIP 20261227-2105, 111/111 di-extract, ZIP ke Trash, 6 file live sama dengan lokal, IndexNow 200 untuk 4 URL). Antrean Google: /sholat-jenazah-masjidil-haram/. Temuan: .artikel-badan p mengalahkan ukuran .doa-arab (teks Arab kecil), belum diperbaiki.
 - Google 27 Des (~21.3x): inspect /sholat-jenazah-masjidil-haram/ = "URL is unknown to Google"; Request Indexing kena "Quota Exceeded" (0 berhasil). sitemap.xml dikirim ulang. Antrean: 1 URL.
 - 27 Des: teks Arab doa diperbesar (aturan `.artikel-badan p.doa-arab` di style.css, ?v=2026122701, 8 halaman berteks Arab). TAYANG (ZIP 20261227-2114, 111/111 di-extract, ZIP ke Trash, 10 file live sama dengan lokal).
+- Google 27 Des (percobaan kedua): /sholat-jenazah-masjidil-haram/ sudah "Discovered - currently not indexed" (sitemap terbaca); Request Indexing masih "Quota Exceeded". Coba lagi 28 Des malam.
