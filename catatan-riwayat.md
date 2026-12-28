@@ -203,3 +203,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - UPLOAD 28 Des 2026 ("gas, upload"): ZIP 20261228-1637 (114 inflating, ZIP ke Trash). Request indexing /hijr-ismail/ belum.
 - /jabal-rahmah/ dibuat 28 Des 2026 ("next keyword"): sumber NU Online, CNN Indonesia, detikHikmah. Link masuk dari /ziarah-madinah-mekah/ dan kartu /panduan/.
 - UPLOAD 28 Des 2026 ("gas, upload"): ZIP 20261228-1644 (115 inflating, ZIP ke Trash). Request indexing /jabal-rahmah/ belum.
+- /gua-hira/ dibuat 28 Des 2026 ("next keyword"): sumber NU Online dan Metro TV; angka jarak dan anak tangga berbeda, ditulis rentang. Link masuk dari /ziarah-madinah-mekah/ dan kartu /panduan/.
