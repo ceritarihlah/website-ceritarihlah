@@ -210,3 +210,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - /jabal-tsur/ dibuat 28 Des 2026 ("next keyword"): sumber NU Online dan Liputan6. Link masuk dari /ziarah-madinah-mekah/ dan kartu /panduan/.
 - UPLOAD 28 Des 2026 ("gas, upload"): ZIP 20261228-1707 (118 inflating, ZIP ke Trash). Request indexing /jabal-tsur/ belum.
 - /masjid-qiblatain/ dibuat 28 Des 2026 ("next keyword"): sumber NU Online, TIMES, detikHikmah, Arab News. Link masuk dari /ziarah-madinah-mekah/ dan kartu /panduan/.
+- UPLOAD 28 Des 2026 ("gas, upload"): ZIP 20261228-1712 (119 inflating, ZIP ke Trash). Request indexing /masjid-qiblatain/ belum.
