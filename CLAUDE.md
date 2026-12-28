@@ -39,7 +39,7 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
 ## Status terkini (28 Des 2026)
-- BELUM TAYANG (28 Des): /maqam-ibrahim/ sudah commit + ZIP, menunggu izin upload Deru. PERLU REVIEW USTAZ. Riset: `riset/keyword-maqam-ibrahim-2026-12-28.md`.
+- TAYANG 28 Des ("gas, upload", ZIP 20261228-1740, 122 file, sitemap 84 URL, IndexNow 200 untuk 3 URL): /maqam-ibrahim/. PERLU REVIEW USTAZ. ANTREAN GOOGLE: /maqam-ibrahim/. Riset: `riset/keyword-maqam-ibrahim-2026-12-28.md`.
 - TAYANG 28 Des ("gas, upload", ZIP 20261228-1733, 121 file, sitemap 83 URL, IndexNow 200 untuk 3 URL): /beda-waktu-arab-saudi/. ANTREAN GOOGLE: /beda-waktu-arab-saudi/. Riset: `riset/keyword-beda-waktu-2026-12-28.md`.
 - TAYANG 28 Des ("gas, upload", ZIP 20261228-1722, 120 file, sitemap 82 URL, IndexNow 200 untuk 3 URL): /hajar-aswad/. PERLU REVIEW USTAZ. ANTREAN GOOGLE: /hajar-aswad/. Riset: `riset/keyword-hajar-aswad-2026-12-28.md`.
 - TAYANG 28 Des ("gas, upload", ZIP 20261228-1712, 119 file, sitemap 81 URL, IndexNow 200 untuk 3 URL): /masjid-qiblatain/. PERLU REVIEW USTAZ. ANTREAN GOOGLE: /masjid-qiblatain/. Riset: `riset/keyword-masjid-qiblatain-2026-12-28.md`.
