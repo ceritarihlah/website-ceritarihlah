@@ -200,3 +200,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - UPLOAD 28 Des 2026 ("gas, upload"): ZIP 20261228-1627, /itinerary-umroh/ "salat wajib 40 waktu" diganti "salat fardu 40 waktu". IndexNow 1 URL.
 - Keputusan Deru 28 Des 2026: /sholat-arbain/ tetap tayang tanpa review ustaz (catatan "bukan fatwa" di halaman tetap ada).
 - /hijr-ismail/ dibuat 28 Des 2026 ("next keyword"): sumber NU Online, IslamQA 46597, detikHikmah. Link masuk dari /tawaf-umroh/ dan kartu /panduan/.
+- UPLOAD 28 Des 2026 ("gas, upload"): ZIP 20261228-1637 (114 inflating, ZIP ke Trash). Request indexing /hijr-ismail/ belum.

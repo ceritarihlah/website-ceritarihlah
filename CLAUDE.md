@@ -39,7 +39,7 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
 ## Status terkini (28 Des 2026)
-- BELUM TAYANG (28 Des): /hijr-ismail/ sudah commit + ZIP, menunggu izin upload Deru. PERLU REVIEW USTAZ. Riset: `riset/keyword-hijr-ismail-2026-12-28.md`.
+- TAYANG 28 Des ("gas, upload", ZIP 20261228-1637, 114 file, sitemap 76 URL, IndexNow 200 untuk 3 URL): /hijr-ismail/. PERLU REVIEW USTAZ. ANTREAN GOOGLE: /hijr-ismail/. Riset: `riset/keyword-hijr-ismail-2026-12-28.md`.
 - TAYANG 28 Des ("gas, upload", ZIP 20261228-1620, 113 file, sitemap 75 URL, IndexNow 200 untuk 4 URL): /sholat-arbain/. Deru (28 Des): tayang tanpa review ustaz, tidak perlu diantrekan. ANTREAN GOOGLE: /sholat-arbain/, /sholat-jenazah-masjidil-haram/, /dam-umroh/ (28 Des "Quota Exceeded", 0 request berhasil; sitemap dikirim ulang; coba lagi 29 Des). Riset: `riset/keyword-sholat-arbain-2026-12-28.md`.
 - TAYANG 27 Des ("gas, upload", ZIP 20261227-2126, 112 file, sitemap 74 URL, IndexNow 200 untuk 4 URL): /dam-umroh/. PERLU REVIEW USTAZ. ANTREAN GOOGLE: /sholat-jenazah-masjidil-haram/, /dam-umroh/. Riset: `riset/keyword-dam-umroh-2026-12-27.md`.
 - TAYANG 27 Des ("gas, upload", ZIP 20261227-2114): teks Arab doa diperbesar, style.css?v=2026122701.
