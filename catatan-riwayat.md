@@ -193,3 +193,5 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 ## 27 Des 2026: halaman /dam-umroh/ (belum tayang)
 - Kartu /panduan/, link dari /larangan-ihram-umroh/ dan /miqat-umroh/, sitemap 74 URL, llms.txt. cek-situs LULUS. PERLU REVIEW USTAZ.
 - UPDATE 27 Des: /dam-umroh/ TAYANG (ZIP 20261227-2126, 112/112 di-extract, ZIP ke Trash, 6 file live sama, IndexNow 200 untuk 4 URL). Antrean Google: sholat jenazah, dam umroh.
+
+- /sholat-arbain/ dibuat 28 Des 2026 ("start"): kandidat dari autocomplete (sholat arbain adalah/di madinah/berapa rakaat). Penilaian hadits 40 salat berbeda (NU Online 2023 sahih, NU Jatim menyebut khilaf, Al-Albani/Ibnu Baz lemah) dan ditampilkan apa adanya. Link masuk dari /itinerary-umroh/, /ziarah-madinah-mekah/, kartu /panduan/. Belum di-upload.
