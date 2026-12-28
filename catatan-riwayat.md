@@ -199,3 +199,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - GOOGLE 28 Des 2026 ("lanjut indexing"): request /sholat-arbain/ kena "Quota Exceeded", berhenti; sitemap dikirim ulang. Inspect: jenazah "Crawled - currently not indexed", dam "Discovered - currently not indexed", arbain "unknown to Google".
 - UPLOAD 28 Des 2026 ("gas, upload"): ZIP 20261228-1627, /itinerary-umroh/ "salat wajib 40 waktu" diganti "salat fardu 40 waktu". IndexNow 1 URL.
 - Keputusan Deru 28 Des 2026: /sholat-arbain/ tetap tayang tanpa review ustaz (catatan "bukan fatwa" di halaman tetap ada).
+- /hijr-ismail/ dibuat 28 Des 2026 ("next keyword"): sumber NU Online, IslamQA 46597, detikHikmah. Link masuk dari /tawaf-umroh/ dan kartu /panduan/.
