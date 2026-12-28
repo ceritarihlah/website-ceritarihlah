@@ -205,3 +205,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - UPLOAD 28 Des 2026 ("gas, upload"): ZIP 20261228-1644 (115 inflating, ZIP ke Trash). Request indexing /jabal-rahmah/ belum.
 - /gua-hira/ dibuat 28 Des 2026 ("next keyword"): sumber NU Online dan Metro TV; angka jarak dan anak tangga berbeda, ditulis rentang. Link masuk dari /ziarah-madinah-mekah/ dan kartu /panduan/.
 - UPLOAD 28 Des 2026 ("gas, upload"): ZIP 20261228-1652 (116 inflating, ZIP ke Trash). Request indexing /gua-hira/ belum.
+- /pemakaman-baqi/ dibuat 28 Des 2026 ("next keyword"): colokan listrik dibatalkan (sudah ada di /perlengkapan-umroh/, yang menulis 220 volt padahal sumber sekunder menyebut 230 V: belum diubah). Aturan perempuan hanya sumber 2010. Link masuk dari /ziarah-madinah-mekah/ dan kartu /panduan/.
