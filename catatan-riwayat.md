@@ -212,3 +212,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - /masjid-qiblatain/ dibuat 28 Des 2026 ("next keyword"): sumber NU Online, TIMES, detikHikmah, Arab News. Link masuk dari /ziarah-madinah-mekah/ dan kartu /panduan/.
 - UPLOAD 28 Des 2026 ("gas, upload"): ZIP 20261228-1712 (119 inflating, ZIP ke Trash). Request indexing /masjid-qiblatain/ belum.
 - /hajar-aswad/ dibuat 28 Des 2026 ("next keyword"): sumber lima artikel NU Online. Link masuk dari /tawaf-umroh/ dan kartu /panduan/.
+- UPLOAD 28 Des 2026 ("gas, upload"): ZIP 20261228-1722 (120 inflating, ZIP ke Trash). Request indexing /hajar-aswad/ belum.
