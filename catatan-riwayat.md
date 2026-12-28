@@ -214,3 +214,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - /hajar-aswad/ dibuat 28 Des 2026 ("next keyword"): sumber lima artikel NU Online. Link masuk dari /tawaf-umroh/ dan kartu /panduan/.
 - UPLOAD 28 Des 2026 ("gas, upload"): ZIP 20261228-1722 (120 inflating, ZIP ke Trash). Request indexing /hajar-aswad/ belum.
 - /beda-waktu-arab-saudi/ dibuat 28 Des 2026 ("next keyword"): sumber timeanddate dan CDC. Link masuk dari /perjalanan-umroh-dari-indonesia/ dan kartu /panduan/.
+- UPLOAD 28 Des 2026 ("gas, upload"): ZIP 20261228-1733 (121 inflating, ZIP ke Trash). Request indexing /beda-waktu-arab-saudi/ belum.
