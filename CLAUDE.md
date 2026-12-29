@@ -39,7 +39,7 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
 ## Status terkini (28 Des 2026)
-- BELUM TAYANG (29 Des, tunggu "gas" Deru): /boleh-bawa-saat-umroh/, sitemap 87 URL. Bea cukai, vape, power bank: cek ulang tiap musim. Riset: `riset/keyword-turunan-barang-umroh-2026-12-29.md`.
+- TAYANG 29 Des ("gas upload", ZIP 20261229-2205, 125 file, sitemap 87 URL, IndexNow 200 untuk 4 URL): /boleh-bawa-saat-umroh/. ANTREAN GOOGLE: halaman ini. Bea cukai, vape, power bank: cek ulang tiap musim. Riset: `riset/keyword-turunan-barang-umroh-2026-12-29.md`.
 - TAYANG 29 Des (Deru: "gapapa upload aja"; ZIP 20261229-2144, 124 file, sitemap 86 URL): /barang-bawaan-umroh/. Tautan Shopee masih tautan produk biasa; Deru mencicil tautan afiliasi + 12 barang kosong di spreadsheet, lalu diperbarui. PERLU REVIEW USTAZ. Google sudah di-request 29 Des; sitemap dikirim ulang. ANTREAN GOOGLE KOSONG.
 - GOOGLE 29 Des ("lanjut indexing"): request berhasil /umroh/, /bacaan-talbiyah/, /sholat-jenazah-masjidil-haram/; 11 URL lain sudah terindeks sendiri. ANTREAN KOSONG (abaikan "ANTREAN GOOGLE" di baris lama).
 - TAYANG 29 Des ("gas upload", ZIP 20261229-2126, IndexNow /umroh/): kartu paket 2027 di /umroh/, persis flyer. Deru: halaman lain yang menyebut harga lama JANGAN disamakan. ANTREAN GOOGLE: /umroh/. Data: `riset/database-paket-umroh-2027.md`.
