@@ -227,3 +227,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - GOOGLE 29 Des: request /boleh-bawa-saat-umroh/ berhasil, sitemap dikirim ulang (terbaca 87). Antrean kosong.
 - UPLOAD 29 Des ke-5: /sandal-umroh/, ZIP 20261229-2214, 126/126, ZIP ke Trash, 4 halaman live sama dengan lokal. Antrean Google: halaman ini.
 - GOOGLE 29 Des: request /sandal-umroh/ berhasil, sitemap dikirim ulang. Antrean kosong.
+- UPLOAD 29 Des ke-6: /payung-umroh/, ZIP 20261229-2226, 127/127, ZIP ke Trash, 3 halaman live sama dengan lokal. Antrean Google: halaman ini.
