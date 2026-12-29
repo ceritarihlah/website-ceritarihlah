@@ -39,7 +39,7 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
 ## Status terkini (28 Des 2026)
-- BELUM TAYANG (29 Des): kartu paket 2027 /umroh/ di branch `kartu-paket-2027` (folder ../cerita-rihlah-kartu), persis flyer. Deru: halaman lain yang menyebut harga lama JANGAN disamakan. Upload butuh merge ke main + "gas". Data: `riset/database-paket-umroh-2027.md`.
+- TAYANG 29 Des ("gas upload", ZIP 20261229-2126, IndexNow /umroh/): kartu paket 2027 di /umroh/, persis flyer. Deru: halaman lain yang menyebut harga lama JANGAN disamakan. ANTREAN GOOGLE: /umroh/. Data: `riset/database-paket-umroh-2027.md`.
 - TAYANG 29 Des ("gas", ZIP 20261229-2109, 123 file, sitemap 85 URL, IndexNow 200 untuk 5 URL): /bacaan-talbiyah/. PERLU REVIEW USTAZ. ANTREAN GOOGLE: /bacaan-talbiyah/. Riset: `riset/keyword-bacaan-talbiyah-2026-12-29.md`.
 - TAYANG 28 Des ("gas, upload", ZIP 20261228-1740, 122 file, sitemap 84 URL, IndexNow 200 untuk 3 URL): /maqam-ibrahim/. PERLU REVIEW USTAZ. ANTREAN GOOGLE: /maqam-ibrahim/. Riset: `riset/keyword-maqam-ibrahim-2026-12-28.md`.
 - TAYANG 28 Des ("gas, upload", ZIP 20261228-1733, 121 file, sitemap 83 URL, IndexNow 200 untuk 3 URL): /beda-waktu-arab-saudi/. ANTREAN GOOGLE: /beda-waktu-arab-saudi/. Riset: `riset/keyword-beda-waktu-2026-12-28.md`.

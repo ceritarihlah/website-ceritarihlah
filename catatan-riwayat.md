@@ -221,3 +221,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - /bacaan-talbiyah/ dibuat 29 Des 2026 ("start"): link masuk dari doa-umroh, manasik-umroh, miqat-umroh, panduan; llms.txt; sitemap 85. Belum di-upload.
 - 29 Des 2026: 37 flyer Khazzanah 2027 (Drive dari Deru) dimasukkan ke riset/database-paket-umroh-2027.csv + .md. Situs /umroh/ BELUM diubah.
 - UPLOAD 29 Des ("gas"): ZIP 20261229-2109, 123/123 di-extract, ZIP ke Trash, halaman live sama dengan lokal, 404 tetap 404, IndexNow 5 URL. Antrean Google bertambah /bacaan-talbiyah/.
+- UPLOAD 29 Des ke-2 ("gas upload"): kartu paket 2027 /umroh/, ZIP 20261229-2126, 123/123, ZIP ke Trash. Antrean Google bertambah /umroh/.
