@@ -39,7 +39,7 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
 ## Status terkini (28 Des 2026)
-- TAYANG 29 Des ("gas upload", ZIP 20261229-2233, 128 file, sitemap 90 URL, IndexNow 200 untuk 4 URL): /gunting-tahalul/ (1 tautan Shopee, belum afiliasi). ANTREAN GOOGLE: halaman ini. PERLU REVIEW USTAZ.
+- TAYANG 29 Des ("gas upload", ZIP 20261229-2233, 128 file, sitemap 90 URL, IndexNow 200 untuk 4 URL): /gunting-tahalul/ (1 tautan Shopee, belum afiliasi). Google sudah di-request 29 Des, sitemap dikirim ulang (90). ANTREAN GOOGLE KOSONG. PERLU REVIEW USTAZ.
 - TAYANG 29 Des ("gas upload", ZIP 20261229-2226, 127 file, sitemap 89 URL, IndexNow 200 untuk 3 URL): /payung-umroh/ (3 tautan Shopee, belum afiliasi). Google sudah di-request 29 Des, sitemap dikirim ulang. ANTREAN GOOGLE KOSONG. PERLU REVIEW USTAZ.
 - TAYANG 29 Des ("gas upload", ZIP 20261229-2214, 126 file, sitemap 88 URL, IndexNow 200 untuk 4 URL): /sandal-umroh/, belum ada tautan Shopee. Google sudah di-request 29 Des, sitemap dikirim ulang. ANTREAN GOOGLE KOSONG. PERLU REVIEW USTAZ.
 - TAYANG 29 Des ("gas upload", ZIP 20261229-2205, 125 file, sitemap 87 URL, IndexNow 200 untuk 4 URL): /boleh-bawa-saat-umroh/. Google sudah di-request 29 Des, sitemap dikirim ulang (87). ANTREAN GOOGLE KOSONG. Bea cukai, vape, power bank: cek ulang tiap musim. Riset: `riset/keyword-turunan-barang-umroh-2026-12-29.md`.
