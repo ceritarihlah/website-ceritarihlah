@@ -1,0 +1,42 @@
+tanggal,paket,hari,maskapai,reguler_juta,kereta_cepat_juta,hotel,status,catatan
+2027-01-03,Mahabbah Super Promo,10,Etihad,32.9,34.3,A,,
+2027-01-09,Mahabbah Super Promo,10,Etihad,32.9,34.3,A,,
+2027-01-04,Mahabbah,9,Garuda,34.9,36.3,C,,flyer tertulis 4 Januari 2026 (diduga salah ketik)
+2027-01-04,Excellent + Tour Thaif,9,Garuda,37.5,38.9,D,,flyer tertulis 4 Januari 2026 (diduga salah ketik)
+2027-01-18,Mahabbah,9,Saudia/Garuda,33.9,35.3,C,,
+2027-01-18,Excellent + Tour Thaif,9,Garuda,37.5,38.9,D,,
+2027-01-24,Mahabbah,9,Saudia/Garuda,33.9,35.3,C,,
+2027-01-24,Executive + Tour Thaif,9,Garuda,45.5,46.9,E,,
+2027-01-25,Mahabbah Super Promo,9,Etihad,32.5,33.9,A,,
+2027-02-02,Mahabbah Awal Ramadhan (Plus China),12,Hainan/TransNusa,34.8,36.2,F,,
+2027-02-03,Mahabbah Awal Ramadhan,9,Etihad,33.8,35.5,F,,BENTROK: rekap tulis kereta cepat 35.2
+2027-02-04,Mahabbah Awal Ramadhan,9,Garuda,35.8,37.2,F,,
+2027-02-04,Excellent Awal Ramadhan,9,Etihad,35.9,37.3,D2,,hanya di rekap
+2027-02-05,Executive Awal Ramadhan,9,Etihad,45.9,47.3,E2,,
+2027-02-07,Mahabbah Awal Ramadhan (Plus China),12,Hainan/TransNusa,38.5,39.9,F,,
+2027-02-08,Mahabbah Awal Ramadhan,9,Garuda,36.5,37.9,F,,
+2027-02-08,Executive Awal Ramadhan,9,Saudia/Garuda,47.8,49.2,E2,,
+2027-02-09,Excellent Awal Ramadhan,9,Saudia/Garuda,37.9,39.3,D2,,hanya di rekap
+2027-02-10,Mahabbah Awal Ramadhan,12,Garuda,39.5,40.9,F,,
+2027-02-11,Full Ramadhan (landing Madinah; i'tikaf + shuttle),29,Garuda,42.9,44.3,A2,,
+2027-02-11,Full Ramadhan (landing Madinah; i'tikaf),29,Garuda,56.7,58.1,B,,
+2027-02-11,Full Ramadhan (landing Madinah),29,Garuda,69.5,70.9,F,,
+2027-02-15,Mahabbah Tengah Ramadhan,12,Garuda,38.5,39.9,F,,
+2027-02-17,Mahabbah Tengah Ramadhan,12,Garuda,38.5,39.9,F,,
+2027-02-23,Super Promo Akhir Ramadhan (Plus China; shuttle),11,Hainan/TransNusa,35.7,37.1,A2,,
+2027-02-26,Super Promo Akhir Ramadhan (Plus China; shuttle),12,Hainan/TransNusa,39.9,41.3,A2,,
+2027-02-27,Mahabbah Super Promo Akhir Ramadhan,12,Saudia/Garuda,44.9,46.3,A2,,hanya di rekap
+2027-02-27,Mahabbah Super Promo Akhir Ramadhan,12,Saudia/Garuda,46.5,,B,,BENTROK: rekap kereta cepat tulis 46.5 (sama dengan reguler)
+2027-02-27,Mahabbah Akhir Ramadhan,12,Saudia/Garuda,58.9,,F,,BENTROK: rekap kereta cepat tulis 58.9 (sama dengan reguler)
+2027-03-01,Mahabbah Super Promo Akhir Ramadhan (shuttle),12,Garuda,38.5,39.9,A2,confirmed,hanya di flyer satuan
+2027-03-01,Mahabbah Super Promo Akhir Ramadhan,12,Garuda,45.9,47.3,B,confirmed,hanya di flyer satuan
+2027-03-01,Mahabbah Akhir Ramadhan,12,Garuda,58.9,60.3,F,confirmed,hanya di flyer satuan
+2027-03-01,Mahabbah Super Promo Akhir Ramadhan (umrah dulu; shuttle),15,Garuda,39.5,40.9,A2,tiket confirmed,
+2027-03-01,Mahabbah Super Promo Akhir Ramadhan (umrah dulu),15,Garuda,44.9,46.3,B,tiket confirmed,
+2027-03-01,Mahabbah Akhir Ramadhan (umrah dulu),15,Garuda,59.5,60.9,F,tiket confirmed,
+2027-03-03,Mahabbah Ramadhan-Syawal,12,Garuda,45.5,46.9,F,confirmed,BENTROK: rekap tulis 4 Maret
+2027-03-03,Excellent Ramadhan-Syawal,12,Garuda,52.5,53.9,D3,confirmed,BENTROK: rekap tulis 4 Maret (Saudia)
+2027-03-04,Mahabbah Ramadhan-Syawal,12,Garuda,45.5,,F,,hanya di rekap; cek apakah sama dengan 3 Maret
+2027-03-04,Mahabbah Ramadhan-Syawal,12,Saudia,45.5,,F,,hanya di rekap
+2027-03-04,Excellent Ramadhan-Syawal,12,Saudia,52.5,,D3,,hanya di rekap
+2027-03-05,Excellent Ramadhan-Syawal,12,Garuda,52.5,53.9,D3,,

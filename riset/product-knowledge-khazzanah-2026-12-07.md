@@ -94,6 +94,8 @@ Perlengkapan, lounge, asuransi, handling Indonesia · telefric · pembuatan pasp
 - Buku kuning vaksin meningitis.
 - Berkas lengkap & pelunasan maksimal **30 hari** sebelum berangkat (paket Aqsha: H-60). ⚠️ Beda dengan halaman S&K (pelunasan H-45), lihat bagian 4.
 
+> **Jadwal & harga 2027 terbaru (29 Des 2026):** lihat `riset/database-paket-umroh-2027.md`. Tabel di atas sudah lama.
+
 ## 4. Pembayaran
 
 Dari halaman Syarat & Ketentuan Khazzanah:
