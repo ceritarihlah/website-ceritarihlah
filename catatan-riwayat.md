@@ -220,3 +220,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - GOOGLE 28 Des 2026 malam ("lanjut indexing"): /sholat-jenazah-masjidil-haram/ "Quota Exceeded", 0 request. Sitemap dikirim ulang (ditemukan 84). ANTREAN tetap 12 URL, coba lagi 29 Des.
 - /bacaan-talbiyah/ dibuat 29 Des 2026 ("start"): link masuk dari doa-umroh, manasik-umroh, miqat-umroh, panduan; llms.txt; sitemap 85. Belum di-upload.
 - 29 Des 2026: 37 flyer Khazzanah 2027 (Drive dari Deru) dimasukkan ke riset/database-paket-umroh-2027.csv + .md. Situs /umroh/ BELUM diubah.
+- UPLOAD 29 Des ("gas"): ZIP 20261229-2109, 123/123 di-extract, ZIP ke Trash, halaman live sama dengan lokal, 404 tetap 404, IndexNow 5 URL. Antrean Google bertambah /bacaan-talbiyah/.

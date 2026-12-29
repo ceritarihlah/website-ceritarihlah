@@ -39,7 +39,7 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
 ## Status terkini (28 Des 2026)
-- BELUM TAYANG (29 Des, tunggu "gas" Deru): /bacaan-talbiyah/, sitemap 85 URL. PERLU REVIEW USTAZ. Riset: `riset/keyword-bacaan-talbiyah-2026-12-29.md`.
+- TAYANG 29 Des ("gas", ZIP 20261229-2109, 123 file, sitemap 85 URL, IndexNow 200 untuk 5 URL): /bacaan-talbiyah/. PERLU REVIEW USTAZ. ANTREAN GOOGLE: /bacaan-talbiyah/. Riset: `riset/keyword-bacaan-talbiyah-2026-12-29.md`.
 - TAYANG 28 Des ("gas, upload", ZIP 20261228-1740, 122 file, sitemap 84 URL, IndexNow 200 untuk 3 URL): /maqam-ibrahim/. PERLU REVIEW USTAZ. ANTREAN GOOGLE: /maqam-ibrahim/. Riset: `riset/keyword-maqam-ibrahim-2026-12-28.md`.
 - TAYANG 28 Des ("gas, upload", ZIP 20261228-1733, 121 file, sitemap 83 URL, IndexNow 200 untuk 3 URL): /beda-waktu-arab-saudi/. ANTREAN GOOGLE: /beda-waktu-arab-saudi/. Riset: `riset/keyword-beda-waktu-2026-12-28.md`.
 - TAYANG 28 Des ("gas, upload", ZIP 20261228-1722, 120 file, sitemap 82 URL, IndexNow 200 untuk 3 URL): /hajar-aswad/. PERLU REVIEW USTAZ. ANTREAN GOOGLE: /hajar-aswad/. Riset: `riset/keyword-hajar-aswad-2026-12-28.md`.
