@@ -225,3 +225,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - UPLOAD 29 Des ke-3: /barang-bawaan-umroh/ (afiliasi Shopee), ZIP 20261229-2144, 124/124, ZIP ke Trash, halaman live sama dengan lokal. Spreadsheet: docs.google.com/spreadsheets/d/1QFUNQcHxZ56j3CHt2UONVTsHB6i4DXTWkU8587a2sIA
 - UPLOAD 29 Des ke-4: /boleh-bawa-saat-umroh/, ZIP 20261229-2205, 125/125, ZIP ke Trash, 4 halaman live sama dengan lokal. Antrean Google: halaman ini.
 - GOOGLE 29 Des: request /boleh-bawa-saat-umroh/ berhasil, sitemap dikirim ulang (terbaca 87). Antrean kosong.
+- UPLOAD 29 Des ke-5: /sandal-umroh/, ZIP 20261229-2214, 126/126, ZIP ke Trash, 4 halaman live sama dengan lokal. Antrean Google: halaman ini.
