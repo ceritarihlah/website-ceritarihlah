@@ -39,6 +39,7 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
 ## Status terkini (28 Des 2026)
+- BELUM TAYANG (29 Des): /barang-bawaan-umroh/ (afiliasi Shopee) di branch `affiliate-shopee` (folder ../cerita-rihlah-shopee). Tunggu tautan afiliasi asli dari Deru (tautan di spreadsheet masih tautan produk biasa). PERLU REVIEW USTAZ.
 - GOOGLE 29 Des ("lanjut indexing"): request berhasil /umroh/, /bacaan-talbiyah/, /sholat-jenazah-masjidil-haram/; 11 URL lain sudah terindeks sendiri. ANTREAN KOSONG (abaikan "ANTREAN GOOGLE" di baris lama).
 - TAYANG 29 Des ("gas upload", ZIP 20261229-2126, IndexNow /umroh/): kartu paket 2027 di /umroh/, persis flyer. Deru: halaman lain yang menyebut harga lama JANGAN disamakan. ANTREAN GOOGLE: /umroh/. Data: `riset/database-paket-umroh-2027.md`.
 - TAYANG 29 Des ("gas", ZIP 20261229-2109, 123 file, sitemap 85 URL, IndexNow 200 untuk 5 URL): /bacaan-talbiyah/. PERLU REVIEW USTAZ. ANTREAN GOOGLE: /bacaan-talbiyah/. Riset: `riset/keyword-bacaan-talbiyah-2026-12-29.md`.
