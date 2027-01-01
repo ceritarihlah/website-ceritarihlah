@@ -259,3 +259,5 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - GOOGLE 1 Jan 2027 ("lanjut indexing"): /hukum-umroh/ kena "Quota Exceeded" (0 request); sitemap.xml dikirim ulang. ANTREAN: /hukum-umroh/, coba lagi 2 Jan.
 
 - UPLOAD 1 Jan 2027 ("hapus kalimat itu, lalu upload", ZIP 20270101-1735): /hukum-umroh/ tanpa kalimat tak bersumber soal niat umrah pertama di Indonesia. 132/132 inflating, ZIP ke Trash, cek live bersih, IndexNow 1 URL.
+
+- /umroh-syawal/ dibuat 1 Jan 2027 ("lanjut keyword"). Riset: `riset/keyword-umroh-syawal-2027-01-01.md`. Link masuk /waktu-terbaik-umroh/, /umroh-ramadhan/, /cuti-umroh-karyawan/, /panduan/; sitemap 95. BELUM diupload.

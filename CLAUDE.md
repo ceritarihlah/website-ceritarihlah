@@ -39,6 +39,7 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
 ## Status terkini (28 Des 2026)
+- SIAP ZIP, BELUM TAYANG (1 Jan 2027): /umroh-syawal/ + link dari waktu-terbaik, ramadhan, cuti, panduan (sitemap 95). Hapus/perbarui setelah 7 Apr 2027. Menunggu "gas". Cek ke Khazzanah: klaim berangkat 11-21 Maret di /waktu-terbaik-umroh/.
 - TAYANG 1 Jan 2027 ("gas", ZIP 20270101-1723, 132 file, IndexNow 200 untuk 5 URL): /hukum-umroh/. PERLU REVIEW USTAZ. ANTREAN GOOGLE: /hukum-umroh/ (1 Jan "Quota Exceeded", sitemap dikirim ulang; coba lagi 2 Jan).
 - TAYANG 1 Jan 2027 ("gas", ZIP 20270101-1714, 131 file, IndexNow 200 untuk 5 URL): /pahala-sholat-di-masjidil-haram/. PERLU REVIEW USTAZ. Google sudah di-request 1 Jan, sitemap dikirim ulang (93). ANTREAN GOOGLE KOSONG.
 - TAYANG 1 Jan 2027 ("gas", ZIP 20270101-1657, 130 file, IndexNow 200 untuk 5 URL): /tempat-mustajab-berdoa/. PERLU REVIEW USTAZ. Google sudah di-request 1 Jan, sitemap dikirim ulang. ANTREAN GOOGLE KOSONG. Hidden Wonders di `staging/hidden-wonders/` HOLD; saat rilis, buat ulang staging dari `web/` terbaru.
