@@ -95,7 +95,7 @@ Format Sebelum Berangkat · persona P4 · bahan default (dipilih Deru 1 Jan, tan
 **Rubrik (Claude):** Stop 14, Stay 13, Feel 12, Finish 14, Send 13, Brand 10, Trust 14 = **90**. **RASA:** satu pesan per slide; tanpa kata jualan; ditandai sebagai pengalaman, bukan aturan.
 
 ### Versi Reels (pengganti atau susulan carousel)
-**File:** `CR-P11/reels-01.png` sampai `reels-06.png` (1080×1920). Rangkai di CapCut atau editor Reels, potongan biasa tanpa efek ramai. `reels-01.png` sekaligus jadi cover.
+**Video siap:** `CR-P11/CR-P11-reels.mp4` (24 detik, tanpa suara; tambahkan voice-over atau musik di Instagram). Bahan gambar: `reels-01.png` sampai `reels-06.png`. `reels-01.png` sekaligus jadi cover.
 
 | Urut | Detik | Gambar | Voice-over (boleh tanpa suara) |
 |---|---|---|---|
