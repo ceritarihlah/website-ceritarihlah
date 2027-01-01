@@ -7,7 +7,7 @@ Deru yang memposting; memposting berarti Deru menyetujui konten itu.
 | ID | Tayang | Format | Status | File |
 |---|---|---|---|---|
 | CR-P10 | Sen, 4 Jan | Launch Celengan Rindu (carousel 7 slide) | **Siap**, tapi cek 3 hal di bawah tepat sebelum posting | `CR-P10/` |
-| CR-P11 | Rab, 6 Jan | Replikasi format + hook pemenang | **Dibuat setelah evaluasi minggu 3** (bahan default: transmitter dan mutawif di /manasik-umroh/) | belum ada |
+| CR-P11 | Rab, 6 Jan | Transmitter dan mutawif (carousel 6 slide) | **Siap posting** | `CR-P11/` |
 | CR-P12 | Jum, 8 Jan | Sebelum Berangkat (carousel 7 slide) | **Siap posting** | `CR-P12/` |
 
 ---
@@ -54,6 +54,45 @@ Format Sebelum Berangkat (menabung) · persona P1 · launch Celengan Rindu. Sumb
 **KPI:** event `pakai_kalkulator` dan `unduh_template` dari sesi UTM `cr-p10`; jumlah pengunduh di dasbor lynk.id.
 
 **Rubrik (Claude):** Stop 14, Stay 14, Feel 12, Finish 14, Send 13, Brand 10, Trust 14 = **91** (syarat: 3 cek di atas lolos).
+
+---
+
+## CR-P11: Transmitter dan mutawif (carousel, Rabu 6 Jan)
+Format Sebelum Berangkat · persona P4 · bahan default (dipilih Deru 1 Jan, tanpa data pemenang minggu 3). Sumber: seksi pengalaman kami di /manasik-umroh/. Tanpa nama mutawif atau tour leader, tanpa ajakan jualan.
+
+**File:** `CR-P11/slide-01.png` sampai `slide-06.png`.
+
+**Caption Instagram (final):**
+> Takut tidak dengar arahan pembimbing saat tawaf?
+>
+> Saat umroh wajib, kami pakai transmitter. Arahan mutawif terdengar jelas, jadi kami lebih nyaman mengikuti rangkaiannya sampai tahallul.
+>
+> Kalau rombonganmu tidak memakainya, usahakan tetap berjalan dekat pembimbing.
+>
+> Sebelum daftar, tanyakan ke travel: apakah jemaah mendapat transmitter, dan siapa yang membimbing saat tawaf dan sa'i? Simpan supaya tidak lupa.
+>
+> Ini pengalaman kami, bukan aturan. Urutan manasiknya ada di ceritarihlah.com/manasik-umroh (link di bio).
+>
+> #umroh #manasikumroh #umrohpertama #ceritarihlah
+
+**Threads (satu posting):**
+> Takut tidak dengar arahan pembimbing saat tawaf? Saat umroh wajib kami pakai transmitter, dan arahan mutawif terdengar jelas. Kalau rombonganmu tidak memakainya, usahakan berjalan dekat pembimbing. Tanyakan soal ini ke travel sebelum daftar.
+>
+> https://ceritarihlah.com/manasik-umroh/?utm_source=threads&utm_medium=post&utm_campaign=manasik&utm_content=cr-p11
+
+**Link Story (sticker):** https://ceritarihlah.com/manasik-umroh/?utm_source=instagram&utm_medium=story&utm_campaign=manasik&utm_content=cr-p11
+
+**Teks alternatif per slide:**
+1. Takut tidak dengar arahan pembimbing saat tawaf? Ini yang membantu kami.
+2. Kami dibimbing mutawif dari awal sampai akhir, dari tawaf sampai sa'i dan tahallul selesai.
+3. Saat umroh wajib kami pakai transmitter, arahan mutawif terdengar jelas.
+4. Rombongan tanpa transmitter: berjalan dekat pembimbing.
+5. Tanyakan ke travel: apakah jemaah mendapat transmitter, dan siapa yang membimbing saat tawaf dan sa'i.
+6. Simpan. Urutan manasik umroh ada di ceritarihlah.com/manasik-umroh.
+
+**KPI:** simpan (save) dan kunjungan dari sesi UTM `cr-p11`.
+
+**Rubrik (Claude):** Stop 14, Stay 13, Feel 12, Finish 14, Send 13, Brand 10, Trust 14 = **90**. **RASA:** satu pesan per slide; tanpa kata jualan; ditandai sebagai pengalaman, bukan aturan.
 
 ---
 
