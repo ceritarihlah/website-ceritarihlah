@@ -257,3 +257,5 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - UPLOAD 1 Jan 2027 ("gas", ZIP 20270101-1723): /hukum-umroh/. 132/132 inflating, ZIP ke Trash, file verifikasi utuh, cek live 200, sitemap 94, IndexNow 5 URL. ANTREAN GOOGLE: halaman ini.
 
 - GOOGLE 1 Jan 2027 ("lanjut indexing"): /hukum-umroh/ kena "Quota Exceeded" (0 request); sitemap.xml dikirim ulang. ANTREAN: /hukum-umroh/, coba lagi 2 Jan.
+
+- UPLOAD 1 Jan 2027 ("hapus kalimat itu, lalu upload", ZIP 20270101-1735): /hukum-umroh/ tanpa kalimat tak bersumber soal niat umrah pertama di Indonesia. 132/132 inflating, ZIP ke Trash, cek live bersih, IndexNow 1 URL.
