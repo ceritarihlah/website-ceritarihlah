@@ -39,7 +39,7 @@ File ini sengaja ringkas (hemat token). Detail lengkap, riwayat upload/indexing,
 - Setelah upload: `kirim-indexnow.ps1`. Kuota request indexing Google ±8-11 URL per 24 jam bergulir.
 
 ## Status terkini (28 Des 2026)
-- BELUM TAYANG (1 Jan 2027, "start"): /boleh-dipakai-saat-ihram/ siap di ZIP, menunggu "gas". PERLU REVIEW USTAZ. Riset: `riset/keyword-boleh-dipakai-saat-ihram-2027-01-01.md`.
+- TAYANG 1 Jan 2027 ("gas", ZIP 20270101-1429, 129 file, sitemap 91 URL, IndexNow 200 untuk 4 URL): /boleh-dipakai-saat-ihram/. ANTREAN GOOGLE: halaman ini. PERLU REVIEW USTAZ. Riset: `riset/keyword-boleh-dipakai-saat-ihram-2027-01-01.md`.
 - TAYANG 29 Des ("gas upload", ZIP 20261229-2233, 128 file, sitemap 90 URL, IndexNow 200 untuk 4 URL): /gunting-tahalul/ (1 tautan Shopee, belum afiliasi). Google sudah di-request 29 Des, sitemap dikirim ulang (90). ANTREAN GOOGLE KOSONG. PERLU REVIEW USTAZ.
 - TAYANG 29 Des ("gas upload", ZIP 20261229-2226, 127 file, sitemap 89 URL, IndexNow 200 untuk 3 URL): /payung-umroh/ (3 tautan Shopee, belum afiliasi). Google sudah di-request 29 Des, sitemap dikirim ulang. ANTREAN GOOGLE KOSONG. PERLU REVIEW USTAZ.
 - TAYANG 29 Des ("gas upload", ZIP 20261229-2214, 126 file, sitemap 88 URL, IndexNow 200 untuk 4 URL): /sandal-umroh/, belum ada tautan Shopee. Google sudah di-request 29 Des, sitemap dikirim ulang. ANTREAN GOOGLE KOSONG. PERLU REVIEW USTAZ.
