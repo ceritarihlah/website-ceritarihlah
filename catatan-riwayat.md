@@ -233,3 +233,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - GOOGLE 29 Des: request /gunting-tahalul/ berhasil, sitemap dikirim ulang (terbaca 90). Antrean kosong.
 - /boleh-dipakai-saat-ihram/ dibuat 1 Jan 2027 ("start"): sumber MUI, NU Online, IslamQA, IslamWeb. Link masuk dari /larangan-ihram-umroh/, /payung-umroh/, kartu /panduan/; sitemap 91. PERLU REVIEW USTAZ. Belum di-upload.
 - UPLOAD 1 Jan 2027 ("gas"): ZIP 20270101-1429, 129/129 di-extract, ZIP ke Trash, 6 URL live sama dengan lokal, IndexNow 4 URL. Antrean Google: /boleh-dipakai-saat-ihram/.
+- GOOGLE 1 Jan 2027 ("lanjut indexing"): request /boleh-dipakai-saat-ihram/ berhasil, sitemap dikirim ulang (terakhir terbaca 29 Des, 90). Antrean kosong.
