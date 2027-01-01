@@ -245,3 +245,5 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - UPLOAD 1 Jan 2027 ("gas", ZIP 20270101-1657): /tempat-mustajab-berdoa/. 130/130 inflating, ZIP ke Trash, file verifikasi utuh, cek live 200, sitemap 92, IndexNow 5 URL. ANTREAN GOOGLE: /tempat-mustajab-berdoa/ + kirim ulang sitemap.
 
 - GOOGLE 1 Jan 2027 ("lanjut indexing"): /tempat-mustajab-berdoa/ "Indexing requested" (sebelumnya unknown to Google); sitemap.xml dikirim ulang. ANTREAN KOSONG.
+
+- /pahala-sholat-di-masjidil-haram/ dibuat 1 Jan 2027 ("lanjut keyword"). Riset: `riset/keyword-pahala-sholat-2027-01-01.md`. Link masuk /hotel-umroh/, /umroh-lansia/, /sholat-arbain/, /panduan/; sitemap 93. BELUM diupload.
