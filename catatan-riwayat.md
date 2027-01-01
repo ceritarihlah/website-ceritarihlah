@@ -238,3 +238,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - UPLOAD 1 Jan 2027 ke-2 ("gas"): ZIP 20270101-1458, 129/129, ZIP ke Trash, beranda + larangan ihram + sitemap live sama dengan lokal, IndexNow 2 URL.
 - 1 Jan 2027 (audit, langkah 2 dan 3): link ke /internet-umroh/, /miqat-umroh/, /oleh-oleh-umroh/ dari itinerary, cara-umroh-mandiri, koper, boleh-bawa, barang-bawaan; judul+meta baru kalkulator (lama: 'Kalkulator Tabungan Umroh: Simulasi Nabung per Bulan', patokan 30 Des: 57 tayangan, 0 klik, posisi 5,9; bandingkan ~15 Jan). ZIP siap, belum di-upload.
 - UPLOAD 1 Jan 2027 ke-3 ("gas"): ZIP 20270101-1624, 129/129, ZIP ke Trash, 6 halaman + sitemap live sama dengan lokal, IndexNow 6 URL.
+- GOOGLE 1 Jan 2027 ke-2 ("lanjut indexing"): request berhasil /kalkulator-tabungan-umroh/, /internet-umroh/, /miqat-umroh/, /oleh-oleh-umroh/; sitemap dikirim ulang (91). Antrean kosong. Cek status 3 halaman belum terindeks + klik kalkulator ~15 Jan.
