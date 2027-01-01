@@ -96,6 +96,7 @@ Format Sebelum Berangkat · persona P4 · bahan default (dipilih Deru 1 Jan, tan
 
 ### Versi Reels (pengganti atau susulan carousel)
 **Video siap:** `CR-P11/CR-P11-reels.mp4` (24 detik, tanpa suara; tambahkan voice-over atau musik di Instagram). Bahan gambar: `reels-01.png` sampai `reels-06.png`. `reels-01.png` sekaligus jadi cover.
+Versi dengan instrumen dan efek suara: `CR-P11/CR-P11-reels-musik.mp4` (buatan sendiri lewat `_alat/suara-reels.sh`).
 
 | Urut | Detik | Gambar | Voice-over (boleh tanpa suara) |
 |---|---|---|---|
