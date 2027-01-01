@@ -241,3 +241,5 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - GOOGLE 1 Jan 2027 ke-2 ("lanjut indexing"): request berhasil /kalkulator-tabungan-umroh/, /internet-umroh/, /miqat-umroh/, /oleh-oleh-umroh/; sitemap dikirim ulang (91). Antrean kosong. Cek status 3 halaman belum terindeks + klik kalkulator ~15 Jan.
 
 - /tempat-mustajab-berdoa/ dibuat 1 Jan 2027 ("lanjut keyword"): kandidat dari autocomplete (tempat mustajab di makkah / mekkah dan madinah). Riset: `riset/keyword-tempat-mustajab-2027-01-01.md`. Link masuk /doa-umroh/, /sai-umroh/, /raudhah/, /panduan/; sitemap 92. BELUM diupload. Setelah upload: IndexNow (halaman baru + 4 halaman itu), lalu Google.
+
+- UPLOAD 1 Jan 2027 ("gas", ZIP 20270101-1657): /tempat-mustajab-berdoa/. 130/130 inflating, ZIP ke Trash, file verifikasi utuh, cek live 200, sitemap 92, IndexNow 5 URL. ANTREAN GOOGLE: /tempat-mustajab-berdoa/ + kirim ulang sitemap.
