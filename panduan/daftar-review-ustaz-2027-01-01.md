@@ -199,4 +199,24 @@ https://ceritarihlah.com/kereta-cepat-makkah-madinah/, https://ceritarihlah.com/
 **35. Gunting tahalul** https://ceritarihlah.com/gunting-tahalul/
 - Boleh menggunting rambut sendiri setelah sa'i, laki-laki maupun wanita (IslamQA).
 
+## I. Tambahan 1 Januari, sore
+
+**36. Tempat mustajab untuk berdoa** https://ceritarihlah.com/tempat-mustajab-berdoa/
+- Enam tempat Nabi berhenti berdoa saat haji: Shafa, Marwah, Arafah, Muzdalifah, sesudah jumrah pertama dan kedua (IslamQA).
+- Multazam: kami tulis diamalkan sahabat, hadits dari Nabi diperselisihkan; Imam Nawawi menyebut doa di sana dikabulkan.
+- Hijr Ismail, talang emas, belakang Maqam Ibrahim: kami tulis "diyakini mustajab" (NU Online Jatim) dan belum menemukan hadits sahih khusus. Mohon dicek.
+- Raudhah dikenal sebagai tempat mustajab (NU Online).
+
+**37. (!) Pahala salat di Masjidil Haram dan Masjid Nabawi** https://ceritarihlah.com/pahala-sholat-di-masjidil-haram/
+- 100.000 (hadits Jabir, Ahmad dan Ibnu Majah) dan 1.000 (Bukhari dan Muslim). Mohon cek derajat dan redaksinya.
+- Salat di hotel Makkah: kami paparkan dua pendapat (seluruh Tanah Haram; hanya masjid di sekeliling Kabah). Pendapat mana yang sebaiknya kami anjurkan?
+- Perempuan: salat di rumah lebih utama (hadits Ummu Humaid), tetap boleh di masjid.
+- Salat sunah ikut dilipatgandakan menurut pendapat yang dinilai lebih kuat oleh IslamQA, tetapi di rumah tetap lebih utama.
+
+**38. (!) Hukum umroh** https://ceritarihlah.com/hukum-umroh/
+- Wajib sekali seumur hidup: pendapat terkuat Syafi'i dan mazhab Hanbali. Sunnah muakkadah: Maliki dan mayoritas Hanafi.
+- Sumber NU Online kami tidak seragam soal mazhab Syafi'i (satu artikel menulis sunnah). Mohon dipastikan.
+- Kami tulis: di Indonesia umrah pertama sering diniatkan sebagai umrah wajib. Ini kalimat kami, belum ada sumbernya.
+- Boleh umrah sebelum haji; umrah tidak menggugurkan kewajiban haji.
+
 Jazakumullahu khairan, Ustaz.
