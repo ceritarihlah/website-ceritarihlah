@@ -235,3 +235,4 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - UPLOAD 1 Jan 2027 ("gas"): ZIP 20270101-1429, 129/129 di-extract, ZIP ke Trash, 6 URL live sama dengan lokal, IndexNow 4 URL. Antrean Google: /boleh-dipakai-saat-ihram/.
 - GOOGLE 1 Jan 2027 ("lanjut indexing"): request /boleh-dipakai-saat-ihram/ berhasil, sitemap dikirim ulang (terakhir terbaca 29 Des, 90). Antrean kosong.
 - 1 Jan 2027 ("kerjain 1-3"): kalimat rusak seksi denda /larangan-ihram-umroh/ diperbaiki; tombol emas hero beranda -> Celengan Rindu (launch; kembalikan setelah masa launch kalau Deru minta); daftar review ustaz 1 Jan (35 poin, panduan/daftar-review-ustaz-2027-01-01.md + .docx, belum dikirim). Belum di-upload.
+- UPLOAD 1 Jan 2027 ke-2 ("gas"): ZIP 20270101-1458, 129/129, ZIP ke Trash, beranda + larangan ihram + sitemap live sama dengan lokal, IndexNow 2 URL.
