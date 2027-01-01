@@ -253,3 +253,5 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - GOOGLE 1 Jan 2027 ("lanjut indexing"): /pahala-sholat-di-masjidil-haram/ "Indexing requested"; sitemap.xml dikirim ulang (terbaca 93). ANTREAN KOSONG.
 
 - /hukum-umroh/ dibuat 1 Jan 2027 ("lanjut keyword"). Riset: `riset/keyword-hukum-umroh-2027-01-01.md`. Link masuk /syarat-umroh/, /haji/, /nabung-atau-cicilan-umroh/, /panduan/; sitemap 94. BELUM diupload.
+
+- UPLOAD 1 Jan 2027 ("gas", ZIP 20270101-1723): /hukum-umroh/. 132/132 inflating, ZIP ke Trash, file verifikasi utuh, cek live 200, sitemap 94, IndexNow 5 URL. ANTREAN GOOGLE: halaman ini.
