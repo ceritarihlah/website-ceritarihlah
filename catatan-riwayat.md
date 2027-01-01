@@ -261,3 +261,5 @@ Konteks lengkap brand, campaign, plan & tracker: lihat `HANDOFF-konteks-project.
 - UPLOAD 1 Jan 2027 ("hapus kalimat itu, lalu upload", ZIP 20270101-1735): /hukum-umroh/ tanpa kalimat tak bersumber soal niat umrah pertama di Indonesia. 132/132 inflating, ZIP ke Trash, cek live bersih, IndexNow 1 URL.
 
 - /umroh-syawal/ dibuat 1 Jan 2027 ("lanjut keyword"). Riset: `riset/keyword-umroh-syawal-2027-01-01.md`. Link masuk /waktu-terbaik-umroh/, /umroh-ramadhan/, /cuti-umroh-karyawan/, /panduan/; sitemap 95. BELUM diupload.
+
+- UPLOAD 1 Jan 2027 ("gas", ZIP 20270101-1739): /umroh-syawal/. 133/133 inflating, ZIP ke Trash, cek live 200, sitemap 95, IndexNow 5 URL. ANTREAN GOOGLE: /hukum-umroh/, /umroh-syawal/.
