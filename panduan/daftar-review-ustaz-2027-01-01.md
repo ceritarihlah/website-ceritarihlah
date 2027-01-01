@@ -216,7 +216,6 @@ https://ceritarihlah.com/kereta-cepat-makkah-madinah/, https://ceritarihlah.com/
 **38. (!) Hukum umroh** https://ceritarihlah.com/hukum-umroh/
 - Wajib sekali seumur hidup: pendapat terkuat Syafi'i dan mazhab Hanbali. Sunnah muakkadah: Maliki dan mayoritas Hanafi.
 - Sumber NU Online kami tidak seragam soal mazhab Syafi'i (satu artikel menulis sunnah). Mohon dipastikan.
-- Kami tulis: di Indonesia umrah pertama sering diniatkan sebagai umrah wajib. Ini kalimat kami, belum ada sumbernya.
 - Boleh umrah sebelum haji; umrah tidak menggugurkan kewajiban haji.
 
 Jazakumullahu khairan, Ustaz.
