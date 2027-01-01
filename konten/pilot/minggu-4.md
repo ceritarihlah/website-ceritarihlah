@@ -94,6 +94,20 @@ Format Sebelum Berangkat · persona P4 · bahan default (dipilih Deru 1 Jan, tan
 
 **Rubrik (Claude):** Stop 14, Stay 13, Feel 12, Finish 14, Send 13, Brand 10, Trust 14 = **90**. **RASA:** satu pesan per slide; tanpa kata jualan; ditandai sebagai pengalaman, bukan aturan.
 
+### Versi Reels (pengganti atau susulan carousel)
+**File:** `CR-P11/reels-01.png` sampai `reels-06.png` (1080×1920). Rangkai di CapCut atau editor Reels, potongan biasa tanpa efek ramai. `reels-01.png` sekaligus jadi cover.
+
+| Urut | Detik | Gambar | Voice-over (boleh tanpa suara) |
+|---|---|---|---|
+| 1 | 0 sampai 3 | reels-01 | Takut tidak dengar arahan pembimbing saat tawaf? |
+| 2 | 3 sampai 7 | reels-02 | Kami dibimbing mutawif dari tawaf sampai tahallul. |
+| 3 | 7 sampai 12 | reels-03 | Saat umroh wajib kami pakai transmitter, jadi arahannya terdengar jelas. |
+| 4 | 12 sampai 16 | reels-04 | Kalau rombonganmu tidak pakai, jalan dekat pembimbing. |
+| 5 | 16 sampai 21 | reels-05 | Tanyakan ke travel: dapat transmitter atau tidak, dan siapa yang membimbing. |
+| 6 | 21 sampai 24 | reels-06 | Simpan dulu, ya. |
+
+Caption sama dengan carousel. Suara diisi sendiri, atau pakai musik dari pustaka Instagram yang tidak menutupi teks. Kalau ada video asli transmitter atau rombongan (wajah orang lain tanpa izin tidak ditampilkan), boleh jadi latar shot 2 dan 3.
+
 ---
 
 ## CR-P12: Umrohkan orang tua dulu atau diri sendiri? (carousel, Jumat 8 Jan)
